@@ -1,0 +1,147 @@
+{
+ "episode": "EP07",
+ "series": "LEARNING JOURNAL",
+ "topic": "Candlestick basics: ek candle kya batati hai",
+ "disclaimer": "Educational content only. Not investment advice.",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "CHARTS · BASICS",
+   "size": 84,
+   "lines": [
+    "Ek *candle*,",
+    "chaar *kahaniyan*.",
+    "~Dhyan se dekho."
+   ],
+   "vo": "Chart pe yeh chhoti si cheez ek candle hai, aur isme chaar kahaniyan chhupi hain. Dhyan se dekho."
+  },
+  {
+   "type": "chips",
+   "title": "Chaar *prices*",
+   "items": [
+    {
+     "head": "Open",
+     "sub": "Shuruaat ka price",
+     "say": "open"
+    },
+    {
+     "head": "High",
+     "sub": "Sabse upar",
+     "say": "high"
+    },
+    {
+     "head": "Low",
+     "sub": "Sabse neeche",
+     "say": "low"
+    },
+    {
+     "head": "Close",
+     "sub": "Aakhri price",
+     "say": "close"
+    }
+   ],
+   "vo": "Har candle chaar prices batati hai. Open, matlab shuruaat. High, sabse upar. Low, sabse neeche. Aur close, matlab aakhri price."
+  },
+  {
+   "type": "compare",
+   "title": "*Green* vs *Red*",
+   "cards": [
+    {
+     "name": "Green",
+     "value": "Upar",
+     "sub": "Close > Open",
+     "say": "green"
+    },
+    {
+     "name": "Red",
+     "value": "Neeche",
+     "sub": "Close < Open",
+     "say": "red"
+    }
+   ],
+   "arrow": "Body = open se close",
+   "note": "Colour chart settings pe depend karta hai",
+   "vo": "Agar close open se upar hai, toh green candle. Agar neeche hai, toh red candle. Mota hissa body hai, open se close tak."
+  },
+  {
+   "type": "chart",
+   "title": "Body aur *wick*",
+   "candles": [
+    [
+     100,
+     100.9,
+     99.7,
+     100.6
+    ],
+    [
+     100.6,
+     101.8,
+     100.4,
+     101.5
+    ],
+    [
+     101.5,
+     102.6,
+     100.2,
+     101.0
+    ],
+    [
+     101.0,
+     101.3,
+     100.1,
+     100.4
+    ],
+    [
+     100.4,
+     101.2,
+     99.4,
+     101.0
+    ],
+    [
+     101.0,
+     101.9,
+     100.8,
+     101.7
+    ]
+   ],
+   "marks": [
+    {
+     "i": 2,
+     "label": "LAMBI WICK",
+     "pos": "top",
+     "color": "sky",
+     "word": "wick"
+    },
+    {
+     "i": 4,
+     "label": "NEECHE SE WAPAS",
+     "pos": "bottom",
+     "color": "up",
+     "word": "wapas"
+    }
+   ],
+   "note": "Hypothetical chart, sirf samjhane ke liye",
+   "build": 2.5,
+   "vo": "Patli line ko wick kehte hain. Lambi wick batati hai ki price wahan gaya, par wapas aa gaya."
+  },
+  {
+   "type": "rule",
+   "size": 60,
+   "lines": [
+    "Ek candle *signal* nahi.",
+    "Hamesha *context* dekho."
+   ],
+   "vo": "Lekin yaad rakho, ek candle akele signal nahi hoti. Hamesha poora context dekho, timeframe aur trend ke saath."
+  },
+  {
+   "type": "end",
+   "takeaway": "Candle = *OHLC* ki kahani.",
+   "lines": [
+    "~Education only, trading advice nahi."
+   ],
+   "next": "Stop loss",
+   "vo": "Yeh sirf education hai, trading advice nahi. Agla video: stop loss. Follow karo SNG Chart Labs."
+  }
+ ],
+ "tail": 0.8
+}

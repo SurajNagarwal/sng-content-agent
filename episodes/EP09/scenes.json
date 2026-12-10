@@ -1,0 +1,143 @@
+{
+ "episode": "EP09",
+ "series": "LEARNING JOURNAL",
+ "topic": "Stop Loss: entry se pehle stop decide karo",
+ "disclaimer": "Educational content only. Not investment advice.",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "RISK · ANALOGY",
+   "size": 84,
+   "lines": [
+    "Gaadi mein *brake*",
+    "kab check karte ho?",
+    "~Chalane se pehle."
+   ],
+   "vo": "Gaadi ka brake kab check karte ho? Highway pe, ya chalane se pehle?"
+  },
+  {
+   "type": "compare",
+   "title": "Stop loss = *brake*",
+   "cards": [
+    {
+     "name": "Pehle se plan",
+     "value": "Calm",
+     "sub": "Exit level pehle likha",
+     "win": true,
+     "say": "pehle"
+    },
+    {
+     "name": "Baad mein socha",
+     "value": "Panic",
+     "sub": "Loss mein decision",
+     "say": "baad"
+    }
+   ],
+   "arrow": "Plan pehle, trade baad",
+   "vo": "Stop loss trading ka brake hai. Jo pehle decide karta hai, woh calm rehta hai. Jo baad mein sochta hai, woh panic mein decision leta hai."
+  },
+  {
+   "type": "chart",
+   "title": "Entry se *pehle* stop",
+   "candles": [
+    [
+     100,
+     100.8,
+     99.6,
+     100.5
+    ],
+    [
+     100.5,
+     101.2,
+     100.2,
+     101.0
+    ],
+    [
+     101.0,
+     101.3,
+     100.0,
+     100.3
+    ],
+    [
+     100.3,
+     100.5,
+     99.2,
+     99.4
+    ],
+    [
+     99.4,
+     99.6,
+     98.6,
+     98.8
+    ],
+    [
+     98.8,
+     99.0,
+     97.9,
+     98.1
+    ]
+   ],
+   "marks": [
+    {
+     "i": 1,
+     "label": "ENTRY",
+     "pos": "top",
+     "color": "sky",
+     "word": "entry"
+    }
+   ],
+   "levels": [
+    {
+     "y": 99.5,
+     "label": "STOP LEVEL",
+     "color": "down",
+     "at": 3.5
+    }
+   ],
+   "note": "Hypothetical chart, sirf samjhane ke liye",
+   "build": 2.5,
+   "vo": "Entry se pehle ek level decide karo, jahan aapka idea galat sabit ho jaata hai. Price wahan aaye, toh bahar. Bas."
+  },
+  {
+   "type": "chips",
+   "title": "Stop *kahan* rakhein?",
+   "items": [
+    {
+     "head": "Idea galat kahan?",
+     "sub": "Chart logic se",
+     "say": "logic"
+    },
+    {
+     "head": "Kitna risk?",
+     "sub": "Chhota fixed percent",
+     "say": "risk"
+    },
+    {
+     "head": "Move mat karo",
+     "sub": "Loss mein stop door nahi",
+     "say": "hilao"
+    }
+   ],
+   "vo": "Teen baatein. Stop chart ke logic se rakho. Risk chhota aur fixed rakho. Aur loss mein stop ko kabhi door mat hilao."
+  },
+  {
+   "type": "rule",
+   "size": 60,
+   "lines": [
+    "Stop *hope* nahi,",
+    "*plan* hai."
+   ],
+   "vo": "Rule simple hai. Stop loss umeed nahi, plan hai. Aur slippage ke time stop exact price pe na bhi lage, yeh bhi samjho."
+  },
+  {
+   "type": "end",
+   "takeaway": "Pehle *stop*, phir entry.",
+   "lines": [
+    "~Education only, trading advice nahi."
+   ],
+   "next": "Support and resistance",
+   "vo": "Yeh sirf education hai, trading advice nahi. Agla video: support and resistance. Follow karo SNG Chart Labs."
+  }
+ ],
+ "tail": 0.8
+}

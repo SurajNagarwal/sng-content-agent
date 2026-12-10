@@ -1,0 +1,144 @@
+{
+ "episode": "EP06",
+ "series": "LEARNING JOURNAL",
+ "topic": "Risk management: ek achhi entry bhi account kyun nahi bacha sakti",
+ "disclaimer": "Educational content only. Not investment advice.",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "RISK · STORY",
+   "size": 84,
+   "lines": [
+    "Perfect *entry*,",
+    "phir bhi account *zero*?",
+    "~Ek kahani suno."
+   ],
+   "vo": "Perfect entry, phir bhi account zero? Ek kahani suno."
+  },
+  {
+   "type": "compare",
+   "title": "Do log, *same entry*",
+   "cards": [
+    {
+     "name": "Raju",
+     "value": "50%",
+     "sub": "Ek trade pe aadha account",
+     "say": "Raju"
+    },
+    {
+     "name": "Amit",
+     "value": "1%",
+     "sub": "Ek trade pe sirf ek percent",
+     "win": true,
+     "say": "Amit"
+    }
+   ],
+   "arrow": "Fark risk ka hai",
+   "note": "Hypothetical example",
+   "vo": "Raju aur Amit ne same entry li. Raju ne aadha account laga diya, Amit ne sirf ek percent risk kiya. Fark entry ka nahi, risk ka hai."
+  },
+  {
+   "type": "chart",
+   "title": "Achhi entry, *bura* din",
+   "candles": [
+    [
+     100,
+     101,
+     99.6,
+     100.8
+    ],
+    [
+     100.8,
+     101.6,
+     100.5,
+     101.3
+    ],
+    [
+     101.3,
+     101.5,
+     100.2,
+     100.4
+    ],
+    [
+     100.4,
+     100.6,
+     99.1,
+     99.3
+    ],
+    [
+     99.3,
+     99.5,
+     98.2,
+     98.4
+    ],
+    [
+     98.4,
+     99.2,
+     98.1,
+     99.0
+    ],
+    [
+     99.0,
+     100.4,
+     98.8,
+     100.2
+    ],
+    [
+     100.2,
+     101.5,
+     100.0,
+     101.3
+    ]
+   ],
+   "marks": [
+    {
+     "i": 1,
+     "label": "ENTRY",
+     "pos": "top",
+     "color": "sky",
+     "word": "entry"
+    },
+    {
+     "i": 4,
+     "label": "GIRAWAT",
+     "pos": "bottom",
+     "color": "down",
+     "word": "neeche"
+    }
+   ],
+   "note": "Hypothetical chart, sirf samjhane ke liye",
+   "build": 2.5,
+   "vo": "Entry achhi thi, lekin price pehle neeche gaya. Market kabhi bhi ulta chal sakta hai. Raju ka account ek hi jhatke mein aadha ho gaya."
+  },
+  {
+   "type": "stat",
+   "kicker": "RECOVERY KA MATH",
+   "value": "+100%",
+   "dir": "up",
+   "lines": [
+    "*50%* loss ke baad wapas aane ke liye",
+    "~Aadha gaya, toh double chahiye."
+   ],
+   "vo": "Aur math dekho. Pachaas percent loss ke baad, wapas aane ke liye sau percent return chahiye. Yeh bahut mushkil hai."
+  },
+  {
+   "type": "rule",
+   "size": 60,
+   "lines": [
+    "Entry *chance* deti hai.",
+    "Risk *survival* deta hai."
+   ],
+   "vo": "Rule yaad rakho. Entry sirf chance deti hai, risk management survival deta hai. Har trade pe chhota fixed risk."
+  },
+  {
+   "type": "end",
+   "takeaway": "Pehle *risk*, phir entry.",
+   "lines": [
+    "~Education only, trading advice nahi."
+   ],
+   "next": "Candlestick basics",
+   "vo": "Yeh sirf education hai, trading advice nahi. Agla video: candlestick basics. Follow karo SNG Chart Labs."
+  }
+ ],
+ "tail": 0.8
+}
