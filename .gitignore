@@ -3,3 +3,4 @@ out/
 *.mp3
 __pycache__/
 .env
+!media/*/*.mp4
