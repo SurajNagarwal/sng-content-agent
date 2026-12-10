@@ -1,0 +1,166 @@
+{
+ "episode": "EP01",
+ "series": "LEARNING JOURNAL",
+ "topic": "Fed rate decision recap",
+ "disclaimer": "Educational content only. Not investment advice.",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "FED DECISION · 9 DEC 2026",
+   "lines": [
+    "Do banks.",
+    "Ek FD pe *zyada* byaaj,",
+    "doosra *kam*.",
+    "~Paisa kahan rakhoge?"
+   ],
+   "size": 86,
+   "vo": "Maan lo do banks hain. Ek FD pe zyada byaaj de raha hai, doosra kam. Aap paisa kahan rakhoge?"
+  },
+  {
+   "type": "compare",
+   "title": "Jahan *zyada return*, wahan paisa",
+   "cards": [
+    {
+     "name": "Bank A",
+     "value": "7%",
+     "sub": "Example only",
+     "win": true
+    },
+    {
+     "name": "Bank B",
+     "value": "5%",
+     "sub": "Example only"
+    }
+   ],
+   "arrow": "Paisa yahan jaata hai",
+   "note": "Currency market bhi aise hi sochti hai",
+   "vo": "Zaahir hai, jahan zyada return mile. Currency market bhi kuch aisa hi sochti hai."
+  },
+  {
+   "type": "stat",
+   "kicker": "FED NE RATE BADHAYA",
+   "value": "4.00–4.25%",
+   "dir": "up",
+   "lines": [
+    "+0.25% hike, *9 Dec 2026*"
+   ],
+   "vo": "Nau December ko America ke central bank, Fed, ne interest rate point two five percent badha diya. Ab range hai chaar se sava chaar percent."
+  },
+  {
+   "type": "chart",
+   "title": "Twist: hike *pehle se expected* thi",
+   "candles": [
+    [
+     100,
+     101.2,
+     99.6,
+     100.8
+    ],
+    [
+     100.8,
+     101.9,
+     100.5,
+     101.6
+    ],
+    [
+     101.6,
+     102.4,
+     101.2,
+     102.1
+    ],
+    [
+     102.1,
+     102.9,
+     101.8,
+     102.6
+    ],
+    [
+     102.6,
+     103.1,
+     102.2,
+     102.9
+    ],
+    [
+     102.9,
+     103.0,
+     102.5,
+     102.7
+    ],
+    [
+     102.7,
+     104.2,
+     101.6,
+     102.0
+    ],
+    [
+     102.0,
+     102.6,
+     101.3,
+     101.8
+    ],
+    [
+     101.8,
+     102.3,
+     101.4,
+     102.1
+    ]
+   ],
+   "marks": [
+    {
+     "i": 2,
+     "label": "EXPECTATION",
+     "pos": "bottom",
+     "color": "teal",
+     "at": 1.6
+    },
+    {
+     "i": 6,
+     "label": "DECISION",
+     "pos": "top",
+     "color": "amber",
+     "at": 2.8
+    }
+   ],
+   "note": "Hypothetical chart, sirf samjhane ke liye",
+   "build": 3.0,
+   "vo": "Lekin twist yeh hai. Market ko yeh hike pehle se expected thi. Isliye price decision se pehle hi kaafi kuch adjust kar chuka hota hai."
+  },
+  {
+   "type": "chips",
+   "title": "Asli hilchal kab hoti hai?",
+   "items": [
+    {
+     "head": "Result ≠ expectation",
+     "sub": "Surprise hi market hilata hai"
+    },
+    {
+     "head": "Fed ka tone badle",
+     "sub": "Press conference ki bhasha"
+    },
+    {
+     "head": "Future rate ka andaaza",
+     "sub": "Projections mein badlaav"
+    }
+   ],
+   "vo": "Asli hilchal tab hoti hai jab result expectation se alag aaye, ya Fed ka tone aur future rate ka andaaza badle."
+  },
+  {
+   "type": "rule",
+   "lines": [
+    "News ke time *spread* badh sakta hai.",
+    "Pehle *RISK*, phir trade."
+   ],
+   "size": 62,
+   "vo": "Beginner ke liye rule simple hai. News ke time spread badh sakta hai aur price tezi se hil sakti hai. Isliye pehle risk, phir trade."
+  },
+  {
+   "type": "end",
+   "lines": [
+    "~Education only, trading advice nahi."
+   ],
+   "next": "CPI aur inflation",
+   "vo": "Yeh sirf education hai, trading advice nahi. Agla video: CPI aur inflation. Follow karo SNG Chart Labs.",
+   "takeaway": "Market *expectation* ko pehle price karti hai."
+  }
+ ]
+}

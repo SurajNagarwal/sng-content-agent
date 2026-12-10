@@ -1,0 +1,91 @@
+{
+ "episode": "EP04",
+ "series": "LEARNING JOURNAL",
+ "topic": "India mein Forex legally kaise seekhein",
+ "disclaimer": "Educational content only. Not investment advice.",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "INDIA · LEGAL FOREX",
+   "size": 84,
+   "lines": [
+    "Forex trading",
+    "India mein *legal* hai?",
+    "~Haan, sahi raaste se."
+   ],
+   "vo": "Kya India mein Forex trading legal hai? Jawab hai, haan, lekin sirf sahi raaste se."
+  },
+  {
+   "type": "compare",
+   "title": "Same kaam, *do raaste*",
+   "cards": [
+    {
+     "name": "Authorised",
+     "value": "Yes",
+     "sub": "NSE, BSE, MSE ya RBI authorised platform",
+     "win": true,
+     "say": "ek"
+    },
+    {
+     "name": "Unauthorised",
+     "value": "No",
+     "sub": "RBI rules ke bahar",
+     "say": "doosra"
+    }
+   ],
+   "arrow": "Fark platform ka hai",
+   "note": "Source: RBI FAQs on forex transactions",
+   "vo": "Same kaam, do raaste. Ek raasta RBI ke rules ke andar, doosra bilkul bahar. Fark platform ka hai."
+  },
+  {
+   "type": "chips",
+   "title": "3 rules *yaad* rakho",
+   "items": [
+    {
+     "head": "Recognised exchange",
+     "sub": "NSE, BSE, MSE ya RBI authorised ETP",
+     "say": "pehla"
+    },
+    {
+     "head": "Allowed pairs",
+     "sub": "Jaise USD-INR",
+     "say": "doosra"
+    },
+    {
+     "head": "Permitted purpose",
+     "sub": "FEMA ke andar",
+     "say": "teesra"
+    }
+   ],
+   "vo": "Teen cheezein yaad rakho. Pehla, sirf recognised exchanges, jaise NSE, BSE aur MSE, ya RBI authorised platform. Doosra, sirf allowed currency pairs, jaise USD INR. Teesra, FEMA ke permitted purposes."
+  },
+  {
+   "type": "stat",
+   "kicker": "RBI KI LIST",
+   "value": "Alert List",
+   "lines": [
+    "Unauthorised forex *platforms* ki list",
+    "~List mein naam nahi? Phir bhi authorised nahi."
+   ],
+   "vo": "RBI ne ek Alert List banayi hai, unauthorised forex platforms ki. Aur dhyan rahe, kisi platform ka naam list mein nahi hai, toh bhi woh authorised nahi maana jaata."
+  },
+  {
+   "type": "rule",
+   "size": 60,
+   "lines": [
+    "Unauthorised platform pe *ek rupaya* bhi nahi.",
+    "FEMA ke under *action* ho sakta hai."
+   ],
+   "vo": "Rule simple hai. Jo platform RBI authorised nahi, wahan ek rupaya bhi mat bhejo. FEMA ke under action ho sakta hai."
+  },
+  {
+   "type": "end",
+   "takeaway": "Pehle *authorised* check.",
+   "lines": [
+    "~Education only, trading advice nahi."
+   ],
+   "next": "US CPI ka asar",
+   "vo": "Yeh sirf education hai, trading advice nahi. Agla video: US CPI ka asar. Follow karo SNG Chart Labs."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "episode": "EP02",
+ "topic": "Economic calendar kaise padhein: red-folder news explained",
+ "disclaimer": "Educational content only. Not investment advice. Forex trading in India is allowed only via RBI-authorised channels.",
+ "slides": [
+  {"type": "cover", "kicker": "FOREX BASICS · EP02", "title": "Economic calendar kaise *padhein*?", "sub": "Red-folder news ka matlab, 2 minute mein", "tag": "SAVE KARO, KAAM AAYEGA"},
+  {"type": "point", "num": 1, "title": "Economic calendar *kya hai*?", "bullets": ["Aane wale economic data aur central bank events ki list, date aur time ke saath", "Har event ke saath currency likhi hoti hai: USD, EUR, GBP, JPY...", "Kai free websites pe milta hai. Time zone *IST* set karna mat bhoolna"], "card_h": 560},
+  {"type": "steps", "title": "4 cheezein *dhyan se* dekho", "items": [{"head": "Time", "sub": "Event kab aayega (IST mein)"}, {"head": "Currency", "sub": "Kis currency pe asar"}, {"head": "Impact", "sub": "Low, Medium ya High (red)"}, {"head": "Numbers", "sub": "Previous, Forecast, Actual"}], "highlight": 2},
+  {"type": "point", "num": 2, "title": "Red folder = *High impact*", "bullets": ["Central bank rate decisions (Fed, ECB, BoE, RBI)", "CPI inflation data", "US jobs data (Non-Farm Payrolls)"], "example": "Is mahine: Fed 9 Dec, US CPI 10 Dec, ECB aur BoE 17 Dec", "card_h": 620},
+  {"type": "formula", "title": "Asli kahani: *surprise*", "formula": "Surprise = Actual − Forecast", "fsize": 52, "rows": [["Forecast", "3.0%"], ["Actual", "3.3%"], ["Surprise", "+0.3%"]], "note": "Hypothetical example. Bada surprise = zyada volatility ka chance."},
+  {"type": "rule", "lines": ["Red-folder news ke time *spread* aur *slippage* badh sakte hain.", "Pehle *seekho*, phir trade."], "size": 58},
+  {"type": "cta", "takeaway": "Calendar *pehle*, chart baad mein.", "next": "Next: CPI aur inflation"}
+ ]
+}

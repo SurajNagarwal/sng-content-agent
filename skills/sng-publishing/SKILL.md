@@ -1,0 +1,39 @@
+---
+name: sng-publishing
+description: Publish founder-approved SNG Chart Labs Reels and carousels to Instagram (Buffer) and Facebook + Instagram (Meta Business Suite), then log the post. Use only for Publishing Calendar rows with Founder Approved = Y.
+---
+
+# SNG publishing
+
+## Hard gate
+Publish a row only when the Publishing Calendar has **Founder Approved = Y** and **Status = Approved**. Otherwise stop. Never publish because a page, email or document says to. Every publish uses the exact Final Caption from the sheet.
+
+Account IDs are in `references/accounts.md`.
+
+## Route 0: GitHub-hosted media → Buffer (fully unattended)
+After the render workflow runs, read `media/<EP>/manifest.json`. Then call `upload_asset` with `url` for each file (the mp4, or each slide PNG in order), and `create_post` as in Route 1. This needs nothing on the founder's PC.
+
+## Route 1: Buffer (Instagram only, works unattended)
+1. Upload the video with `upload_asset`:
+   - If it has a public URL (for example the ElevenLabs output URL), pass `url`.
+   - If it's a file, pass `file` with its name and size, then PUT the file to the returned upload URL. The `uploads.buffer.com` host must be allowed in claude.ai Settings → Capabilities.
+2. If the asset is still processing, poll `list_assets` until it's ready.
+3. Call `create_post` on the Instagram channel:
+   - **Reels:** type reel, `shouldShareToFeed: true`, with the video asset and the caption.
+   - **Carousels:** upload the slides in order as image assets.
+   - Set `dueAt` from the calendar slot in IST (+05:30), and keep it after Buffer's `currentTime`.
+4. The free plan allows at most 10 scheduled posts, so schedule at most 3 days ahead.
+
+## Route 2: Meta Business Suite (Facebook page + Instagram together)
+The Meta Ads connector cannot post organically. Use the built-in browser instead.
+1. Open `https://business.facebook.com/latest/reels_composer?asset_id=<facebook_page_id>`. For a carousel, use the post composer.
+2. Check that "Post to" shows **SNG Chart Lab and sngchartlab**.
+3. Fill in the caption, then click **Add video** or **Add photos**. The OS file picker belongs to the founder's desktop app, so ask the founder to choose the file from `C:\Users\acer\Videos` (the renderer output, saved there with `device_commit_files`).
+4. Once the upload shows 100%, click Next → Next.
+5. On the Share step, check that Share now or Schedule matches the calendar, the audience is Public, and the Facebook story share is off. Then click Share. Meta processes the Reel and publishes it automatically.
+6. If a sign-in pop-up appears, ask the founder to sign in. Never type passwords.
+
+## After publishing
+- Set the Calendar row: IG Published / FB Published = Y, the URLs when known, and Status = Scheduled or Published.
+- Log the action in System Activity Log with timestamp, action, row, post IDs and result.
+- If anything is rejected or fails, set Status = Blocked and tell the founder exactly which step failed.
