@@ -16,7 +16,7 @@ Set "force": true to re-render. Jobs with "published": true (already posted) are
 import json, os, pathlib, subprocess, sys, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-SK = ROOT / "skills" / "sng-content-production"
+SK = ROOT / "skills" / "content-production"
 FONTS = SK / "assets" / "fonts"
 REPO = os.environ.get("GITHUB_REPOSITORY", "OWNER/sng-content-agent")
 BRANCH = os.environ.get("GITHUB_REF_NAME", "main")
