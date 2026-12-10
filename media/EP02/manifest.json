@@ -1,0 +1,13 @@
+{
+ "episode": "EP02",
+ "type": "carousel",
+ "files": [
+  "https://raw.githubusercontent.com/SurajNagarwal/sng-content-agent/main/media/EP02/slide_01.png",
+  "https://raw.githubusercontent.com/SurajNagarwal/sng-content-agent/main/media/EP02/slide_02.png",
+  "https://raw.githubusercontent.com/SurajNagarwal/sng-content-agent/main/media/EP02/slide_03.png",
+  "https://raw.githubusercontent.com/SurajNagarwal/sng-content-agent/main/media/EP02/slide_04.png",
+  "https://raw.githubusercontent.com/SurajNagarwal/sng-content-agent/main/media/EP02/slide_05.png",
+  "https://raw.githubusercontent.com/SurajNagarwal/sng-content-agent/main/media/EP02/slide_06.png",
+  "https://raw.githubusercontent.com/SurajNagarwal/sng-content-agent/main/media/EP02/slide_07.png"
+ ]
+}
