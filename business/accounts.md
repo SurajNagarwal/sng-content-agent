@@ -9,6 +9,7 @@ These are IDs, not passwords or tokens. Still, keep the GitHub repo **private**,
 | Drive folder "Branding Color & Font" | `1fgU7GRzlivNrSux-r0c0my7c_15YFJDg` |
 | Buffer organization | `6b18312b7dd088ff0c9da51f` |
 | Buffer Instagram channel (@sngchartlab) | `6b1831c55ead0a865d5bccc4` |
+| Buffer Facebook channel (SNG Chart Lab page) | `6b1acc5d5ead0a865d836c16` (connected 10 Dec 2026; schedule FB copies here) |
 | Facebook page "SNG Chart Lab" | `1400118553190304` |
 | Meta business ID | `1548984529705991` |
 | ElevenLabs voice: Neeraj (Hinglish) | `H9oourY5nVeVuzarh4D5`, model `eleven_v4` |
