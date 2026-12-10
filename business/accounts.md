@@ -1,6 +1,6 @@
 # SNG Chart Labs: accounts and IDs
 
-These are IDs, not passwords or tokens. Still, keep the GitHub repo **private**, or replace them before publishing it.
+These are IDs, not passwords or tokens. The repo is public so Buffer can fetch media; nothing here is a secret.
 
 | What | ID |
 |---|---|
@@ -10,6 +10,7 @@ These are IDs, not passwords or tokens. Still, keep the GitHub repo **private**,
 | Buffer organization | `6b18312b7dd088ff0c9da51f` |
 | Buffer Instagram channel (@sngchartlab) | `6b1831c55ead0a865d5bccc4` |
 | Buffer Facebook channel (SNG Chart Lab page) | `6b1acc5d5ead0a865d836c16` (connected 10 Dec 2026; schedule FB copies here) |
+| Buffer YouTube channel (SNG Chart Lab) | `6b1ad3445ead0a865d841fce` (connected 10 Dec 2026; every Reel also goes here as a Short) |
 | Facebook page "SNG Chart Lab" | `1400118553190304` |
 | Meta business ID | `1548984529705991` |
 | ElevenLabs voice: Neeraj (Hinglish) | `H9oourY5nVeVuzarh4D5`, model `eleven_v4` |
@@ -18,4 +19,4 @@ These are IDs, not passwords or tokens. Still, keep the GitHub repo **private**,
 
 Command Centre tabs: Publishing Calendar, Content Ideas, Video Production, Carousel Production, Voice Library, Analytics, Weekly Reports, Posting and Analysis Plan, System Activity Log, Research Bank, Learning Input.
 
-Posting slots (IST): Reel A 09:00 · Carousel 13:30 · Reel B 19:30.
+Posting slots (IST): see the Publishing Calendar (the slot column is the source of truth).

@@ -1,6 +1,6 @@
 ---
 name: publishing
-description: Publish founder-approved SNG Chart Labs Reels and carousels to Instagram (Buffer) and Facebook + Instagram (Meta Business Suite), then log the post. Use only for Publishing Calendar rows with Founder Approved = Y.
+description: Publish owner-approved Reels and carousels to Instagram, Facebook and YouTube Shorts (Buffer; Meta Business Suite fallback), then log the post. Use only for Publishing Calendar rows with Founder Approved = Y.
 ---
 
 # SNG publishing
@@ -23,6 +23,16 @@ After the render workflow runs, read `media/<EP>/manifest.json`. Then call `uplo
    - **Carousels:** upload the slides in order as image assets.
    - Set `dueAt` from the calendar slot in IST (+05:30), and keep it after Buffer's `currentTime`.
 4. The free plan allows at most 10 scheduled posts, so schedule at most 3 days ahead.
+
+## YouTube Shorts (every Reel)
+Use the Buffer YouTube channel (`business/accounts.md`). For each approved Reel, at the same slot as Instagram:
+- Upload the MP4 with `upload_asset(url=...)` from `media/<EP>/manifest.json`.
+- Run `create_post` with:
+  - `schedulingType` automatic, `mode` customScheduled, `dueAt` = the slot in IST
+  - metadata.youtube: `type` short, `categoryId` "27" (Education), `privacy` public, `madeForKids` false, `notifySubscribers` true, `isAiGenerated` true (the voice is AI)
+  - `title` and `text` (the description), written by the rules in `references/youtube.md`
+- Write the Buffer post ID and title into Publishing Calendar columns Y and Z.
+- Carousels are skipped on YouTube.
 
 ## Route 2: Meta Business Suite (Facebook page + Instagram together)
 The Meta Ads connector cannot post organically. Use the built-in browser instead.

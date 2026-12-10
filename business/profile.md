@@ -46,7 +46,8 @@ The agent reads this file first, every run. It decides what to make, for whom, i
 ## 6. Publishing
 - **Approval:** the owner sets Founder Approved = Y in the Publishing Calendar, or replies "approve EPxx".
 - **Instagram:** Buffer, using media URLs from GitHub.
-- **Facebook:** Meta Business Suite in the owner's browser (the Meta Ads connector cannot post organically). Alternative: connect the Facebook page in Buffer.
+- **Facebook:** Buffer Facebook page channel (Meta Business Suite as a fallback).
+- **YouTube:** Buffer YouTube channel. Every Reel is also posted as a YouTube Short at the same slot. Carousels are not posted to YouTube (no video). See `skills/publishing/references/youtube.md` for titles, descriptions and tags.
 - **Alerts:** a push notification immediately on any blocker, plus a daily summary.
 
 ## 7. Schedule
