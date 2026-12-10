@@ -11,7 +11,7 @@ job.json:
   {"type": "reel", "scenes": "scenes.json", "words": "words.json",
    "voice_url": "https://...mp3"}          # or "voice": "voice.mp3" in the folder
   {"type": "carousel", "spec": "carousel.json"}
-Set "force": true to re-render.
+Set "force": true to re-render. Jobs with "published": true (already posted) are skipped.
 """
 import json, os, pathlib, subprocess, sys, urllib.request
 
@@ -33,7 +33,7 @@ def main():
     for job_path in sorted((ROOT / "episodes").glob("*/job.json")):
         ep = job_path.parent.name; job = json.loads(job_path.read_text())
         out = ROOT / "media" / ep; man = out / "manifest.json"
-        if man.exists() and not job.get("force"):
+        if (man.exists() or job.get("published")) and not job.get("force"):
             continue
         out.mkdir(parents=True, exist_ok=True); files = []
         if job["type"] == "reel":
