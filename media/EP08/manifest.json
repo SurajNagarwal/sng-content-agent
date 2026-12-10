@@ -1,0 +1,14 @@
+{
+ "episode": "EP08",
+ "type": "carousel",
+ "files": [
+  "https://raw.githubusercontent.com/SurajNagarwal/sng-content-agent/main/media/EP08/slide_01.png",
+  "https://raw.githubusercontent.com/SurajNagarwal/sng-content-agent/main/media/EP08/slide_02.png",
+  "https://raw.githubusercontent.com/SurajNagarwal/sng-content-agent/main/media/EP08/slide_03.png",
+  "https://raw.githubusercontent.com/SurajNagarwal/sng-content-agent/main/media/EP08/slide_04.png",
+  "https://raw.githubusercontent.com/SurajNagarwal/sng-content-agent/main/media/EP08/slide_05.png",
+  "https://raw.githubusercontent.com/SurajNagarwal/sng-content-agent/main/media/EP08/slide_06.png",
+  "https://raw.githubusercontent.com/SurajNagarwal/sng-content-agent/main/media/EP08/slide_07.png",
+  "https://raw.githubusercontent.com/SurajNagarwal/sng-content-agent/main/media/EP08/slide_08.png"
+ ]
+}
