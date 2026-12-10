@@ -4,7 +4,7 @@ name: Render SNG content
 on:
   push:
     branches: [main]
-    paths: ["episodes/**", "skills/sng-content-production/scripts/**"]
+    paths: ["episodes/**", "skills/content-production/scripts/**"]
   workflow_dispatch:
 
 permissions:

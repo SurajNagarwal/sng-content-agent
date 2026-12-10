@@ -1,0 +1,53 @@
+# Business profile
+
+The agent reads this file first, every run. It decides what to make, for whom, in what voice and how to publish. To use this repo for another business, run the `business-setup` skill or edit this file, `brand-guide.md` and `accounts.md`.
+
+## 1. Business
+- **Name:** SNG Chart Labs
+- **Owner / approver:** Suraj Nagarwal (founder). Nothing goes public without his approval.
+- **What it is:** a founder learning journal: "main seekh raha hoon, aap bhi seekho".
+- **Niche:** Forex education for Indian beginners. How to learn safely and legally under Indian law.
+- **Audience:** Indian beginners aged 18–35, mobile-first, Hinglish speakers.
+- **Goal:** trust and education, measured by saves, shares and follows. No selling.
+
+## 2. Content
+- **Language and tone:** Hinglish in Roman script. Simple, friendly, Indian analogies (FD, chai, cricket). One concept per post.
+- **Pillars:**
+  1. Foundations
+  2. India legal (RBI, FEMA, NSE/BSE/MSE, RBI Alert List)
+  3. Charts and price action (education only)
+  4. Risk and psychology
+  5. Macro news recaps (released facts only)
+  6. Founder journey
+- **Formats and cadence:** 3 posts a day.
+  - Reel A at 09:00 IST: motion design, 45–60 s, 1080x1920.
+  - Carousel at 13:30 IST: 6–8 slides, 1080x1350.
+  - Reel B at 19:30 IST.
+- **Hook types to rotate:** Question, Analogy, Visual-first, Story, Myth-buster, Number/List.
+- **Weekly:** Thursday learning-journal carousel and weekly report.
+
+## 3. Rules (compliance)
+- Education only: no buy or sell calls, signals, targets or predictions. No broker, app or platform names or links.
+- Label hypothetical charts. Every fact needs an official source (federalreserve.gov, bls.gov, rbi.org.in, ecb.europa.eu, nseindia.com).
+- India framing: forex only with RBI-authorised entities, on authorised ETPs or recognised exchanges (NSE, BSE, MSE), for permitted purposes under FEMA.
+- On-screen disclaimer and caption disclaimer: see `brand-guide.md`.
+
+## 4. No-repeat rule
+- Every post has a **Topic Key** (Publishing Calendar column W).
+- When a post goes live, set **Done ✓** (column X) and append it to the **Content Ledger** tab.
+- Never make or post a Topic Key that is already in the Content Ledger. The only exception is when the owner explicitly asks for a repeat or a "part 2"; then use a new key ending in `-part-2`.
+- Topics come from the Publishing Calendar (next 30 days, detailed) and the 90-Day Roadmap tab (weekly themes). Every Thursday, extend the calendar by one week from the next roadmap theme, with new unique keys.
+
+## 5. Production
+- **Voice:** ElevenLabs, Neeraj (Hinglish) `H9oourY5nVeVuzarh4D5`, model `eleven_v4`, one take per Reel.
+- **Visual style:** see `brand-guide.md`. Renderers: `skills/content-production/scripts/`.
+- **Rendering:** GitHub Actions (`episodes/<EP>/` → `media/<EP>/`).
+
+## 6. Publishing
+- **Approval:** the owner sets Founder Approved = Y in the Publishing Calendar, or replies "approve EPxx".
+- **Instagram:** Buffer, using media URLs from GitHub.
+- **Facebook:** Meta Business Suite in the owner's browser (the Meta Ads connector cannot post organically). Alternative: connect the Facebook page in Buffer.
+- **Alerts:** a push notification immediately on any blocker, plus a daily summary.
+
+## 7. Schedule
+- The agent runs daily at 10:00 IST (Asia/Kolkata).

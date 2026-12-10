@@ -1,5 +1,5 @@
 ---
-name: sng-analytics
+name: analytics
 description: Pull 24h and 7d performance for SNG Chart Labs Instagram and Facebook posts into the Command Centre Analytics tab, compare formats, slots and hooks, and write the weekly report. Use for daily checks and the Thursday review.
 ---
 

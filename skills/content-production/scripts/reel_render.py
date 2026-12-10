@@ -250,7 +250,7 @@ def header(d, t, sc=None, k=0):
     if sc is not None:
         lab = f"{k + 1:02d}   {sc.get('section', SECTION.get(sc['type'], ''))}"
         d.text((64 * S, 74 * S), lab, font=font(26), fill=SKY_D)
-    f2 = font(22); bm = "SNG Chart Labs"; bx = W - 64 * S - d.textlength(bm, font=f2)
+    f2 = font(22); bm = spec.get("brand", os.environ.get("BRAND_NAME", "SNG Chart Labs")); bx = W - 64 * S - d.textlength(bm, font=f2)
     d.ellipse([bx - 22 * S, 84 * S, bx - 10 * S, 96 * S], fill=SKY); d.text((bx, 77 * S), bm, font=f2, fill=MUTED)
     d.rectangle([64 * S, 124 * S, W - 64 * S, 126 * S], fill=RULE)
     d.rectangle([64 * S, 123 * S, 64 * S + (W - 128 * S) * min(1, t / DUR), 127 * S], fill=SKY)

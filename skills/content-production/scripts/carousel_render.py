@@ -101,7 +101,7 @@ def background():
 
 def chrome(d, i):
     t = f"{i:02d} / {TOTAL:02d}"; d.text((64, 58), t, font=font(26), fill=SKY_D)
-    f2 = font(22); bm = "SNG Chart Labs"; bx = W - 64 - d.textlength(bm, font=f2)
+    f2 = font(22); bm = spec.get("brand", os.environ.get("BRAND_NAME", "SNG Chart Labs")); bx = W - 64 - d.textlength(bm, font=f2)
     d.ellipse([bx - 22, 67, bx - 10, 79], fill=SKY); d.text((bx, 60), bm, font=f2, fill=MUTED)
     d.rectangle([64, 106, W - 64, 108], fill=RULE); d.rectangle([64, 105, 64 + (W - 128) * i / TOTAL, 109], fill=SKY)
     # progress dots

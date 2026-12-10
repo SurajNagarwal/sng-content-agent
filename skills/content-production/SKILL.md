@@ -1,11 +1,11 @@
 ---
-name: sng-content-production
+name: content-production
 description: Produce SNG Chart Labs Instagram/Facebook content end to end - research, Hinglish script, Neeraj voiceover on ElevenLabs, branded motion Reel (1080x1920) and carousel (1080x1350) renders, caption and compliance QC. Use when making any SNG Reel, carousel or episode.
 ---
 
 # SNG content production
 
-SNG Chart Labs is a founder learning journal ("main seekh raha hoon, aap bhi seekho") teaching Indian beginners to learn Forex safely and legally. Read `references/brand-guide.md` before making anything; it is locked.
+SNG Chart Labs is a founder learning journal ("main seekh raha hoon, aap bhi seekho") teaching Indian beginners to learn Forex safely and legally. Read `business/brand-guide.md` before making anything; it is locked.
 
 ## Output per day
 - **2 motion Reels:** 45-60 s, 1080x1920, 30 fps, H.264 High 4.1, AAC 48 kHz stereo, faststart. One file works for Instagram Reels, Facebook Reels and YouTube Shorts.
@@ -14,7 +14,11 @@ SNG Chart Labs is a founder learning journal ("main seekh raha hoon, aap bhi see
 ## Steps
 
 ### 1. Pick the topic
-Take the next row from the Publishing Calendar in the Command Centre sheet (IDs in `references/accounts.md`). Check the facts on official sources first (federalreserve.gov, ecb.europa.eu, rbi.org.in, bls.gov, sebi.gov.in) and write each source into the production row. For a date-driven topic (CPI, a rate decision), use only released numbers.
+Read `business/profile.md` first: it sets the niche, language, pillars, cadence and rules. Everything SNG-specific below is that profile's example.
+
+**No repeats.** Before scripting, check the row's Topic Key against the Content Ledger tab. If it is already there, don't make it: pick the next unused topic and log the swap. Never re-voice or re-render an episode that already has `media/<EP>/manifest.json`.
+
+Take the next row from the Publishing Calendar in the Command Centre sheet (IDs in `business/accounts.md`). Check the facts on official sources first (federalreserve.gov, ecb.europa.eu, rbi.org.in, bls.gov, sebi.gov.in) and write each source into the production row. For a date-driven topic (CPI, a rate decision), use only released numbers.
 
 ### 2. Write the script (Hinglish, Roman script)
 - Hook in the first 2 seconds: a question or an Indian everyday analogy (FD, bank, chai, cricket).
@@ -73,7 +77,7 @@ Write a spec (`references/spec-format.md`, example `examples/EP02_carousel.json`
 - Run `ffprobe` and check: 1080x1920, 30 fps, h264 High, aac 48000 2ch.
 - Write the caption: hook line, 2-3 short Hinglish lines, the takeaway, a next/follow CTA, the full disclaimer, and 6-10 hashtags.
 - Set the Calendar status to **Ready for Review** and fill in the Final Caption. Log the action in System Activity Log.
-- Publishing is a separate skill (`sng-publishing`) and only runs after Founder Approved = Y.
+- Publishing is a separate skill (`publishing`) and only runs after Founder Approved = Y.
 
 ## Files
 - `scripts/reel_render.py`: motion Reel renderer. Scene types: hook, compare, stat, chart, chips, bullets, rule, end.
