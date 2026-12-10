@@ -1,0 +1,112 @@
+{
+ "episode": "EP05",
+ "topic": "Myth vs Fact: Forex se jaldi paisa, aur RBI Alert List kya hai",
+ "disclaimer": "Educational content only. Not investment advice. Forex trading in India is allowed only via RBI-authorised channels.",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "MYTH VS FACT · EP05",
+   "title": "Forex se *jaldi paisa*?",
+   "sub": "4 myths, aur RBI Alert List ka sach",
+   "tag": "SAVE KARO, SHARE KARO"
+  },
+  {
+   "type": "compare",
+   "title": "Myth 1: *Guaranteed* profit",
+   "cards": [
+    {
+     "name": "Myth",
+     "value": "Pakka",
+     "points": [
+      "\"Daily 2% pakka\"",
+      "\"Loss ka chance nahi\""
+     ]
+    },
+    {
+     "name": "Fact",
+     "value": "Risk",
+     "points": [
+      "Har trade mein loss possible",
+      "Guaranteed return = red flag"
+     ],
+     "win": true
+    }
+   ],
+   "win_label": "FACT",
+   "note": "Jo guarantee de, wahin ruk jao."
+  },
+  {
+   "type": "point",
+   "num": 2,
+   "title": "Myth 2: *Koi bhi* app chalega",
+   "bullets": [
+    "India mein forex sirf RBI-authorised entities ke through",
+    "Sirf authorised ETPs ya recognised exchanges: NSE, BSE, MSE",
+    "Sirf FEMA ke permitted purposes ke liye"
+   ],
+   "example": "Unauthorised platform pe paisa bhejna FEMA ke under action la sakta hai",
+   "card_h": 640
+  },
+  {
+   "type": "point",
+   "num": 3,
+   "title": "RBI *Alert List* kya hai?",
+   "bullets": [
+    "RBI ki public list: unauthorised forex trading platforms aur websites",
+    "RBI ki website (rbi.org.in) pe milti hai, time-time pe update hoti hai",
+    "Platform use karne se pehle check karo"
+   ],
+   "card_h": 560
+  },
+  {
+   "type": "point",
+   "num": 4,
+   "title": "Myth 3: List mein nahi = *safe*",
+   "bullets": [
+    "Galat! RBI kehta hai: list exhaustive nahi hai",
+    "List mein naam nahi, toh bhi authorised nahi maana jaata",
+    "Authorisation alag se verify karo"
+   ],
+   "example": "Check: RBI-authorised entity? Recognised exchange? Permitted purpose?",
+   "card_h": 620
+  },
+  {
+   "type": "compare",
+   "title": "Myth 4: *Jaldi* seekh jaunga",
+   "cards": [
+    {
+     "name": "Myth",
+     "value": "1 hafta",
+     "points": [
+      "Course + signal = paisa",
+      "Shortcuts kaam karte hain"
+     ]
+    },
+    {
+     "name": "Fact",
+     "value": "Mahine",
+     "points": [
+      "Basics, risk, psychology",
+      "Pehle seekho, chhota risk"
+     ],
+     "win": true
+    }
+   ],
+   "win_label": "FACT",
+   "note": "Learning journal: main bhi seekh raha hoon."
+  },
+  {
+   "type": "rule",
+   "lines": [
+    "*Guarantee* = red flag.",
+    "Pehle *RBI Alert List* check karo."
+   ],
+   "size": 58
+  },
+  {
+   "type": "cta",
+   "takeaway": "Jaldi paisa *myth* hai, seekhna *fact*.",
+   "next": "Next: Risk management"
+  }
+ ]
+}

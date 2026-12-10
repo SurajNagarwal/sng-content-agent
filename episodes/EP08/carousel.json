@@ -1,0 +1,115 @@
+{
+ "episode": "EP08",
+ "topic": "Pip, Lot aur Position Size basics (INR pair examples)",
+ "disclaimer": "Educational content only. Not investment advice. Forex trading in India is allowed only via RBI-authorised channels.",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "FOREX BASICS · EP08",
+   "title": "Pip, Lot aur *Position size*",
+   "sub": "USD-INR example se, 2 minute mein",
+   "tag": "SAVE KARO, KAAM AAYEGA"
+  },
+  {
+   "type": "point",
+   "num": 1,
+   "title": "Pip / Tick *kya hai*?",
+   "bullets": [
+    "Price ka sabse chhota move",
+    "Major pairs mein ise *pip* kehte hain",
+    "NSE USD-INR futures mein tick size: ₹0.0025 (0.25 paise)"
+   ],
+   "example": "Source: NSE currency derivatives contract specifications",
+   "card_h": 600
+  },
+  {
+   "type": "point",
+   "num": 2,
+   "title": "Lot *kya hai*?",
+   "bullets": [
+    "Trade ki ek standard unit",
+    "NSE USD-INR futures: 1 lot = 1,000 USD",
+    "Lot jitne zyada, har move ka asar utna bada"
+   ],
+   "card_h": 540
+  },
+  {
+   "type": "formula",
+   "title": "Ek tick ki *value*",
+   "formula": "Tick value = Tick size × Lot size",
+   "fsize": 46,
+   "rows": [
+    [
+     "Tick size",
+     "₹0.0025"
+    ],
+    [
+     "Lot size",
+     "1,000 USD"
+    ],
+    [
+     "1 tick (1 lot)",
+     "₹2.50"
+    ]
+   ],
+   "note": "NSE specs ke hisaab se calculation. Trade advice nahi."
+  },
+  {
+   "type": "formula",
+   "title": "Move ka *asar*",
+   "formula": "P/L = Ticks × Tick value × Lots",
+   "fsize": 44,
+   "rows": [
+    [
+     "Move",
+     "₹0.10 = 40 ticks"
+    ],
+    [
+     "1 lot",
+     "40 × ₹2.50 = ₹100"
+    ],
+    [
+     "5 lots",
+     "₹500"
+    ]
+   ],
+   "note": "Hypothetical example. Charges aur slippage alag."
+  },
+  {
+   "type": "steps",
+   "title": "Position size *4 steps*",
+   "items": [
+    {
+     "head": "Capital",
+     "sub": "Total account kitna"
+    },
+    {
+     "head": "Risk %",
+     "sub": "Ek trade pe kitna (chhota)"
+    },
+    {
+     "head": "Stop distance",
+     "sub": "Kitne ticks door"
+    },
+    {
+     "head": "Lots",
+     "sub": "Risk ÷ (ticks × tick value)"
+    }
+   ],
+   "highlight": 4
+  },
+  {
+   "type": "rule",
+   "lines": [
+    "Lots *risk* se decide karo,",
+    "*mood* se nahi."
+   ],
+   "size": 58
+  },
+  {
+   "type": "cta",
+   "takeaway": "Pehle *tick value*, phir lot size.",
+   "next": "Next: Stop loss"
+  }
+ ]
+}

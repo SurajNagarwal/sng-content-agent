@@ -1,0 +1,150 @@
+{
+ "episode": "EP03",
+ "series": "LEARNING JOURNAL",
+ "topic": "US CPI November 2026 recap: inflation, interest rate aur currency ka connection",
+ "disclaimer": "Educational content only. Not investment advice.",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "US CPI · NOV 2026",
+   "size": 84,
+   "lines": [
+    "Mehngai *kam* hui,",
+    "phir bhi *3.7%*?",
+    "~Chalo samjhte hain."
+   ],
+   "vo": "America mein mehngai ek mahine mein kam hui, phir bhi saal bhar ka number three point seven percent? Chalo samjhte hain."
+  },
+  {
+   "type": "stat",
+   "kicker": "CPI · 10 DEC RELEASE",
+   "value": "-0.1%",
+   "dir": "down",
+   "lines": [
+    "Ek mahine mein, *November* 2026",
+    "~Saal bhar: 3.7%"
+   ],
+   "vo": "Das December ko BLS ne November ka CPI data diya. Ek mahine mein prices minus point one percent gire, lekin saal bhar mein abhi bhi three point seven percent upar hain."
+  },
+  {
+   "type": "compare",
+   "title": "Headline vs *Core*",
+   "cards": [
+    {
+     "name": "Headline",
+     "value": "3.7%",
+     "sub": "Sab kuch, energy aur food bhi",
+     "say": "headline"
+    },
+    {
+     "name": "Core",
+     "value": "2.9%",
+     "sub": "Food aur energy hata ke",
+     "say": "core"
+    }
+   ],
+   "arrow": "Saal bhar ka badlav",
+   "note": "Source: BLS CPI release, 10 Dec 2026",
+   "vo": "Headline number mein sab kuch aata hai. Core mein food aur energy hata dete hain, aur woh two point nine percent hai. Core ek mahine mein point two percent badha."
+  },
+  {
+   "type": "chips",
+   "title": "Monthly dip *kyun*?",
+   "items": [
+    {
+     "head": "Energy -4.6%",
+     "sub": "Fuel sasta hua",
+     "say": "energy"
+    },
+    {
+     "head": "Gasoline -8.6%",
+     "sub": "Petrol pump pe raahat",
+     "say": "petrol"
+    },
+    {
+     "head": "Food +0.5%",
+     "sub": "Khana mehnga hua",
+     "say": "khana"
+    }
+   ],
+   "vo": "Dip kyun aaya? Energy minus four point six percent, petrol jaisa gasoline minus eight point six percent. Lekin khana point five percent mehnga hua."
+  },
+  {
+   "type": "chart",
+   "section": "CONNECTION",
+   "title": "Inflation → rate → *currency*",
+   "candles": [
+    [
+     100,
+     100.5,
+     99.7,
+     100.3
+    ],
+    [
+     100.3,
+     100.7,
+     100.0,
+     100.5
+    ],
+    [
+     100.5,
+     100.8,
+     100.2,
+     100.4
+    ],
+    [
+     100.4,
+     100.6,
+     100.1,
+     100.3
+    ],
+    [
+     100.3,
+     101.9,
+     99.2,
+     99.6
+    ],
+    [
+     99.6,
+     100.9,
+     99.3,
+     100.7
+    ],
+    [
+     100.7,
+     101.0,
+     100.1,
+     100.2
+    ]
+   ],
+   "marks": [
+    {
+     "i": 4,
+     "label": "DATA RELEASE",
+     "pos": "top",
+     "color": "sky",
+     "word": "CPI"
+    },
+    {
+     "i": 5,
+     "label": "BADI CANDLES",
+     "pos": "bottom",
+     "color": "amber",
+     "word": "volatility"
+    }
+   ],
+   "note": "Hypothetical chart, sirf samjhane ke liye",
+   "build": 3.0,
+   "vo": "Connection samjho. Inflation se interest rate ki expectations badalti hain, aur rate expectations se currency pe asar padta hai. Isiliye CPI din pe volatility badh sakti hai."
+  },
+  {
+   "type": "end",
+   "takeaway": "Number ke saath *context* padho.",
+   "lines": [
+    "~Education only, trading advice nahi."
+   ],
+   "next": "Risk management",
+   "vo": "Yeh sirf education hai, trading advice nahi. Agla video: risk management. Follow karo SNG Chart Labs."
+  }
+ ]
+}
