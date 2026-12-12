@@ -39,7 +39,7 @@ The agent reads this file first, every run. It decides what to make, for whom, i
 - Topics come from the Publishing Calendar (next 30 days, detailed) and the 90-Day Roadmap tab (weekly themes). Every Thursday, extend the calendar by one week from the next roadmap theme, with new unique keys.
 
 ## 5. Production
-- **Voice:** ElevenLabs, Neeraj (Hinglish) `H9oourY5nVeVuzarh4D5`, model `eleven_v4`, one take per Reel.
+- **Voice:** Azure AI Speech (free F0 tier, 500K characters a month), `hi-IN-MadhurNeural`, one take per Reel, voiced in GitHub Actions by `tools/tts.py`. Before 13 Dec 2026: ElevenLabs Neeraj.
 - **Visual style:** see `brand-guide.md`. Renderers: `skills/content-production/scripts/`.
 - **Rendering:** GitHub Actions (`episodes/<EP>/` → `media/<EP>/`).
 

@@ -20,17 +20,22 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: Install ffmpeg and Pillow
+      - name: Install ffmpeg, Pillow and the Azure Speech SDK
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install --quiet "pillow>=10"
-      - name: Render new episodes
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libssl-dev libasound2-dev
+          pip install --quiet "pillow>=10" "azure-cognitiveservices-speech>=1.40"
+      - name: Voice and render new episodes
+        env:
+          # Azure AI Speech (free F0 tier). Add both under Settings > Secrets and variables > Actions.
+          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+          AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
         run: python3 tools/cloud_render.py
-      - name: Commit renders
+      - name: Commit renders and voiceovers
+        if: always()
         run: |
           git config user.name "sng-render-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add media
+          git add media episodes
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
           git commit -m "Render media [skip ci]"
           git push

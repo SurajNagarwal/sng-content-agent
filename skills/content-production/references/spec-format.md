@@ -16,7 +16,9 @@ Text markup used everywhere:
 }
 ```
 
-Every scene needs `vo`: the exact Roman Hinglish words Neeraj says during that scene. The subtitles and scene timings come from the `vo` text matched to the TTS word timings, so the `vo` texts, joined, must equal the full TTS prompt.
+Every scene needs `vo`: the exact Roman Hinglish words spoken during that scene. The subtitles and scene timings come from the `vo` text matched to the TTS word timings by position.
+
+Optional `speak` (Reels voiced by `tools/tts.py`): the same sentence in Devanagari Hindi for the voice, with English terms kept in Latin script and numbers written as words, e.g. `"vo": "Stop loss trading ka brake hai."`, `"speak": "Stop loss ट्रेडिंग का ब्रेक है।"`. Keep about the same number of words as `vo` so the subtitles stay in sync. Without `speak`, the voice reads `vo`.
 
 Animations follow the voice. Each headline line, card, chip and bullet enters at the moment its words are spoken, so put the spoken word in the visual (or set `say`). Key words (`*word*`) pulse with a glow and sparks while they are spoken. Subtitles pop word by word, and a sky wipe runs between scenes.
 

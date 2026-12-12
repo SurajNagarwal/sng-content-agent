@@ -1,6 +1,6 @@
 # Content Agent (Claude skills): example business SNG Chart Labs
 
-An AI content agent for **SNG Chart Labs**, a Hinglish founder learning journal about learning Forex safely and legally in India. It researches, scripts, voices (ElevenLabs, Neeraj), renders branded motion Reels and carousels, publishes after the founder approves (Buffer + Meta Business Suite), and analyses performance. It runs every day at 10:00 IST.
+An AI content agent for **SNG Chart Labs**, a Hinglish founder learning journal about learning Forex safely and legally in India. It researches, scripts, voices (Azure AI Speech, free tier, in GitHub Actions), renders branded motion Reels and carousels, publishes after the founder approves (Buffer + Meta Business Suite), and analyses performance. It runs every day at 10:00 IST.
 
 > Educational content only. Not investment advice. This project never produces buy or sell calls, signals, predictions or broker promotions.
 
@@ -24,7 +24,7 @@ An AI content agent for **SNG Chart Labs**, a Hinglish founder learning journal 
 - **Claude Code:** copy the folders into `~/.claude/skills/` (or `.claude/skills/` in a project).
 
 ## Connectors the agent expects
-Google Sheets + Google Drive (Command Centre), ElevenLabs, Buffer, the built-in browser (Meta Business Suite), and web search.
+Google Sheets + Google Drive (Command Centre), Buffer, the built-in browser (Meta Business Suite), and web search.
 
 To let the agent upload videos to Buffer by itself, allow `uploads.buffer.com` (and `elevenlabsusercontent.com` to fetch renders) under claude.ai Settings → Capabilities.
 

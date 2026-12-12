@@ -1,6 +1,6 @@
 ---
 name: content-production
-description: Produce SNG Chart Labs Instagram/Facebook content end to end - research, Hinglish script, Neeraj voiceover on ElevenLabs, branded motion Reel (1080x1920) and carousel (1080x1350) renders, caption and compliance QC. Use when making any SNG Reel, carousel or episode.
+description: Produce SNG Chart Labs Instagram/Facebook content end to end - research, Hinglish script, Hindi voiceover (Azure AI Speech free tier, voiced in GitHub Actions), branded motion Reel (1080x1920) and carousel (1080x1350) renders, caption and compliance QC. Use when making any SNG Reel, carousel or episode.
 ---
 
 # SNG content production
@@ -34,19 +34,23 @@ Take the next row from the Publishing Calendar in the Command Centre sheet (IDs 
 - The India framing is correct: RBI-authorised entities, recognised exchanges (NSE, BSE, MSE), FEMA, RBI Alert List.
 - The caption ends with the disclaimer from the brand guide.
 
-### 4. Voiceover (ElevenLabs)
-- Voice: **Neeraj**, `H9oourY5nVeVuzarh4D5`, model `eleven_v4`. Never use another voice.
-- Check credits first (`account_get_usage`). About 800 credits per 50-second take.
-- Create one flow per episode (`creative_create_flow`), add a TTS node with the full joined `vo` text, and run it with `generations_count: 1`.
-- Read the word timings from `creative_get_flow_run_status` (the `words` array). Pin the take with `creative_add_flow_asset_node`.
-- If a generation call fails, never repeat it in the same turn, because each call charges.
+### 4. Voiceover (Azure AI Speech, free tier; from 13 Dec 2026)
+The voice is made inside the GitHub render workflow (`tools/tts.py`), not by a connector. Nothing to call: put a `tts` block in `job.json` (step 5) and push.
+- Voice: the one set in `business/brand-guide.md` (default `hi-IN-MadhurNeural`, male). Same voice on every Reel.
+- **Free allowance:** 500,000 characters a month on the F0 tier. A Reel is about 800–900 characters (≈ 3 Reels a day = 80K a month). Each episode writes `episodes/<EP>/tts.json` with the characters used. If a month's total in `tts.json` files passes 400K, warn the owner.
+- **What it reads:** each scene's `speak` if set, otherwise its `vo`. hi-IN voices read Devanagari far better than Roman Hinglish, so give every Reel scene a `speak` line in Devanagari Hindi, saying the same words as `vo`, and keep English terms in Latin ("stop loss", "R:R", "NSE"). Write numbers as words. Subtitles still come from `vo`.
+- Word timings come back with the audio and are saved as `words.json`. `voice.mp3`, `words.json` and `tts.json` are committed, so a take is never made twice.
+- If the workflow fails with "AZURE_SPEECH_KEY / AZURE_SPEECH_REGION are not set" or an Azure error, don't retry in a loop: tell the owner and leave the row at Script Ready.
+- ElevenLabs (Neeraj `H9oourY5nVeVuzarh4D5`, `eleven_v4`) is retired for new Reels. Use it only if the owner asks. EP01–EP15 keep their ElevenLabs voices; never re-voice them.
 
 ### 5. Render the Reel
 The motion design is word-synced. Lines, cards, chips and chart marks animate in when Neeraj says the matching word, highlighted words pulse while they are spoken, and subtitles pop word by word over floating particles, with a sky wipe between scenes. Write scene visuals that reuse the spoken words, and use `say` / `word` (see the spec) to pin a trigger.
 
 **Path C, GitHub Actions (preferred, works in the cloud).**
-1. Commit `episodes/<EP>/scenes.json`, `words.json` and `job.json` to the repo. Put the ElevenLabs audio URL in `voice_url` (it expires in about 2 hours), or commit `voice.mp3`.
-2. The `Render SNG content` workflow renders the episode and commits `media/<EP>/` plus `manifest.json` with public URLs.
+1. Commit `episodes/<EP>/scenes.json` and `job.json` to the repo:
+   `{"type": "reel", "scenes": "scenes.json", "words": "words.json", "tts": {"provider": "azure", "voice": "hi-IN-MadhurNeural", "rate": "+0%"}}`
+   (Older form, still supported: `voice_url` with an audio URL, or a committed `voice.mp3` plus `words.json`.)
+2. The `Render SNG content` workflow voices the episode, renders it, and commits `media/<EP>/` with `manifest.json` (public URLs) and the voice files. A Reel with no voice fails instead of rendering silent. The other episodes still render.
 3. Pass those URLs to Buffer `upload_asset(url=...)`.
 
 **Path A, the ElevenLabs sandbox (unattended).**

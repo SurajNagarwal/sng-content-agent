@@ -17,7 +17,7 @@ Ask the following in a few short rounds. Skip anything already answered, and off
 5. **Formats and cadence:** Reels, carousels, posts; how many per day; time slots and time zone.
 6. **Rules and compliance:** legal or industry rules, disclaimers, claims to avoid, required sources.
 7. **Brand:** colours (hex), font (an uploaded font file or a Google Font), logo or name treatment, example posts or videos they like.
-8. **Voice:** ElevenLabs voice (pick from `creative_list_voices`) and the number of takes.
+8. **Voice:** an Azure AI Speech neural voice for the business's language (free F0 tier; the owner adds `AZURE_SPEECH_KEY` and `AZURE_SPEECH_REGION` as GitHub Actions secrets). ElevenLabs is optional and paid.
 9. **Publishing:** platforms, tools (Buffer, Meta Business Suite and so on), whether everything needs approval (recommended: yes), and the notification preference.
 10. **Data:** the Google Sheet to use, or create one with the same tabs as the template: Publishing Calendar, Content Ledger, 90-Day Roadmap, Analytics, Weekly Reports, System Activity Log.
 

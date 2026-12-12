@@ -14,7 +14,7 @@ Every Reel (vertical, 1080x1920, under 3 min) is also posted as a YouTube Short 
 1. The first 2 lines are the hook plus the core idea (they show above "more").
 2. Then a 2–4 line summary in Hinglish, and the source line for news facts.
 3. Then the subscribe CTA: "🔔 Subscribe karo: SNG Chart Labs, daily 3 short Forex lessons in Hinglish."
-4. Then the full disclaimer from `business/brand-guide.md` plus "Voiceover is AI-generated (ElevenLabs)."
+4. Then the full disclaimer from `business/brand-guide.md` plus "Voiceover is AI-generated (Azure AI Speech)." (EP01–EP15 used ElevenLabs: name the provider in that episode's `tts.json`, or ElevenLabs if there is none.)
 5. Then a `Keywords:` line with 5–8 search phrases (Hindi and English).
 6. Last, 5–6 hashtags: `#Shorts`, `#ForexHindi`, two topic tags and `#SNGChartLabs`. The first 3 appear above the title.
 

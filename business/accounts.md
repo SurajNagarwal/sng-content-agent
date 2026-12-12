@@ -13,7 +13,8 @@ These are IDs, not passwords or tokens. The repo is public so Buffer can fetch m
 | Buffer YouTube channel (SNG Chart Lab) | `6b1ad3445ead0a865d841fce` (connected 10 Dec 2026; every Reel also goes here as a Short) |
 | Facebook page "SNG Chart Lab" | `1400118553190304` |
 | Meta business ID | `1548984529705991` |
-| ElevenLabs voice: Neeraj (Hinglish) | `H9oourY5nVeVuzarh4D5`, model `eleven_v4` |
+| Voiceover: Azure AI Speech (free F0) | voice `hi-IN-MadhurNeural`. The key and region are GitHub Actions secrets `AZURE_SPEECH_KEY` and `AZURE_SPEECH_REGION`; never write them here |
+| ElevenLabs voice (retired 12 Dec 2026): Neeraj | `H9oourY5nVeVuzarh4D5`, model `eleven_v4` |
 | ElevenLabs EP01 flow (reference template) | `vgv3tjyNl2deEoTOuQzl` |
 | Local video folder (founder's PC) | `C:\Users\acer\Videos` |
 

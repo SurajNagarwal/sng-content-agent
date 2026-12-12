@@ -9,11 +9,19 @@ download the voiceover (if any), render the Reel or carousel and write:
 
 job.json:
   {"type": "reel", "scenes": "scenes.json", "words": "words.json",
+   "tts": {"provider": "azure", "voice": "hi-IN-MadhurNeural"}}   # voiced here (tools/tts.py)
+  {"type": "reel", "scenes": "scenes.json", "words": "words.json",
    "voice_url": "https://...mp3"}          # or "voice": "voice.mp3" in the folder
   {"type": "carousel", "spec": "carousel.json"}
 Set "force": true to re-render. Jobs with "published": true (already posted) are skipped.
+A "tts" job is voiced once: voice.mp3 and words.json are committed and reused after that.
+A Reel is never rendered without a voice: if the voice is missing the episode fails
+and the others still render.
 """
-import json, os, pathlib, subprocess, sys, urllib.request
+import json, os, pathlib, subprocess, sys, traceback, urllib.request
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import tts  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 SK = ROOT / "skills" / "content-production"
@@ -28,32 +36,52 @@ def run(cmd, env):
     subprocess.run(cmd, check=True, env={**os.environ, **{k: str(v) for k, v in env.items()}})
 
 
+def render(job_path):
+    ep = job_path.parent.name; job = json.loads(job_path.read_text())
+    out = ROOT / "media" / ep; man = out / "manifest.json"
+    if (man.exists() or job.get("published")) and not job.get("force"):
+        return False
+    files = []
+    if job["type"] == "reel":
+        voice = job_path.parent / job.get("voice", "voice.mp3")
+        if job.get("tts") and not voice.exists():
+            tts.make_voiceover(job_path.parent, job)
+        if job.get("voice_url") and not voice.exists():
+            urllib.request.urlretrieve(job["voice_url"], voice)
+        if not voice.exists():
+            raise SystemExit(f"{ep}: no voiceover (add a tts block, voice_url or voice.mp3)")
+        out.mkdir(parents=True, exist_ok=True)
+        name = f"{ep}.mp4"
+        run([sys.executable, SK / "scripts" / "reel_render.py"], {
+            "FONT_DIR": FONTS, "SCENES_FILE": job_path.parent / job.get("scenes", "scenes.json"),
+            "WORDS_FILE": job_path.parent / job.get("words", "words.json"),
+            "VOICE": voice if voice.exists() else "", "OUT": out, "OUTNAME": name})
+        files = [name]
+    elif job["type"] == "carousel":
+        out.mkdir(parents=True, exist_ok=True)
+        run([sys.executable, SK / "scripts" / "carousel_render.py"], {
+            "FONT_DIR": FONTS, "SPEC_FILE": job_path.parent / job.get("spec", "carousel.json"), "OUT": out})
+        files = sorted(p.name for p in out.glob("slide_*.png"))
+    man.write_text(json.dumps({"episode": ep, "type": job["type"],
+                               "files": [f"{RAW}/media/{ep}/{f}" for f in files]}, indent=1))
+    return True
+
+
 def main():
-    done = []
+    done, failed = [], []
     for job_path in sorted((ROOT / "episodes").glob("*/job.json")):
-        ep = job_path.parent.name; job = json.loads(job_path.read_text())
-        out = ROOT / "media" / ep; man = out / "manifest.json"
-        if (man.exists() or job.get("published")) and not job.get("force"):
-            continue
-        out.mkdir(parents=True, exist_ok=True); files = []
-        if job["type"] == "reel":
-            voice = job_path.parent / job.get("voice", "voice.mp3")
-            if job.get("voice_url") and not voice.exists():
-                urllib.request.urlretrieve(job["voice_url"], voice)
-            name = f"{ep}.mp4"
-            run([sys.executable, SK / "scripts" / "reel_render.py"], {
-                "FONT_DIR": FONTS, "SCENES_FILE": job_path.parent / job.get("scenes", "scenes.json"),
-                "WORDS_FILE": job_path.parent / job.get("words", "words.json"),
-                "VOICE": voice if voice.exists() else "", "OUT": out, "OUTNAME": name})
-            files = [name]
-        elif job["type"] == "carousel":
-            run([sys.executable, SK / "scripts" / "carousel_render.py"], {
-                "FONT_DIR": FONTS, "SPEC_FILE": job_path.parent / job.get("spec", "carousel.json"), "OUT": out})
-            files = sorted(p.name for p in out.glob("slide_*.png"))
-        man.write_text(json.dumps({"episode": ep, "type": job["type"],
-                                   "files": [f"{RAW}/media/{ep}/{f}" for f in files]}, indent=1))
-        done.append(ep)
+        try:
+            if render(job_path):
+                done.append(job_path.parent.name)
+        except BaseException as e:  # SystemExit included: one bad episode must not stop the rest
+            if isinstance(e, KeyboardInterrupt):
+                raise
+            traceback.print_exc()
+            failed.append(f"{job_path.parent.name} ({e})")
     print("rendered:", ", ".join(done) or "nothing new")
+    if failed:
+        print("FAILED:", "; ".join(failed))
+        sys.exit(1)
 
 
 if __name__ == "__main__":
