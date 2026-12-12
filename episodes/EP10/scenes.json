@@ -1,0 +1,260 @@
+{
+ "episode": "EP10",
+ "series": "LEARNING JOURNAL",
+ "topic": "Support and Resistance: price kahan react karta hai",
+ "disclaimer": "Educational content only. Not investment advice.",
+ "tail": 0.8,
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "CHARTS · ANALOGY",
+   "size": 84,
+   "lines": [
+    "Ball *neeche* jaake",
+    "wapas *uchhalti* hai.",
+    "~Chart pe bhi yahi."
+   ],
+   "vo": "Ek ball ko zameen pe giraao. Woh neeche jaake wapas uchhalti hai. Chart pe bhi kuch aisa hi hota hai, aur isse kehte hain support."
+  },
+  {
+   "type": "chart",
+   "section": "SAMJHO",
+   "title": "*Support* = farsh",
+   "candles": [
+    [
+     104,
+     104.4,
+     102.8,
+     103.1
+    ],
+    [
+     103.1,
+     103.4,
+     101.6,
+     101.9
+    ],
+    [
+     101.9,
+     102.2,
+     100.3,
+     100.6
+    ],
+    [
+     100.6,
+     101.9,
+     100.1,
+     101.6
+    ],
+    [
+     101.6,
+     103.0,
+     101.3,
+     102.7
+    ],
+    [
+     102.7,
+     104.2,
+     102.4,
+     103.9
+    ]
+   ],
+   "levels": [
+    {
+     "y": 100.3,
+     "label": "SUPPORT ZONE",
+     "color": "sky",
+     "at": 2.0
+    }
+   ],
+   "marks": [
+    {
+     "i": 2,
+     "label": "RUKA",
+     "pos": "bottom",
+     "color": "sky",
+     "word": "ruka"
+    },
+    {
+     "i": 4,
+     "label": "BUYERS ACTIVE",
+     "pos": "top",
+     "color": "up",
+     "word": "buyers"
+    }
+   ],
+   "note": "Hypothetical chart, sirf samjhane ke liye",
+   "build": 2.5,
+   "vo": "Support woh zone hai jahan pehle price girte girte ruka aur wapas upar gaya, kyunki wahan buyers active ho gaye the."
+  },
+  {
+   "type": "chart",
+   "section": "SAMJHO",
+   "title": "*Resistance* = chhat",
+   "candles": [
+    [
+     100,
+     101.4,
+     99.7,
+     101.1
+    ],
+    [
+     101.1,
+     102.6,
+     100.8,
+     102.3
+    ],
+    [
+     102.3,
+     103.8,
+     102.0,
+     103.5
+    ],
+    [
+     103.5,
+     104.0,
+     102.4,
+     102.7
+    ],
+    [
+     102.7,
+     103.0,
+     101.3,
+     101.6
+    ],
+    [
+     101.6,
+     101.9,
+     100.2,
+     100.5
+    ]
+   ],
+   "levels": [
+    {
+     "y": 104.0,
+     "label": "RESISTANCE ZONE",
+     "color": "down",
+     "at": 1.0
+    }
+   ],
+   "marks": [
+    {
+     "i": 3,
+     "label": "RUKA",
+     "pos": "top",
+     "color": "down",
+     "word": "ruka"
+    }
+   ],
+   "note": "Hypothetical chart, sirf samjhane ke liye",
+   "build": 2.5,
+   "vo": "Resistance iska ulta hai, ek chhat jaisa. Jahan price upar jaate jaate ruka aur wapas neeche aaya."
+  },
+  {
+   "type": "chips",
+   "section": "TEEN BAATEIN",
+   "title": "Yaad *rakho*",
+   "items": [
+    {
+     "head": "1. Line nahi, zone",
+     "sub": "Patli line nahi, ek area",
+     "say": "Pehli"
+    },
+    {
+     "head": "2. Zyada react = zyada dikhta",
+     "sub": "Lekin pakka kuch bhi nahi",
+     "say": "Doosri"
+    }
+   ],
+   "vo": "Teen baatein yaad rakho. Pehli: yeh ek patli line nahi, ek zone hota hai. Doosri: jitni baar price kisi zone pe react kare, woh zone utna zyada dikhta hai, lekin pakka kuch bhi nahi."
+  },
+  {
+   "type": "chart",
+   "section": "BAAT 3",
+   "title": "Support *toota*, ab *resistance*",
+   "candles": [
+    [
+     103,
+     103.4,
+     101.9,
+     102.2
+    ],
+    [
+     102.2,
+     102.5,
+     100.9,
+     101.2
+    ],
+    [
+     101.2,
+     101.5,
+     99.0,
+     99.3
+    ],
+    [
+     99.3,
+     100.9,
+     99.0,
+     100.7
+    ],
+    [
+     100.7,
+     101.1,
+     99.6,
+     99.9
+    ],
+    [
+     99.9,
+     100.1,
+     98.3,
+     98.6
+    ]
+   ],
+   "levels": [
+    {
+     "y": 101.0,
+     "label": "ROLE REVERSAL",
+     "color": "sky",
+     "at": 0.6
+    }
+   ],
+   "marks": [
+    {
+     "i": 2,
+     "label": "TOOTA",
+     "pos": "bottom",
+     "color": "down",
+     "word": "toot"
+    },
+    {
+     "i": 4,
+     "label": "AB CHHAT",
+     "pos": "top",
+     "color": "down",
+     "word": "resistance"
+    }
+   ],
+   "note": "Hypothetical chart, sirf samjhane ke liye",
+   "build": 2.5,
+   "vo": "Teesri: jab support toot jaata hai, toh kai baar wahi zone aage chalke resistance ban jaata hai."
+  },
+  {
+   "type": "rule",
+   "section": "YAAD RAKHO",
+   "size": 60,
+   "lines": [
+    "Levels *future* nahi batate.",
+    "Sirf *pehle* ka reaction."
+   ],
+   "vo": "Yeh chart hypothetical hai, sirf samjhane ke liye. Support aur resistance future nahi batate, sirf yeh dikhate hain ki price ne pehle kahan react kiya tha."
+  },
+  {
+   "type": "end",
+   "takeaway": "Line nahi, *zone* dekho.",
+   "lines": [
+    "~Education only, trading advice nahi."
+   ],
+   "next": "Risk-to-reward ratio",
+   "vo": "Aaj ka takeaway: line nahi, zone dekho. Next: risk to reward ratio. Follow aur save karo."
+  }
+ ]
+}

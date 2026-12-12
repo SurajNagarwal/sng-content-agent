@@ -1,0 +1,8 @@
+{
+ "type": "reel",
+ "scenes": "scenes.json",
+ "words": "words.json",
+ "voice_url": "https://elevenlabsusercontent.com/database/workspace/d8264f201dff47f4833180a1d3138519/content_generation/TL3XwV4OAo1ekCKrNj26/7DqvFeX7pMFdPXJ1JJ8c/content.mp3?Expires=1797058800&KeyName=assets-cdn-key-1&Signature=72q2x6hWg_EFazuXJdFYax_Uz0o=",
+ "elevenlabs_flow": "LMfC3fKz3pPuJkHH2f5d",
+ "elevenlabs_generation": "7DqvFeX7pMFdPXJ1JJ8c"
+}

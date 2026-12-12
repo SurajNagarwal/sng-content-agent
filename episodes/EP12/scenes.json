@@ -1,0 +1,85 @@
+{
+ "episode": "EP12",
+ "series": "LEARNING JOURNAL",
+ "topic": "Overtrading: har setup trade karna zaroori nahi",
+ "disclaimer": "Educational content only. Not investment advice.",
+ "tail": 0.8,
+ "scenes": [
+  {
+   "type": "hook",
+   "section": "THE STORY",
+   "kicker": "PSYCHOLOGY · STORY",
+   "size": 80,
+   "lines": [
+    "Plan: sirf *ek* setup.",
+    "Shaam tak *aath* trade?",
+    "~Rohit ki kahani."
+   ],
+   "vo": "Rohit ne subah decide kiya: aaj sirf ek achha setup lunga. Dopahar tak teen trade ho gaye. Shaam tak aath. Kya hua?"
+  },
+  {
+   "type": "stat",
+   "section": "SAMJHO",
+   "kicker": "ISSE KEHTE HAIN",
+   "value": "Overtrading",
+   "lines": [
+    "Plan se *zyada* trade,",
+    "~sirf kyunki screen hil rahi hai."
+   ],
+   "vo": "Isse kehte hain overtrading. Matlab plan se zyada trade karna, sirf isliye ki screen pe kuch hil raha hai."
+  },
+  {
+   "type": "chips",
+   "section": "TEEN NUKSAAN",
+   "title": "Overtrading ke *nuksaan*",
+   "items": [
+    {
+     "head": "Kharcha badhta",
+     "sub": "Har trade pe spread + charges",
+     "say": "Pehla"
+    },
+    {
+     "head": "Thakaan",
+     "sub": "Decisions kamzor",
+     "say": "Doosra"
+    },
+    {
+     "head": "Jaldbaazi",
+     "sub": "Loss wapas laane ki jaldi",
+     "say": "Teesra"
+    }
+   ],
+   "vo": "Overtrading ke teen nuksaan samjho. Pehla: har trade pe spread aur charges lagte hain. Trade jitne zyada, kharcha utna zyada. Doosra: thakaan mein decisions kamzor ho jaate hain. Teesra: ek loss ke baad usse turant wapas laane ki jaldi, aur loss bana deti hai."
+  },
+  {
+   "type": "bullets",
+   "section": "FIX",
+   "title": "Toh kya *karein*?",
+   "items": [
+    "Din ki *limit* pehle likho (max 2)",
+    "Sirf *plan* wale setup",
+    "Limit poori, toh *screen band*"
+   ],
+   "vo": "Toh kya karein? Din ki ek limit pehle se likh lo, jaise maximum do trade. Sirf apne plan wale setup lo. Aur limit poori ho gayi, toh screen band."
+  },
+  {
+   "type": "rule",
+   "section": "YAAD RAKHO",
+   "size": 60,
+   "lines": [
+    "Har move *trade* nahi.",
+    "~Hypothetical kahani."
+   ],
+   "vo": "Yeh kahani hypothetical hai, sirf samjhane ke liye."
+  },
+  {
+   "type": "end",
+   "takeaway": "Kam trade, *behtar* trade.",
+   "lines": [
+    "~Education only, trading advice nahi."
+   ],
+   "next": "Liquidity",
+   "vo": "Aaj ka takeaway: kam trade, behtar trade. Next: liquidity kya hota hai. Follow aur save karo."
+  }
+ ]
+}
