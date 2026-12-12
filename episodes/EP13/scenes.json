@@ -1,0 +1,140 @@
+{
+ "episode": "EP13",
+ "series": "LEARNING JOURNAL",
+ "topic": "Liquidity kya hota hai: price wahan kyun jaata hai",
+ "disclaimer": "Educational content only. Not investment advice.",
+ "tail": 0.8,
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "MARKET · ANALOGY",
+   "size": 84,
+   "lines": [
+    "Mandi mein *bheed*",
+    "subah kyun?",
+    "~Buyers + sellers = liquidity"
+   ],
+   "vo": "Sabzi mandi mein subah sabse zyada bheed kyun hoti hai? Kyunki wahan sabse zyada buyers aur sellers milte hain. Market mein isi ko liquidity kehte hain."
+  },
+  {
+   "type": "stat",
+   "section": "SAMJHO",
+   "kicker": "LIQUIDITY MATLAB",
+   "value": "Aasaani",
+   "lines": [
+    "Price ko zyada *hilaye* bina",
+    "~khareedna ya bechna"
+   ],
+   "vo": "Liquidity matlab, kitni aasaani se aap price ko zyada hilaye bina khareed ya bech sakte ho."
+  },
+  {
+   "type": "compare",
+   "title": "Zyada vs *kam* liquidity",
+   "cards": [
+    {
+     "name": "Zyada liquidity",
+     "value": "Asaan",
+     "sub": "Spread aam taur pe kam",
+     "win": true,
+     "say": "zyada"
+    },
+    {
+     "name": "Kam liquidity",
+     "value": "Jhatke",
+     "sub": "Spread badhta hai",
+     "say": "kam"
+    }
+   ],
+   "arrow": "Bheed = smooth",
+   "note": "Aam taur pe, hamesha nahi",
+   "vo": "Jahan liquidity zyada, wahan spread aam taur pe kam hota hai. Jahan liquidity kam, wahan spread badhta hai aur price jhatke se hil sakta hai."
+  },
+  {
+   "type": "chart",
+   "section": "ON THE CHART",
+   "title": "Orders ki *bheed* kahan?",
+   "candles": [
+    [
+     100,
+     101.2,
+     99.8,
+     101.0
+    ],
+    [
+     101.0,
+     102.4,
+     100.7,
+     102.1
+    ],
+    [
+     102.1,
+     102.3,
+     100.9,
+     101.2
+    ],
+    [
+     101.2,
+     101.9,
+     100.6,
+     101.7
+    ],
+    [
+     101.7,
+     102.5,
+     101.4,
+     102.2
+    ],
+    [
+     102.2,
+     103.3,
+     102.0,
+     102.6
+    ],
+    [
+     102.6,
+     102.8,
+     101.5,
+     101.8
+    ]
+   ],
+   "levels": [
+    {
+     "y": 102.45,
+     "label": "PURANA HIGH: STOPS + ORDERS",
+     "color": "sky",
+     "at": 2.0
+    }
+   ],
+   "marks": [
+    {
+     "i": 5,
+     "label": "TEZ MOVE",
+     "pos": "top",
+     "color": "sun",
+     "word": "tez"
+    }
+   ],
+   "note": "Hypothetical chart, sirf samjhane ke liye",
+   "build": 2.5,
+   "vo": "Chart pe kuch levels ke paas bahut saare orders jama hote hain, jaise purane high aur low, jahan kai log stop loss rakhte hain. Isliye price kai baar un levels tak jaata hai, aur wahan tez movement dikh sakta hai."
+  },
+  {
+   "type": "rule",
+   "size": 60,
+   "lines": [
+    "Liquidity *guarantee* nahi.",
+    "Sirf concept, signal nahi."
+   ],
+   "vo": "Lekin yeh koi guarantee nahi hai. Yeh chart hypothetical hai. Yeh sirf education hai, trading advice nahi."
+  },
+  {
+   "type": "end",
+   "takeaway": "Liquidity = orders ki *bheed*.",
+   "lines": [
+    "~Education only, trading advice nahi."
+   ],
+   "next": "Leverage aur margin",
+   "vo": "Aaj ka takeaway: liquidity matlab orders ki bheed. Next: leverage aur margin. Follow aur save karo."
+  }
+ ]
+}

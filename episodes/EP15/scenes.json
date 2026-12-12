@@ -1,0 +1,190 @@
+{
+ "episode": "EP15",
+ "series": "LEARNING JOURNAL",
+ "topic": "Market Structure: HH, HL aur Break of Structure",
+ "disclaimer": "Educational content only. Not investment advice.",
+ "tail": 0.8,
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "CHARTS · VISUAL",
+   "size": 84,
+   "lines": [
+    "Har *kadam*",
+    "pichhle se *upar*.",
+    "~Yahi market structure."
+   ],
+   "vo": "Seedhi chadhte waqt har kadam pichhle kadam se upar hota hai. Chart pe uptrend bhi kuch aisa hi dikhta hai, aur isse market structure kehte hain."
+  },
+  {
+   "type": "chart",
+   "section": "UPTREND",
+   "title": "*HH* aur *HL*",
+   "candles": [
+    [
+     100,
+     101.4,
+     99.8,
+     101.2
+    ],
+    [
+     101.2,
+     102.6,
+     101.0,
+     102.4
+    ],
+    [
+     102.4,
+     102.6,
+     101.2,
+     101.4
+    ],
+    [
+     101.4,
+     103.4,
+     101.3,
+     103.2
+    ],
+    [
+     103.2,
+     103.4,
+     102.0,
+     102.2
+    ],
+    [
+     102.2,
+     104.3,
+     102.1,
+     104.1
+    ]
+   ],
+   "marks": [
+    {
+     "i": 3,
+     "label": "HIGHER HIGH",
+     "pos": "top",
+     "color": "up",
+     "word": "high"
+    },
+    {
+     "i": 2,
+     "label": "HIGHER LOW",
+     "pos": "bottom",
+     "color": "sky",
+     "word": "bottom"
+    }
+   ],
+   "note": "Hypothetical chart, sirf samjhane ke liye",
+   "build": 2.5,
+   "vo": "Uptrend mein price higher high banata hai, matlab naya top pichhle top se upar. Aur higher low, matlab naya bottom bhi pichhle bottom se upar."
+  },
+  {
+   "type": "compare",
+   "title": "Uptrend vs *Downtrend*",
+   "cards": [
+    {
+     "name": "Uptrend",
+     "value": "Upar",
+     "sub": "Higher high + higher low",
+     "say": "Uptrend"
+    },
+    {
+     "name": "Downtrend",
+     "value": "Neeche",
+     "sub": "Lower high + lower low",
+     "say": "Downtrend"
+    }
+   ],
+   "arrow": "Iska ulta",
+   "vo": "Downtrend mein iska ulta: lower high aur lower low."
+  },
+  {
+   "type": "chart",
+   "section": "BREAK OF STRUCTURE",
+   "title": "Structure *toota*?",
+   "candles": [
+    [
+     100.9,
+     101.7,
+     100.6,
+     101.5
+    ],
+    [
+     101.4,
+     101.6,
+     100.4,
+     100.7
+    ],
+    [
+     100.7,
+     102.6,
+     100.5,
+     102.4
+    ],
+    [
+     102.4,
+     102.6,
+     101.4,
+     101.6
+    ],
+    [
+     101.6,
+     101.8,
+     99.9,
+     100.1
+    ],
+    [
+     100.1,
+     100.4,
+     99.0,
+     99.2
+    ]
+   ],
+   "levels": [
+    {
+     "y": 100.4,
+     "label": "HIGHER LOW",
+     "color": "sky",
+     "at": 0.5
+    }
+   ],
+   "marks": [
+    {
+     "i": 2,
+     "label": "HIGH TOOTA: AAGE",
+     "pos": "top",
+     "color": "up",
+     "word": "badhta"
+    },
+    {
+     "i": 4,
+     "label": "HL TOOTA: WARNING",
+     "pos": "bottom",
+     "color": "down",
+     "word": "warning"
+    }
+   ],
+   "note": "Hypothetical chart, sirf samjhane ke liye",
+   "build": 3.0,
+   "vo": "Ab break of structure samjho. Jab price pichhla high tod ke upar close kare, toh uptrend ka structure aage badhta hai. Lekin jab price pichhla higher low tod de, toh yeh warning hai ki structure badal sakta hai."
+  },
+  {
+   "type": "rule",
+   "size": 60,
+   "lines": [
+    "Signal nahi,",
+    "sirf ek *clue*."
+   ],
+   "vo": "Yeh signal nahi, sirf ek clue hai. Yeh chart hypothetical hai. Yeh sirf education hai, trading advice nahi."
+  },
+  {
+   "type": "end",
+   "takeaway": "Pehle *structure* padho.",
+   "lines": [
+    "~Education only, trading advice nahi."
+   ],
+   "next": "Hawkish vs Dovish",
+   "vo": "Aaj ka takeaway: pehle structure padho. Next: hawkish aur dovish. Follow aur save karo."
+  }
+ ]
+}
