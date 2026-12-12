@@ -1,0 +1,14 @@
+{
+ "episode": "EP14",
+ "topic": "Leverage and Margin: beginners ka sabse bada trap",
+ "disclaimer": "Educational content only. Not investment advice.",
+ "slides": [
+  {"type": "cover", "kicker": "MYTH-BUSTER · EP14", "title": "Leverage: *chhota* paisa, *bada* risk", "sub": "Beginners ka sabse bada trap", "tag": "SAVE KARO, KAAM AAYEGA"},
+  {"type": "point", "num": 1, "title": "Margin aur leverage *kya hai*?", "bullets": ["*Margin* = woh paisa jo trade kholne ke liye block hota hai", "*Leverage* = position size ÷ margin", "Chhote margin se bada position, isliye *profit aur loss dono* bade"], "card_h": 560},
+  {"type": "formula", "title": "Ek *example*", "formula": "Leverage = Position ÷ Margin", "fsize": 48, "rows": [["Margin", "₹10,000"], ["Position", "₹1,00,000"], ["Leverage", "10x"]], "note": "Hypothetical numbers, sirf samjhane ke liye."},
+  {"type": "compare", "title": "Price sirf *1%* ulta gaya", "cards": [{"name": "Bina leverage", "value": "−1%", "points": ["₹10,000 ka position", "Loss ₹100"], "win": true}, {"name": "10x leverage", "value": "−10%", "points": ["₹1,00,000 ka position", "Loss ₹1,000, margin ka 10%"]}], "win_label": "KAM RISK", "note": "Hypothetical. Charges aur slippage alag."},
+  {"type": "steps", "title": "Myth vs *fact*", "items": [{"head": "Myth: zyada leverage = zyada kamai", "sub": "Fact: loss bhi utni hi tezi se"}, {"head": "Myth: margin hi max loss", "sub": "Fact: gap ya slippage mein zyada ho sakta hai"}, {"head": "Myth: koi bhi app chalega", "sub": "Fact: sirf RBI-authorised ETP ya NSE/BSE/MSE"}, {"head": "Myth: overseas margin bhej do", "sub": "Fact: LRS mein overseas margin remittance allowed nahi"}], "highlight": 3},
+  {"type": "rule", "lines": ["\"Kam paise mein bada trade\" wale *ads* se bacho.", "Platform pehle *RBI* list mein check karo."], "size": 52},
+  {"type": "cta", "takeaway": "Leverage *size* badhata hai, *skill* nahi.", "next": "Next: Market structure"}
+ ]
+}
