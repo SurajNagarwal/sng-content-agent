@@ -1,0 +1,14 @@
+{
+ "episode": "EP11",
+ "topic": "Risk-to-Reward ratio step by step",
+ "disclaimer": "Educational content only. Not investment advice.",
+ "slides": [
+  {"type": "cover", "kicker": "RISK · EP11", "title": "Risk-to-Reward, *step by step*", "sub": "Kitna daav, kitna inaam?", "tag": "SAVE KARO, KAAM AAYEGA"},
+  {"type": "point", "num": 1, "title": "R:R *kya hai*?", "bullets": ["*Risk* = entry se stop loss tak ki doori", "*Reward* = entry se target tak ki doori", "*R:R* = reward ÷ risk"], "example": "Har trade se pehle likho: kitna jaa sakta hai, kitna aa sakta hai", "card_h": 600},
+  {"type": "steps", "title": "4 steps mein *nikaalo*", "items": [{"head": "Entry likho", "sub": "Kahan se trade shuru"}, {"head": "Stop", "sub": "Jahan idea galat sabit ho"}, {"head": "Target", "sub": "Realistic level, wish nahi"}, {"head": "Reward ÷ Risk", "sub": "Yahi aapka R:R"}], "highlight": 4},
+  {"type": "formula", "title": "Ek *example*", "formula": "R:R = Reward ÷ Risk", "fsize": 56, "rows": [["Entry → Stop (100 → 98)", "Risk 2"], ["Entry → Target (100 → 104)", "Reward 4"], ["R:R", "1:2"]], "note": "Hypothetical numbers, sirf samjhane ke liye."},
+  {"type": "compare", "title": "10 trades, *4 sahi*", "cards": [{"name": "R:R 1:2", "value": "+2R", "points": ["4 jeet × 2R = +8R", "6 haar × 1R = −6R"], "win": true}, {"name": "R:R 1:1", "value": "−2R", "points": ["4 jeet × 1R = +4R", "6 haar × 1R = −6R"]}], "win_label": "BETTER", "note": "Hypothetical. Charges aur spread se pehle."},
+  {"type": "rule", "lines": ["R:R ke liye target mat *khincho*.", "Level *realistic* ho. Spread aur charges R:R ghata dete hain."], "size": 54},
+  {"type": "cta", "takeaway": "Pehle *risk*, phir reward.", "next": "Next: Overtrading"}
+ ]
+}
