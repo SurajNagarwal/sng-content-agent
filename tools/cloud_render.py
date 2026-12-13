@@ -10,6 +10,7 @@ download the voiceover (if any), render the Reel or carousel and write:
 job.json:
   {"type": "reel", "scenes": "scenes.json", "words": "words.json",
    "tts": {"provider": "azure", "voice": "hi-IN-MadhurNeural"}}   # voiced here (tools/tts.py)
+  add "renderer": "viral" to use scripts/reel_viral.py (viral format v1) instead of reel_render.py
   {"type": "reel", "scenes": "scenes.json", "words": "words.json",
    "voice_url": "https://...mp3"}          # or "voice": "voice.mp3" in the folder
   {"type": "carousel", "spec": "carousel.json"}
@@ -52,7 +53,8 @@ def render(job_path):
             raise SystemExit(f"{ep}: no voiceover (add a tts block, voice_url or voice.mp3)")
         out.mkdir(parents=True, exist_ok=True)
         name = f"{ep}.mp4"
-        run([sys.executable, SK / "scripts" / "reel_render.py"], {
+        script = "reel_viral.py" if job.get("renderer") == "viral" else "reel_render.py"
+        run([sys.executable, SK / "scripts" / script], {
             "FONT_DIR": FONTS, "SCENES_FILE": job_path.parent / job.get("scenes", "scenes.json"),
             "WORDS_FILE": job_path.parent / job.get("words", "words.json"),
             "VOICE": voice if voice.exists() else "", "OUT": out, "OUTNAME": name})

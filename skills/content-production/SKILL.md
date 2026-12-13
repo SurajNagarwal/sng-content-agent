@@ -8,7 +8,8 @@ description: Produce SNG Chart Labs Instagram/Facebook content end to end - rese
 SNG Chart Labs is a founder learning journal ("main seekh raha hoon, aap bhi seekho") teaching Indian beginners to learn Forex safely and legally. Read `business/brand-guide.md` before making anything; it is locked.
 
 ## Output per day
-- **2 motion Reels:** 45-60 s, 1080x1920, 30 fps, H.264 High 4.1, AAC 48 kHz stereo, faststart. One file works for Instagram Reels, Facebook Reels and YouTube Shorts.
+- **New Reels use the viral format** (`references/viral-format.md`, renderer `scripts/reel_viral.py`, job `"renderer": "viral"`): 30-40 s. Older episodes keep `reel_render.py`.
+- **2 motion Reels:** 45-60 s (classic format), 1080x1920, 30 fps, H.264 High 4.1, AAC 48 kHz stereo, faststart. One file works for Instagram Reels, Facebook Reels and YouTube Shorts.
 - **1 carousel:** 6-8 slides, 1080x1350 PNG.
 
 ## Steps
@@ -85,7 +86,8 @@ Write a spec (`references/spec-format.md`, example `examples/EP02_carousel.json`
 - Publishing is a separate skill (`publishing`) and only runs after Founder Approved = Y.
 
 ## Files
-- `scripts/reel_render.py`: motion Reel renderer. Scene types: hook, compare, stat, chart, chips, bullets, rule, end.
+- `scripts/reel_viral.py`: viral-format Reel renderer (default from EP19). Scene types: big, road, promise, meter, spread, spike, stamp, checklist, comment.
+- `scripts/reel_render.py`: classic motion Reel renderer. Scene types: hook, compare, stat, chart, chips, bullets, rule, end.
 - `scripts/carousel_render.py`: carousel renderer. Slide types: cover, point, steps, compare, formula, rule, cta.
 - `scripts/build_sandbox.py`: wraps a renderer for the ElevenLabs sandbox (≤27 KB).
 - `scripts/encode_fonts.py`: subsets a font and encodes it as base64 for the sandbox.

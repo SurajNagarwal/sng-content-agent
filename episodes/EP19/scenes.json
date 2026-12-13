@@ -1,0 +1,85 @@
+{
+ "episode": "EP19",
+ "series": "Forex Basics",
+ "style": "viral",
+ "disclaimer": "Educational only. Not investment advice.",
+ "tail": 0.9,
+ "scenes": [
+  {
+   "type": "big",
+   "lines": ["*DECEMBER*", "~= khaali market"],
+   "say": [null, "khaali"],
+   "vo": "December mein forex chart *ajeeb* kyun chalta hai? Kyunki market *khaali* ho jaata hai.",
+   "speak": "December में forex chart अजीब क्यों चलता है? क्योंकि market ख़ाली हो जाता है।"
+  },
+  {
+   "type": "road",
+   "tag": "Raat 2 baje",
+   "big": "ZOR SE!",
+   "say": "bike",
+   "vo": "Socho, raat do baje ka khaali road. Ek bike bhi *zor* se sunai deti hai.",
+   "speak": "सोचो, रात दो बजे का ख़ाली road. एक bike भी ज़ोर से सुनाई देती है।"
+  },
+  {
+   "type": "promise",
+   "title": "3 cheezein badalti hain",
+   "items": ["Orders", "Spread", "Jhatke"],
+   "vo": "December mein *teen* cheezein badalti hain.",
+   "speak": "December में तीन चीज़ें बदलती हैं।"
+  },
+  {
+   "type": "meter",
+   "num": 1,
+   "label": "Orders kam",
+   "say": "chhutti",
+   "bar_say": "kam",
+   "bar_to": 0.3,
+   "vo": "Ek. Kai bade players *chhutti* pe hote hain, toh orders kam.",
+   "speak": "एक. कई बड़े players छुट्टी पे होते हैं, तो orders कम।"
+  },
+  {
+   "type": "spread",
+   "num": 2,
+   "label": "Spread chauda",
+   "say": "chauda",
+   "vo": "Do. Kam orders, matlab spread aksar *chauda* ho jaata hai.",
+   "speak": "दो. कम orders, मतलब spread अक्सर चौड़ा हो जाता है।"
+  },
+  {
+   "type": "spike",
+   "num": 3,
+   "label": "Achanak jhatke",
+   "say": "jhatke",
+   "vo": "Teen. Thode se orders bhi price ko *jhatke* se hila sakte hain.",
+   "speak": "तीन. थोड़े से orders भी price को झटके से हिला सकते हैं।"
+  },
+  {
+   "type": "stamp",
+   "lines": ["Toh December mein", "trade mana hai?"],
+   "stamp": "NAHI",
+   "say": "nahi",
+   "sub": "Bas plan badlo",
+   "vo": "Toh kya December mein trade mana hai? *Nahi.*",
+   "speak": "तो क्या December में trade मना है? नहीं।"
+  },
+  {
+   "type": "checklist",
+   "title": "December plan",
+   "items": [
+    {"head": "Size chhota", "say": "size"},
+    {"head": "Stop pehle", "say": "stop"},
+    {"head": "Ya bas observe", "say": "observe"}
+   ],
+   "vo": "Bas size chhota rakho, stop pehle decide karo, ya sirf *observe* karo.",
+   "speak": "बस size छोटा रखो, stop पहले decide करो, या सिर्फ़ observe करो।"
+  },
+  {
+   "type": "comment",
+   "type_text": "OBSERVE",
+   "say": "comment",
+   "save_say": "follow",
+   "vo": "Tum kya karoge, trade ya observe? *Comment* mein likho. Yeh sirf education hai, follow karo SNG Chart Labs.",
+   "speak": "तुम क्या करोगे, trade या observe? Comment में लिखो। यह सिर्फ़ education है, follow करो SNG Chart Labs."
+  }
+ ]
+}
