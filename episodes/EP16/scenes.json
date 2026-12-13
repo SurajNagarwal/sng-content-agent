@@ -91,8 +91,8 @@
      "say": "England"
     }
    ],
-   "vo": "Is hafte, sattrah December ko, ECB aur Bank of England dono apna faisla batayenge. Uske baad hum sirf released facts ka recap karenge.",
-   "speak": "इस हफ़्ते, सत्रह December को, ECB और Bank of England दोनों अपना फ़ैसला बताएँगे। उसके बाद हम सिर्फ़ released facts का recap करेंगे।"
+   "vo": "Is hafte, sattrah December ko, ECB aur Bank of England dono apna faisla batayenge.",
+   "speak": "इस हफ़्ते, सत्रह December को, ECB और Bank of England दोनों अपना फ़ैसला बताएँगे।"
   },
   {
    "type": "rule",
@@ -101,8 +101,8 @@
     "Yeh *signal* nahi,",
     "sirf bhasha samjho."
    ],
-   "vo": "Yeh koi signal nahi, sirf central bank ki bhasha samajhne ka tareeka hai. Yeh sirf education hai, trading advice nahi.",
-   "speak": "यह कोई signal नहीं, सिर्फ़ central bank की भाषा समझने का तरीक़ा है। यह सिर्फ़ education है, trading advice नहीं।"
+   "vo": "Yeh koi signal nahi, sirf bhasha samajhne ka tareeka hai. Yeh sirf education hai, trading advice nahi.",
+   "speak": "यह कोई signal नहीं, सिर्फ़ भाषा समझने का तरीक़ा है। यह सिर्फ़ education है, trading advice नहीं।"
   },
   {
    "type": "end",

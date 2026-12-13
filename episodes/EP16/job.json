@@ -1,1 +1,10 @@
-{"type": "reel", "scenes": "scenes.json", "words": "words.json", "tts": {"provider": "azure", "voice": "hi-IN-MadhurNeural", "rate": "+0%"}}
+{
+ "type": "reel",
+ "scenes": "scenes.json",
+ "words": "words.json",
+ "tts": {
+  "provider": "azure",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+25%"
+ }
+}

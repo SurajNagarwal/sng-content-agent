@@ -4,3 +4,4 @@ out/
 __pycache__/
 .env
 !media/*/*.mp4
+!episodes/*/voice.mp3
