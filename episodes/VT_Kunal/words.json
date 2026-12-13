@@ -1,0 +1,294 @@
+{
+ "provider": "azure",
+ "voice": "hi-IN-KunalNeural",
+ "words": [
+  {
+   "text": "Central",
+   "start": 0.05,
+   "end": 0.519,
+   "type": "word"
+  },
+  {
+   "text": "bank",
+   "start": 0.529,
+   "end": 0.79,
+   "type": "word"
+  },
+  {
+   "text": "का",
+   "start": 0.8,
+   "end": 0.946,
+   "type": "word"
+  },
+  {
+   "text": "गवर्नर",
+   "start": 0.956,
+   "end": 1.373,
+   "type": "word"
+  },
+  {
+   "text": "कुछ",
+   "start": 1.383,
+   "end": 1.592,
+   "type": "word"
+  },
+  {
+   "text": "बोलता",
+   "start": 1.602,
+   "end": 1.967,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 1.977,
+   "end": 2.279,
+   "type": "word"
+  },
+  {
+   "text": "और",
+   "start": 2.362,
+   "end": 2.529,
+   "type": "word"
+  },
+  {
+   "text": "currency",
+   "start": 2.54,
+   "end": 2.998,
+   "type": "word"
+  },
+  {
+   "text": "हिल",
+   "start": 3.008,
+   "end": 3.165,
+   "type": "word"
+  },
+  {
+   "text": "जाती",
+   "start": 3.175,
+   "end": 3.519,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 3.529,
+   "end": 3.779,
+   "type": "word"
+  },
+  {
+   "text": "कैसे",
+   "start": 4.498,
+   "end": 5.04,
+   "type": "word"
+  },
+  {
+   "text": "जवाब",
+   "start": 5.769,
+   "end": 6.185,
+   "type": "word"
+  },
+  {
+   "text": "दो",
+   "start": 6.196,
+   "end": 6.373,
+   "type": "word"
+  },
+  {
+   "text": "शब्दों",
+   "start": 6.383,
+   "end": 6.727,
+   "type": "word"
+  },
+  {
+   "text": "में",
+   "start": 6.737,
+   "end": 6.842,
+   "type": "word"
+  },
+  {
+   "text": "छुपा",
+   "start": 6.852,
+   "end": 7.175,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 7.185,
+   "end": 7.415,
+   "type": "word"
+  },
+  {
+   "text": "hawkish",
+   "start": 7.529,
+   "end": 7.915,
+   "type": "word"
+  },
+  {
+   "text": "और",
+   "start": 7.925,
+   "end": 8.113,
+   "type": "word"
+  },
+  {
+   "text": "dovish",
+   "start": 8.123,
+   "end": 8.623,
+   "type": "word"
+  },
+  {
+   "text": "Hawkish",
+   "start": 9.592,
+   "end": 10.008,
+   "type": "word"
+  },
+  {
+   "text": "मतलब",
+   "start": 10.019,
+   "end": 10.363,
+   "type": "word"
+  },
+  {
+   "text": "बाज़",
+   "start": 10.373,
+   "end": 10.665,
+   "type": "word"
+  },
+  {
+   "text": "जैसा",
+   "start": 10.675,
+   "end": 10.977,
+   "type": "word"
+  },
+  {
+   "text": "सख़्त",
+   "start": 10.988,
+   "end": 11.415,
+   "type": "word"
+  },
+  {
+   "text": "महंगाई",
+   "start": 11.602,
+   "end": 12.06,
+   "type": "word"
+  },
+  {
+   "text": "रोकने",
+   "start": 12.071,
+   "end": 12.383,
+   "type": "word"
+  },
+  {
+   "text": "के",
+   "start": 12.394,
+   "end": 12.508,
+   "type": "word"
+  },
+  {
+   "text": "लिए",
+   "start": 12.519,
+   "end": 12.727,
+   "type": "word"
+  },
+  {
+   "text": "rate",
+   "start": 12.738,
+   "end": 13.029,
+   "type": "word"
+  },
+  {
+   "text": "ऊँचा",
+   "start": 13.04,
+   "end": 13.31,
+   "type": "word"
+  },
+  {
+   "text": "रखने",
+   "start": 13.321,
+   "end": 13.612,
+   "type": "word"
+  },
+  {
+   "text": "का",
+   "start": 13.623,
+   "end": 13.758,
+   "type": "word"
+  },
+  {
+   "text": "झुकाव",
+   "start": 13.769,
+   "end": 14.258,
+   "type": "word"
+  },
+  {
+   "text": "Dovish",
+   "start": 14.977,
+   "end": 15.415,
+   "type": "word"
+  },
+  {
+   "text": "मतलब",
+   "start": 15.425,
+   "end": 15.79,
+   "type": "word"
+  },
+  {
+   "text": "कबूतर",
+   "start": 15.8,
+   "end": 16.238,
+   "type": "word"
+  },
+  {
+   "text": "जैसा",
+   "start": 16.248,
+   "end": 16.55,
+   "type": "word"
+  },
+  {
+   "text": "नर्म",
+   "start": 16.56,
+   "end": 16.946,
+   "type": "word"
+  },
+  {
+   "text": "growth",
+   "start": 17.102,
+   "end": 17.404,
+   "type": "word"
+  },
+  {
+   "text": "के",
+   "start": 17.415,
+   "end": 17.54,
+   "type": "word"
+  },
+  {
+   "text": "लिए",
+   "start": 17.55,
+   "end": 17.738,
+   "type": "word"
+  },
+  {
+   "text": "rate",
+   "start": 17.748,
+   "end": 17.998,
+   "type": "word"
+  },
+  {
+   "text": "घटाने",
+   "start": 18.008,
+   "end": 18.383,
+   "type": "word"
+  },
+  {
+   "text": "का",
+   "start": 18.394,
+   "end": 18.529,
+   "type": "word"
+  },
+  {
+   "text": "झुकाव",
+   "start": 18.54,
+   "end": 19.019,
+   "type": "word"
+  }
+ ]
+}
