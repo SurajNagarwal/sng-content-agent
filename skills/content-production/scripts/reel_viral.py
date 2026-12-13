@@ -199,6 +199,7 @@ def sc_big(d, sc, lt):
         t0 = 0.0 if i == 0 else when(sc.get("say", [None] * 9)[i] if sc.get("say") else None, 0.5 * i)
         a = ease_back((lt - t0) / 0.5)
         size = fit(d, s, sc.get("size", 170) if not acc else 74, W - 120, acc) * (0.6 + 0.4 * a if a > 0 else 0)
+        if not acc and a >= 1: size *= 1 + 0.06 * min(1.0, lt / 4.0) + 0.012 * math.sin(lt * 6)
         if a > 0:
             f = font(size, italic=acc); col = SKY if (acc or "*" in ln) else NAVY
             text_c(d, y + (1 - a) * 50, s, f, col)

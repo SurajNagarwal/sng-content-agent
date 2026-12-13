@@ -7,10 +7,18 @@
  "scenes": [
   {
    "type": "big",
-   "lines": ["*DECEMBER*", "~= khaali market"],
-   "say": [null, "khaali"],
+   "lines": [
+    "*DECEMBER*",
+    "~= khaali market"
+   ],
+   "say": [
+    null,
+    "khaali"
+   ],
    "vo": "December mein forex chart *ajeeb* kyun chalta hai? Kyunki market *khaali* ho jaata hai.",
-   "speak": "December में forex chart अजीब क्यों चलता है? क्योंकि market ख़ाली हो जाता है।"
+   "speak": "December में forex chart अजीब क्यों चलता है? क्योंकि market ख़ाली हो जाता है।",
+   "chip": "Thin liquidity",
+   "chip_say": "khaali"
   },
   {
    "type": "road",
@@ -23,7 +31,11 @@
   {
    "type": "promise",
    "title": "3 cheezein badalti hain",
-   "items": ["Orders", "Spread", "Jhatke"],
+   "items": [
+    "Orders",
+    "Spread",
+    "Jhatke"
+   ],
    "vo": "December mein *teen* cheezein badalti hain.",
    "speak": "December में तीन चीज़ें बदलती हैं।"
   },
@@ -55,7 +67,10 @@
   },
   {
    "type": "stamp",
-   "lines": ["Toh December mein", "trade mana hai?"],
+   "lines": [
+    "Toh December mein",
+    "trade mana hai?"
+   ],
    "stamp": "NAHI",
    "say": "nahi",
    "sub": "Bas plan badlo",
@@ -66,9 +81,18 @@
    "type": "checklist",
    "title": "December plan",
    "items": [
-    {"head": "Size chhota", "say": "size"},
-    {"head": "Stop pehle", "say": "stop"},
-    {"head": "Ya bas observe", "say": "observe"}
+    {
+     "head": "Size chhota",
+     "say": "size"
+    },
+    {
+     "head": "Stop pehle",
+     "say": "stop"
+    },
+    {
+     "head": "Ya bas observe",
+     "say": "observe"
+    }
    ],
    "vo": "Bas size chhota rakho, stop pehle decide karo, ya sirf *observe* karo.",
    "speak": "बस size छोटा रखो, stop पहले decide करो, या सिर्फ़ observe करो।"

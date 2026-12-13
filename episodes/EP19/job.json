@@ -6,6 +6,6 @@
  "tts": {
   "provider": "azure",
   "voice": "hi-IN-MadhurNeural",
-  "rate": "+35%"
+  "rate": "+45%"
  }
 }
