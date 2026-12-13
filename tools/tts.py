@@ -53,7 +53,12 @@ def build_ssml(parts, voice, lang="hi-IN", rate="+0%", pitch="+0%", style=None):
 
 def azure(ssml, out_mp3):
     """Synthesize with the Azure Speech SDK. Returns [(text, start_s, end_s)]."""
-    key, region = os.environ.get("AZURE_SPEECH_KEY"), os.environ.get("AZURE_SPEECH_REGION")
+    key = (os.environ.get("AZURE_SPEECH_KEY") or "").strip()
+    # Tolerate "Central India", stray spaces or newlines: Azure wants e.g. "centralindia".
+    region = "".join((os.environ.get("AZURE_SPEECH_REGION") or "").split()).lower()
+    if region and not region.isalnum():
+        raise SystemExit("tts: AZURE_SPEECH_REGION must be just the region id, e.g. centralindia "
+                         f"(got {len(region)} characters that are not letters/digits)")
     if not key or not region:
         raise SystemExit("tts: AZURE_SPEECH_KEY / AZURE_SPEECH_REGION are not set "
                          "(add them under GitHub repo Settings > Secrets and variables > Actions)")
