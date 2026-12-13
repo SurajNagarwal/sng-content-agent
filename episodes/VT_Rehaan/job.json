@@ -1,0 +1,10 @@
+{
+ "type": "reel",
+ "scenes": "scenes.json",
+ "words": "words.json",
+ "tts": {
+  "provider": "azure",
+  "voice": "hi-IN-RehaanNeural",
+  "rate": "+20%"
+ }
+}

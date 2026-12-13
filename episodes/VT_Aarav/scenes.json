@@ -1,0 +1,43 @@
+{
+ "episode": "VT_Aarav",
+ "series": "LEARNING JOURNAL",
+ "topic": "Voice test Aarav",
+ "disclaimer": "Educational content only. Not investment advice.",
+ "tail": 0.8,
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "MACRO · QUESTION",
+   "size": 84,
+   "lines": [
+    "Governor *bola*,",
+    "currency *hili*?",
+    "~Do shabd samjho"
+   ],
+   "vo": "Central bank ka governor kuch bolta hai, aur currency hil jaati hai. Kaise? Jawab do shabdon mein chhupa hai: hawkish aur dovish.",
+   "speak": "Central bank का गवर्नर कुछ बोलता है, और currency हिल जाती है। कैसे? जवाब दो शब्दों में छुपा है: hawkish और dovish।"
+  },
+  {
+   "type": "compare",
+   "title": "Hawkish vs *Dovish*",
+   "cards": [
+    {
+     "name": "Hawkish",
+     "value": "Sakht",
+     "sub": "Mehngai pehle, rate upar ki taraf",
+     "say": "Hawkish"
+    },
+    {
+     "name": "Dovish",
+     "value": "Narm",
+     "sub": "Growth pehle, rate neeche ki taraf",
+     "say": "Dovish"
+    }
+   ],
+   "arrow": "Tone ka fark",
+   "note": "Jhukaav batata hai, faisla nahi",
+   "vo": "Hawkish matlab baaz jaisa sakht: mehngai rokne ke liye rate ooncha rakhne ka jhukaav. Dovish matlab kabootar jaisa narm: growth ke liye rate ghatane ka jhukaav.",
+   "speak": "Hawkish मतलब बाज़ जैसा सख़्त: महंगाई रोकने के लिए rate ऊँचा रखने का झुकाव। Dovish मतलब कबूतर जैसा नर्म: growth के लिए rate घटाने का झुकाव।"
+  }
+ ]
+}
