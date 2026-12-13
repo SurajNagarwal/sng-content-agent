@@ -56,6 +56,13 @@ def azure(ssml, out_mp3):
     key = (os.environ.get("AZURE_SPEECH_KEY") or "").strip()
     # Tolerate "Central India", stray spaces or newlines: Azure wants e.g. "centralindia".
     region = "".join((os.environ.get("AZURE_SPEECH_REGION") or "").split()).lower()
+    known = {"centralindia", "southindia", "westindia", "eastus", "eastus2", "westus", "westus2", "westus3",
+             "centralus", "northeurope", "westeurope", "uksouth", "southeastasia", "eastasia", "japaneast",
+             "australiaeast", "canadacentral", "francecentral", "germanywestcentral", "swedencentral",
+             "switzerlandnorth", "uaenorth", "koreacentral", "brazilsouth", "southcentralus", "northcentralus"}
+    if region and region not in known:
+        raise SystemExit(f"tts: AZURE_SPEECH_REGION is not a known region id ({len(region)} characters, "
+                         "first letter " + region[:1] + "). Set it to e.g. centralindia")
     if region and not region.isalnum():
         raise SystemExit("tts: AZURE_SPEECH_REGION must be just the region id, e.g. centralindia "
                          f"(got {len(region)} characters that are not letters/digits)")
