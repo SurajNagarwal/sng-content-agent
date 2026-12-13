@@ -1,0 +1,810 @@
+{
+ "provider": "azure",
+ "voice": "hi-IN-MadhurNeural",
+ "words": [
+  {
+   "text": "रोहन",
+   "start": 0.04,
+   "end": 0.39,
+   "type": "word"
+  },
+  {
+   "text": "ने",
+   "start": 0.4,
+   "end": 0.51,
+   "type": "word"
+  },
+  {
+   "text": "एक",
+   "start": 0.61,
+   "end": 0.8,
+   "type": "word"
+  },
+  {
+   "text": "महीने",
+   "start": 0.8,
+   "end": 1.16,
+   "type": "word"
+  },
+  {
+   "text": "में",
+   "start": 1.16,
+   "end": 1.3,
+   "type": "word"
+  },
+  {
+   "text": "बीस",
+   "start": 1.3,
+   "end": 1.59,
+   "type": "word"
+  },
+  {
+   "text": "trade",
+   "start": 1.59,
+   "end": 1.86,
+   "type": "word"
+  },
+  {
+   "text": "किए",
+   "start": 1.86,
+   "end": 2.17,
+   "type": "word"
+  },
+  {
+   "text": "महीने",
+   "start": 3.01,
+   "end": 3.37,
+   "type": "word"
+  },
+  {
+   "text": "के",
+   "start": 3.37,
+   "end": 3.52,
+   "type": "word"
+  },
+  {
+   "text": "end",
+   "start": 3.58,
+   "end": 3.78,
+   "type": "word"
+  },
+  {
+   "text": "में",
+   "start": 3.78,
+   "end": 3.95,
+   "type": "word"
+  },
+  {
+   "text": "उसे",
+   "start": 3.96,
+   "end": 4.23,
+   "type": "word"
+  },
+  {
+   "text": "याद",
+   "start": 4.23,
+   "end": 4.52,
+   "type": "word"
+  },
+  {
+   "text": "ही",
+   "start": 4.52,
+   "end": 4.62,
+   "type": "word"
+  },
+  {
+   "text": "नहीं",
+   "start": 4.62,
+   "end": 4.86,
+   "type": "word"
+  },
+  {
+   "text": "था",
+   "start": 4.86,
+   "end": 5.08,
+   "type": "word"
+  },
+  {
+   "text": "कि",
+   "start": 5.09,
+   "end": 5.21,
+   "type": "word"
+  },
+  {
+   "text": "ग़लती",
+   "start": 5.22,
+   "end": 5.54,
+   "type": "word"
+  },
+  {
+   "text": "कहाँ",
+   "start": 5.54,
+   "end": 5.81,
+   "type": "word"
+  },
+  {
+   "text": "हुई",
+   "start": 5.81,
+   "end": 6.06,
+   "type": "word"
+  },
+  {
+   "text": "क्योंकि",
+   "start": 6.85,
+   "end": 7.19,
+   "type": "word"
+  },
+  {
+   "text": "उसने",
+   "start": 7.22,
+   "end": 7.54,
+   "type": "word"
+  },
+  {
+   "text": "कुछ",
+   "start": 7.54,
+   "end": 7.77,
+   "type": "word"
+  },
+  {
+   "text": "लिखा",
+   "start": 7.78,
+   "end": 8.07,
+   "type": "word"
+  },
+  {
+   "text": "ही",
+   "start": 8.07,
+   "end": 8.18,
+   "type": "word"
+  },
+  {
+   "text": "नहीं",
+   "start": 8.19,
+   "end": 8.53,
+   "type": "word"
+  },
+  {
+   "text": "Trading",
+   "start": 9.56,
+   "end": 9.91,
+   "type": "word"
+  },
+  {
+   "text": "journal",
+   "start": 9.91,
+   "end": 10.31,
+   "type": "word"
+  },
+  {
+   "text": "एक",
+   "start": 10.36,
+   "end": 10.55,
+   "type": "word"
+  },
+  {
+   "text": "diary",
+   "start": 10.55,
+   "end": 10.95,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 10.95,
+   "end": 11.2,
+   "type": "word"
+  },
+  {
+   "text": "हर",
+   "start": 12.31,
+   "end": 12.48,
+   "type": "word"
+  },
+  {
+   "text": "trade",
+   "start": 12.49,
+   "end": 12.78,
+   "type": "word"
+  },
+  {
+   "text": "के",
+   "start": 12.79,
+   "end": 12.94,
+   "type": "word"
+  },
+  {
+   "text": "बाद",
+   "start": 12.94,
+   "end": 13.21,
+   "type": "word"
+  },
+  {
+   "text": "लिखो",
+   "start": 13.22,
+   "end": 13.59,
+   "type": "word"
+  },
+  {
+   "text": "reason",
+   "start": 13.7,
+   "end": 14.05,
+   "type": "word"
+  },
+  {
+   "text": "क्या",
+   "start": 14.08,
+   "end": 14.25,
+   "type": "word"
+  },
+  {
+   "text": "था",
+   "start": 14.25,
+   "end": 14.49,
+   "type": "word"
+  },
+  {
+   "text": "stop",
+   "start": 14.69,
+   "end": 15.02,
+   "type": "word"
+  },
+  {
+   "text": "और",
+   "start": 15.05,
+   "end": 15.22,
+   "type": "word"
+  },
+  {
+   "text": "target",
+   "start": 15.22,
+   "end": 15.62,
+   "type": "word"
+  },
+  {
+   "text": "कहाँ",
+   "start": 15.64,
+   "end": 15.88,
+   "type": "word"
+  },
+  {
+   "text": "थे",
+   "start": 15.89,
+   "end": 16.13,
+   "type": "word"
+  },
+  {
+   "text": "risk",
+   "start": 16.36,
+   "end": 16.63,
+   "type": "word"
+  },
+  {
+   "text": "कितना",
+   "start": 16.65,
+   "end": 16.98,
+   "type": "word"
+  },
+  {
+   "text": "था",
+   "start": 16.98,
+   "end": 17.21,
+   "type": "word"
+  },
+  {
+   "text": "और",
+   "start": 17.45,
+   "end": 17.57,
+   "type": "word"
+  },
+  {
+   "text": "उस",
+   "start": 17.65,
+   "end": 17.83,
+   "type": "word"
+  },
+  {
+   "text": "वक़्त",
+   "start": 17.83,
+   "end": 18.08,
+   "type": "word"
+  },
+  {
+   "text": "mood",
+   "start": 18.08,
+   "end": 18.32,
+   "type": "word"
+  },
+  {
+   "text": "कैसा",
+   "start": 18.33,
+   "end": 18.67,
+   "type": "word"
+  },
+  {
+   "text": "था",
+   "start": 18.69,
+   "end": 18.89,
+   "type": "word"
+  },
+  {
+   "text": "बिना",
+   "start": 19.95,
+   "end": 20.26,
+   "type": "word"
+  },
+  {
+   "text": "journal",
+   "start": 20.26,
+   "end": 20.74,
+   "type": "word"
+  },
+  {
+   "text": "हर",
+   "start": 20.8,
+   "end": 20.95,
+   "type": "word"
+  },
+  {
+   "text": "ग़लती",
+   "start": 20.95,
+   "end": 21.26,
+   "type": "word"
+  },
+  {
+   "text": "नई",
+   "start": 21.26,
+   "end": 21.46,
+   "type": "word"
+  },
+  {
+   "text": "लगती",
+   "start": 21.51,
+   "end": 21.82,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 21.82,
+   "end": 22.08,
+   "type": "word"
+  },
+  {
+   "text": "Journal",
+   "start": 23.18,
+   "end": 23.59,
+   "type": "word"
+  },
+  {
+   "text": "के",
+   "start": 23.59,
+   "end": 23.69,
+   "type": "word"
+  },
+  {
+   "text": "साथ",
+   "start": 23.69,
+   "end": 23.99,
+   "type": "word"
+  },
+  {
+   "text": "pattern",
+   "start": 24.0,
+   "end": 24.46,
+   "type": "word"
+  },
+  {
+   "text": "दिखता",
+   "start": 24.46,
+   "end": 24.82,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 24.82,
+   "end": 25.02,
+   "type": "word"
+  },
+  {
+   "text": "जैसे",
+   "start": 25.25,
+   "end": 25.57,
+   "type": "word"
+  },
+  {
+   "text": "कि",
+   "start": 25.57,
+   "end": 25.7,
+   "type": "word"
+  },
+  {
+   "text": "ज़्यादा",
+   "start": 25.7,
+   "end": 26.05,
+   "type": "word"
+  },
+  {
+   "text": "loss",
+   "start": 26.05,
+   "end": 26.34,
+   "type": "word"
+  },
+  {
+   "text": "सिर्फ़",
+   "start": 26.38,
+   "end": 26.69,
+   "type": "word"
+  },
+  {
+   "text": "थकान",
+   "start": 26.72,
+   "end": 27.05,
+   "type": "word"
+  },
+  {
+   "text": "वाले",
+   "start": 27.05,
+   "end": 27.3,
+   "type": "word"
+  },
+  {
+   "text": "दिन",
+   "start": 27.32,
+   "end": 27.46,
+   "type": "word"
+  },
+  {
+   "text": "होते",
+   "start": 27.48,
+   "end": 27.78,
+   "type": "word"
+  },
+  {
+   "text": "हैं",
+   "start": 27.8,
+   "end": 28.4,
+   "type": "word"
+  },
+  {
+   "text": "हफ़्ते",
+   "start": 29.34,
+   "end": 29.7,
+   "type": "word"
+  },
+  {
+   "text": "में",
+   "start": 29.71,
+   "end": 29.85,
+   "type": "word"
+  },
+  {
+   "text": "एक",
+   "start": 29.91,
+   "end": 30.1,
+   "type": "word"
+  },
+  {
+   "text": "बार",
+   "start": 30.1,
+   "end": 30.37,
+   "type": "word"
+  },
+  {
+   "text": "सिर्फ़",
+   "start": 30.46,
+   "end": 30.77,
+   "type": "word"
+  },
+  {
+   "text": "दस",
+   "start": 30.77,
+   "end": 31.02,
+   "type": "word"
+  },
+  {
+   "text": "मिनट",
+   "start": 31.02,
+   "end": 31.31,
+   "type": "word"
+  },
+  {
+   "text": "अपना",
+   "start": 31.43,
+   "end": 31.71,
+   "type": "word"
+  },
+  {
+   "text": "journal",
+   "start": 31.71,
+   "end": 32.06,
+   "type": "word"
+  },
+  {
+   "text": "पढ़ो",
+   "start": 32.06,
+   "end": 32.39,
+   "type": "word"
+  },
+  {
+   "text": "एक",
+   "start": 33.21,
+   "end": 33.39,
+   "type": "word"
+  },
+  {
+   "text": "ग़लती",
+   "start": 33.43,
+   "end": 33.77,
+   "type": "word"
+  },
+  {
+   "text": "चुनो",
+   "start": 33.8,
+   "end": 34.1,
+   "type": "word"
+  },
+  {
+   "text": "और",
+   "start": 34.19,
+   "end": 34.33,
+   "type": "word"
+  },
+  {
+   "text": "अगले",
+   "start": 34.38,
+   "end": 34.67,
+   "type": "word"
+  },
+  {
+   "text": "हफ़्ते",
+   "start": 34.68,
+   "end": 35.02,
+   "type": "word"
+  },
+  {
+   "text": "सिर्फ़",
+   "start": 35.02,
+   "end": 35.32,
+   "type": "word"
+  },
+  {
+   "text": "उसी",
+   "start": 35.36,
+   "end": 35.59,
+   "type": "word"
+  },
+  {
+   "text": "को",
+   "start": 35.6,
+   "end": 35.73,
+   "type": "word"
+  },
+  {
+   "text": "सुधारो",
+   "start": 35.73,
+   "end": 36.24,
+   "type": "word"
+  },
+  {
+   "text": "Journal",
+   "start": 37.28,
+   "end": 37.65,
+   "type": "word"
+  },
+  {
+   "text": "profit",
+   "start": 37.65,
+   "end": 38.01,
+   "type": "word"
+  },
+  {
+   "text": "की",
+   "start": 38.02,
+   "end": 38.14,
+   "type": "word"
+  },
+  {
+   "text": "guarantee",
+   "start": 38.14,
+   "end": 38.58,
+   "type": "word"
+  },
+  {
+   "text": "नहीं",
+   "start": 38.58,
+   "end": 38.92,
+   "type": "word"
+  },
+  {
+   "text": "सिर्फ़",
+   "start": 39.09,
+   "end": 39.38,
+   "type": "word"
+  },
+  {
+   "text": "सीखने",
+   "start": 39.38,
+   "end": 39.74,
+   "type": "word"
+  },
+  {
+   "text": "का",
+   "start": 39.74,
+   "end": 39.87,
+   "type": "word"
+  },
+  {
+   "text": "tool",
+   "start": 39.88,
+   "end": 40.14,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 40.14,
+   "end": 40.42,
+   "type": "word"
+  },
+  {
+   "text": "यह",
+   "start": 41.47,
+   "end": 41.67,
+   "type": "word"
+  },
+  {
+   "text": "कहानी",
+   "start": 41.67,
+   "end": 42.08,
+   "type": "word"
+  },
+  {
+   "text": "hypothetical",
+   "start": 42.08,
+   "end": 42.83,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 42.83,
+   "end": 43.1,
+   "type": "word"
+  },
+  {
+   "text": "यह",
+   "start": 44.23,
+   "end": 44.46,
+   "type": "word"
+  },
+  {
+   "text": "सिर्फ़",
+   "start": 44.46,
+   "end": 44.75,
+   "type": "word"
+  },
+  {
+   "text": "education",
+   "start": 44.79,
+   "end": 45.39,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 45.39,
+   "end": 45.61,
+   "type": "word"
+  },
+  {
+   "text": "trading",
+   "start": 45.81,
+   "end": 46.15,
+   "type": "word"
+  },
+  {
+   "text": "advice",
+   "start": 46.17,
+   "end": 46.59,
+   "type": "word"
+  },
+  {
+   "text": "नहीं",
+   "start": 46.59,
+   "end": 46.92,
+   "type": "word"
+  },
+  {
+   "text": "आज",
+   "start": 47.96,
+   "end": 48.17,
+   "type": "word"
+  },
+  {
+   "text": "का",
+   "start": 48.21,
+   "end": 48.34,
+   "type": "word"
+  },
+  {
+   "text": "takeaway",
+   "start": 48.35,
+   "end": 48.81,
+   "type": "word"
+  },
+  {
+   "text": "जो",
+   "start": 48.91,
+   "end": 49.12,
+   "type": "word"
+  },
+  {
+   "text": "लिखोगे",
+   "start": 49.12,
+   "end": 49.57,
+   "type": "word"
+  },
+  {
+   "text": "वही",
+   "start": 49.72,
+   "end": 49.97,
+   "type": "word"
+  },
+  {
+   "text": "सुधरेगा",
+   "start": 49.97,
+   "end": 50.5,
+   "type": "word"
+  },
+  {
+   "text": "Next",
+   "start": 51.31,
+   "end": 51.62,
+   "type": "word"
+  },
+  {
+   "text": "December",
+   "start": 51.69,
+   "end": 52.2,
+   "type": "word"
+  },
+  {
+   "text": "में",
+   "start": 52.2,
+   "end": 52.34,
+   "type": "word"
+  },
+  {
+   "text": "thin",
+   "start": 52.36,
+   "end": 52.59,
+   "type": "word"
+  },
+  {
+   "text": "liquidity",
+   "start": 52.59,
+   "end": 53.14,
+   "type": "word"
+  },
+  {
+   "text": "Follow",
+   "start": 53.94,
+   "end": 54.3,
+   "type": "word"
+  },
+  {
+   "text": "और",
+   "start": 54.33,
+   "end": 54.51,
+   "type": "word"
+  },
+  {
+   "text": "save",
+   "start": 54.51,
+   "end": 54.82,
+   "type": "word"
+  },
+  {
+   "text": "करो",
+   "start": 54.82,
+   "end": 55.13,
+   "type": "word"
+  }
+ ]
+}
