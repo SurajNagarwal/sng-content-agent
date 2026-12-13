@@ -1,0 +1,66 @@
+{
+ "episode": "EP18",
+ "series": "LEARNING JOURNAL",
+ "topic": "Trading journal kyun zaroori hai",
+ "disclaimer": "Educational content only. Not investment advice.",
+ "tail": 0.8,
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "PSYCHOLOGY · STORY",
+   "size": 84,
+   "lines": ["20 trade,", "*yaad* ek bhi nahi?", "~Kyunki likha hi nahi"],
+   "vo": "Rohan ne ek mahine mein bees trade kiye. Mahine ke end mein use yaad hi nahi tha ki galti kahan hui. Kyunki usne kuch likha hi nahi.",
+   "speak": "रोहन ने एक महीने में बीस trade किए। महीने के end में उसे याद ही नहीं था कि ग़लती कहाँ हुई। क्योंकि उसने कुछ लिखा ही नहीं।"
+  },
+  {
+   "type": "chips",
+   "section": "JOURNAL MEIN KYA",
+   "title": "Har trade ke *baad* likho",
+   "items": [
+    {"head": "Reason", "sub": "Trade kyun liya?", "say": "reason"},
+    {"head": "Stop + target", "sub": "Kahan the?", "say": "stop"},
+    {"head": "Risk", "sub": "Kitna lagaya?", "say": "risk"},
+    {"head": "Mood", "sub": "Shaant ya gussa?", "say": "mood"}
+   ],
+   "vo": "Trading journal ek diary hai. Har trade ke baad likho: reason kya tha, stop aur target kahan the, risk kitna tha, aur us waqt mood kaisa tha.",
+   "speak": "Trading journal एक diary है। हर trade के बाद लिखो: reason क्या था, stop और target कहाँ थे, risk कितना था, और उस वक़्त mood कैसा था।"
+  },
+  {
+   "type": "compare",
+   "title": "Journal ka *fark*",
+   "cards": [
+    {"name": "Bina journal", "value": "Andaaza", "sub": "Har galti nayi lagti hai", "say": "Bina"},
+    {"name": "Journal ke saath", "value": "Pattern", "sub": "Galti baar baar dikhti hai", "win": true, "say": "saath"}
+   ],
+   "arrow": "Likho, dekho",
+   "note": "Hypothetical kahani",
+   "vo": "Bina journal, har galti nayi lagti hai. Journal ke saath pattern dikhta hai, jaise ki zyada loss sirf thakaan wale din hote hain.",
+   "speak": "बिना journal, हर ग़लती नई लगती है। Journal के साथ pattern दिखता है, जैसे कि ज़्यादा loss सिर्फ़ थकान वाले दिन होते हैं।"
+  },
+  {
+   "type": "stat",
+   "section": "WEEKLY REVIEW",
+   "kicker": "HAFTE MEIN EK BAAR",
+   "value": "10 min",
+   "lines": ["Ek *galti* chuno,", "~agle hafte sirf wahi sudhaaro"],
+   "vo": "Hafte mein ek baar, sirf das minute, apna journal padho. Ek galti chuno, aur agle hafte sirf usi ko sudhaaro.",
+   "speak": "हफ़्ते में एक बार, सिर्फ़ दस मिनट, अपना journal पढ़ो। एक ग़लती चुनो, और अगले हफ़्ते सिर्फ़ उसी को सुधारो।"
+  },
+  {
+   "type": "rule",
+   "size": 60,
+   "lines": ["Journal *guarantee* nahi,", "seekhne ka tool hai."],
+   "vo": "Journal profit ki guarantee nahi, sirf seekhne ka tool hai. Yeh kahani hypothetical hai. Yeh sirf education hai, trading advice nahi.",
+   "speak": "Journal profit की guarantee नहीं, सिर्फ़ सीखने का tool है। यह कहानी hypothetical है। यह सिर्फ़ education है, trading advice नहीं।"
+  },
+  {
+   "type": "end",
+   "takeaway": "Jo *likhoge*, wahi sudhrega.",
+   "lines": ["~Education only, trading advice nahi."],
+   "next": "December ki thin liquidity",
+   "vo": "Aaj ka takeaway: jo likhoge, wahi sudhrega. Next: December mein thin liquidity. Follow aur save karo.",
+   "speak": "आज का takeaway: जो लिखोगे, वही सुधरेगा। Next: December में thin liquidity। Follow और save करो।"
+  }
+ ]
+}

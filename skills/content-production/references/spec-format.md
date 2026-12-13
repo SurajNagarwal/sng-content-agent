@@ -49,7 +49,7 @@ Word timings (`words` input): the TTS result's `{"words":[{"text","start","end"}
 |---|---|
 | cover | `kicker`, `title`, `sub`, `tag` |
 | point | `num`, `title`, `bullets` [..], `example` (optional), `card_h` |
-| steps | `title`, `items` [{`head`, `sub`}] x4 (2x2 grid), `highlight` (1-4) |
+| steps | `title`, `items` [{`head`, `sub`, `n`}] x4 (2x2 grid; optional `n` replaces the badge number), `highlight` (0-3, the card index to fill Sky) |
 | compare | `title`, `cards` [{`name`, `value`, `points` [..], `win`}] x2, `win_label`, `note` |
 | formula | `title`, `formula`, `fsize`, `rows` [[label, value]], `note` |
 | rule | `lines` [..], `size` |

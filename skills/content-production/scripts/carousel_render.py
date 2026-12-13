@@ -144,7 +144,7 @@ def s_steps(d, s):
         hot = k == s.get("highlight", -1)
         card(d, [x, yy, x + cw, yy + ch], 32, fill=SKY if hot else WHITE, outline=None if hot else SKY_L, width=3)
         d.ellipse([x + 30, yy + 30, x + 100, yy + 100], fill=SUN); f = font(40)
-        d.text((x + 65 - d.textlength(str(k + 1), font=f) / 2, yy + 40), str(k + 1), font=f, fill=NAVY)
+        n = str(it.get("n", k + 1)); d.text((x + 65 - d.textlength(n, font=f) / 2, yy + 40), n, font=f, fill=NAVY)
         yh = para(d, it["head"], x + 30, yy + 130, 40, cw - 60, WHITE if hot else NAVY, True, lh=1.15)
         para(d, it.get("sub", ""), x + 30, yh + 10, 30, cw - 60, SKY_L if hot else MUTED, False)
 

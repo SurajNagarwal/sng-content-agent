@@ -1,0 +1,117 @@
+{
+ "episode": "EP17",
+ "topic": "7 beginner mistakes jo account hilati hain",
+ "disclaimer": "Educational content only. Not investment advice.",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "RISK · EP17",
+   "title": "7 beginner *mistakes*",
+   "sub": "Jo account hila deti hain",
+   "tag": "SAVE KARO, KAAM AAYEGA"
+  },
+  {
+   "type": "steps",
+   "title": "Mistakes *1 se 4*",
+   "items": [
+    {
+     "head": "Bina stop loss",
+     "sub": "Idea galat ho toh exit kahan?",
+     "n": 1
+    },
+    {
+     "head": "Ek trade, bada risk",
+     "sub": "Ek galti, bada nuksaan",
+     "n": 2
+    },
+    {
+     "head": "Zyada leverage",
+     "sub": "Chhota move, bada loss",
+     "n": 3
+    },
+    {
+     "head": "Unauthorised app",
+     "sub": "Sirf RBI-authorised ya NSE/BSE/MSE",
+     "n": 4
+    }
+   ],
+   "highlight": 3
+  },
+  {
+   "type": "steps",
+   "title": "Mistakes *5 se 7*",
+   "items": [
+    {
+     "head": "Revenge trade",
+     "sub": "Loss ke baad gusse mein agla trade",
+     "n": 5
+    },
+    {
+     "head": "Har setup pe trade",
+     "sub": "Overtrading = kharcha zyada",
+     "n": 6
+    },
+    {
+     "head": "Koi journal nahi",
+     "sub": "Wahi galti baar baar",
+     "n": 7
+    },
+    {
+     "head": "Inka ek hi fix",
+     "sub": "Plan pehle, trade baad mein",
+     "n": "+"
+    }
+   ],
+   "highlight": 3
+  },
+  {
+   "type": "point",
+   "title": "Fix: *trade se pehle* likho",
+   "bullets": [
+    "*Stop* aur risk pehle tay karo",
+    "Ek trade pe account ka *chhota, fixed %*",
+    "Din ki trade *limit* pehle se",
+    "Platform pehle *RBI Alert List* pe check karo"
+   ],
+   "card_h": 470
+  },
+  {
+   "type": "compare",
+   "title": "Jaldi vs *process*",
+   "cards": [
+    {
+     "name": "Jaldi wala",
+     "value": "Jaldi",
+     "points": [
+      "Har setup pe trade",
+      "Loss ke baad revenge"
+     ]
+    },
+    {
+     "name": "Seekhne wala",
+     "value": "Plan",
+     "points": [
+      "Plan + stop pehle",
+      "Journal + weekly review"
+     ],
+     "win": true
+    }
+   ],
+   "win_label": "BETTER",
+   "note": "Education only. Koi guarantee nahi."
+  },
+  {
+   "type": "rule",
+   "lines": [
+    "Pehle *bachna* seekho,",
+    "phir kamaana socho."
+   ],
+   "size": 60
+  },
+  {
+   "type": "cta",
+   "takeaway": "Galti *pehchano*, phir sudhaaro.",
+   "next": "Next: Trading journal"
+  }
+ ]
+}

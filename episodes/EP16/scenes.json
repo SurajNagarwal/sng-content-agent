@@ -1,0 +1,118 @@
+{
+ "episode": "EP16",
+ "series": "LEARNING JOURNAL",
+ "topic": "Hawkish vs Dovish: central bank ki bhasha samjho",
+ "disclaimer": "Educational content only. Not investment advice.",
+ "tail": 0.8,
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "MACRO · QUESTION",
+   "size": 84,
+   "lines": [
+    "Governor *bola*,",
+    "currency *hili*?",
+    "~Do shabd samjho"
+   ],
+   "vo": "Central bank ka governor kuch bolta hai, aur currency hil jaati hai. Kaise? Jawab do shabdon mein chhupa hai: hawkish aur dovish.",
+   "speak": "Central bank का गवर्नर कुछ बोलता है, और currency हिल जाती है। कैसे? जवाब दो शब्दों में छुपा है: hawkish और dovish।"
+  },
+  {
+   "type": "compare",
+   "title": "Hawkish vs *Dovish*",
+   "cards": [
+    {
+     "name": "Hawkish",
+     "value": "Sakht",
+     "sub": "Mehngai pehle, rate upar ki taraf",
+     "say": "Hawkish"
+    },
+    {
+     "name": "Dovish",
+     "value": "Narm",
+     "sub": "Growth pehle, rate neeche ki taraf",
+     "say": "Dovish"
+    }
+   ],
+   "arrow": "Tone ka fark",
+   "note": "Jhukaav batata hai, faisla nahi",
+   "vo": "Hawkish matlab baaz jaisa sakht: mehngai rokne ke liye rate ooncha rakhne ka jhukaav. Dovish matlab kabootar jaisa narm: growth ke liye rate ghatane ka jhukaav.",
+   "speak": "Hawkish मतलब बाज़ जैसा सख़्त: महंगाई रोकने के लिए rate ऊँचा रखने का झुकाव। Dovish मतलब कबूतर जैसा नर्म: growth के लिए rate घटाने का झुकाव।"
+  },
+  {
+   "type": "chips",
+   "section": "KAISE PEHCHAANO",
+   "title": "Statement mein *3 cheezein*",
+   "items": [
+    {
+     "head": "Mehngai pe chinta",
+     "sub": "Kitni baar zikr?",
+     "say": "mehngai"
+    },
+    {
+     "head": "Rate ka raasta",
+     "sub": "Aage ka ishaara",
+     "say": "raasta"
+    },
+    {
+     "head": "Vote split",
+     "sub": "Kitne alag soch rahe",
+     "say": "vote"
+    }
+   ],
+   "vo": "Statement mein teen cheezein dekho: mehngai pe kitni chinta hai, aage rate ka raasta kya bataya, aur vote kitne bante.",
+   "speak": "Statement में तीन चीज़ें देखो: महंगाई पे कितनी चिंता है, आगे rate का रास्ता क्या बताया, और vote कितने बँटे।"
+  },
+  {
+   "type": "stat",
+   "section": "ASLI KAHANI",
+   "kicker": "TONE VS EXPECTATION",
+   "value": "Expectation",
+   "lines": [
+    "Faisla hi nahi,",
+    "~*tone* bhi padho"
+   ],
+   "vo": "Asli kahani expectation hai. Tone market ki soch se zyada sakht ya narm nikla, toh reaction alag ho sakta hai. Isliye faisla aur tone dono padho.",
+   "speak": "असली कहानी expectation है। Tone market की सोच से ज़्यादा सख़्त या नर्म निकला, तो reaction अलग हो सकता है। इसलिए फ़ैसला और tone दोनों पढ़ो।"
+  },
+  {
+   "type": "chips",
+   "section": "IS HAFTE",
+   "title": "*17 December*",
+   "items": [
+    {
+     "head": "ECB",
+     "sub": "Rate decision + press conference",
+     "say": "ECB"
+    },
+    {
+     "head": "Bank of England",
+     "sub": "Decision + minutes",
+     "say": "England"
+    }
+   ],
+   "vo": "Is hafte, sattrah December ko, ECB aur Bank of England dono apna faisla batayenge. Uske baad hum sirf released facts ka recap karenge.",
+   "speak": "इस हफ़्ते, सत्रह December को, ECB और Bank of England दोनों अपना फ़ैसला बताएँगे। उसके बाद हम सिर्फ़ released facts का recap करेंगे।"
+  },
+  {
+   "type": "rule",
+   "size": 60,
+   "lines": [
+    "Yeh *signal* nahi,",
+    "sirf bhasha samjho."
+   ],
+   "vo": "Yeh koi signal nahi, sirf central bank ki bhasha samajhne ka tareeka hai. Yeh sirf education hai, trading advice nahi.",
+   "speak": "यह कोई signal नहीं, सिर्फ़ central bank की भाषा समझने का तरीक़ा है। यह सिर्फ़ education है, trading advice नहीं।"
+  },
+  {
+   "type": "end",
+   "takeaway": "Faisla aur *tone*, dono padho.",
+   "lines": [
+    "~Education only, trading advice nahi."
+   ],
+   "next": "7 beginner mistakes",
+   "vo": "Aaj ka takeaway: faisla aur tone, dono padho. Next: saat beginner mistakes. Follow aur save karo.",
+   "speak": "आज का takeaway: फ़ैसला और tone, दोनों पढ़ो। Next: सात beginner mistakes। Follow और save करो।"
+  }
+ ]
+}
