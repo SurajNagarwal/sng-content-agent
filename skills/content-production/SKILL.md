@@ -48,7 +48,8 @@ The motion design is word-synced. Lines, cards, chips and chart marks animate in
 
 **Path C, GitHub Actions (preferred, works in the cloud).**
 1. Commit `episodes/<EP>/scenes.json` and `job.json` to the repo:
-   `{"type": "reel", "scenes": "scenes.json", "words": "words.json", "tts": {"provider": "azure", "voice": "hi-IN-MadhurNeural", "rate": "+0%"}}`
+   `{"type": "reel", "scenes": "scenes.json", "words": "words.json", "tts": {"provider": "azure", "voice": "hi-IN-MadhurNeural", "rate": "+25%"}}`
+   (Madhur at +0% runs about 25% slower than Neeraj; +25% keeps a 140-word script near 60 s.)
    (Older form, still supported: `voice_url` with an audio URL, or a committed `voice.mp3` plus `words.json`.)
 2. The `Render SNG content` workflow voices the episode, renders it, and commits `media/<EP>/` with `manifest.json` (public URLs) and the voice files. A Reel with no voice fails instead of rendering silent. The other episodes still render.
 3. Pass those URLs to Buffer `upload_asset(url=...)`.
