@@ -13,7 +13,8 @@ skills/content-production/references/viral-format.md:
 Same inputs as reel_render.py: VOICE, SCENES_FILE, WORDS_FILE, OUT, OUTNAME, FONT_DIR.
 Scene types: big, road, promise, meter, spread, spike, stamp, checklist, comment.
 """
-import json, math, os, re, shutil, subprocess
+import json, math, os, re, shutil, subprocess, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 W, H, FPS = 1080, 1920, 30
@@ -105,7 +106,11 @@ for k, sc in enumerate(scenes):
 def norm(w): return re.sub(r"[^a-z0-9]", "", w.lower())
 for k, sc in enumerate(scenes):
     sc["_w"] = [(norm(w[0]), w[1] - sc["_t0"], w[2] - sc["_t0"]) for w in WORDS if w[3] == k]
-CUR = {"sc": None}
+CUR = {"sc": None, "t": 0.0}
+CUES = {}   # key -> (sfx name, absolute time), read by sfx_mix.py
+def cue(key, name, started):
+    """Register a sound effect the first time an element starts."""
+    if started and ALPHA[0] >= 0.99 and key not in CUES: CUES[key] = (name, round(CUR["t"], 3))
 def when(word, default):
     """Local time when `word` is first spoken in the current scene."""
     sc = CUR["sc"]; key = norm(word or "")
@@ -197,7 +202,7 @@ def sc_big(d, sc, lt):
     for i, ln in enumerate(sc["lines"]):
         acc = ln.startswith("~"); s = ln.lstrip("~").replace("*", "")
         t0 = 0.0 if i == 0 else when(sc.get("say", [None] * 9)[i] if sc.get("say") else None, 0.5 * i)
-        a = ease_back((lt - t0) / 0.5)
+        a = ease_back((lt - t0) / 0.5); cue(("big", id(sc), i), "boom" if i == 0 else "pop", a > 0)
         size = fit(d, s, sc.get("size", 170) if not acc else 74, W - 120, acc) * (0.6 + 0.4 * a if a > 0 else 0)
         if not acc and a >= 1: size *= 1 + 0.06 * min(1.0, lt / 4.0) + 0.012 * math.sin(lt * 6)
         if a > 0:
@@ -209,6 +214,7 @@ def sc_big(d, sc, lt):
         y += (sc.get("size", 170) if not acc else 74) * 1.25
     if sc.get("chip"):
         a = ease_back((lt - when(sc.get("chip_say"), 1.0)) / 0.4)
+        cue(("bigchip", id(sc)), "pop", a > 0)
         if a > 0: chip(d, W / 2, y + 40 + (1 - a) * 40, sc["chip"], SUN, 34)
 
 def sc_road(d, sc, lt):
@@ -221,7 +227,7 @@ def sc_road(d, sc, lt):
     off = (lt * 420) % 140
     for x in range(int(box[0] + 40 - off), int(box[2] - 40), 140):
         if x > box[0] + 40: d.rectangle([x, ry - 6, min(x + 70, box[2] - 40), ry + 6], fill=c((120, 140, 170)))
-    tb = when(sc.get("say", "bike"), 1.0); p = clamp((lt - tb) / 2.2)
+    tb = when(sc.get("say", "bike"), 1.0); p = clamp((lt - tb) / 2.2); cue(("bike", id(sc)), "vroom", lt > tb)
     if lt > tb:
         bx = box[0] + 120 + (box[2] - box[0] - 300) * ease(p); by = ry + 50
         rrect(d, [bx - 70, by - 34, bx + 70, by + 34], 30, fill=SKY)
@@ -240,7 +246,7 @@ def sc_promise(d, sc, lt):
         a = ease(lt / 0.35); f = font(fit(d, sc["title"], 72, W - 120)); text_c(d, y + (1 - a) * 30, sc["title"], f, NAVY); y += 150
     items = sc["items"]; cw = 300; gap = 30; x0 = (W - (cw * 3 + gap * 2)) / 2
     for i, it in enumerate(items[:3]):
-        a = ease_back((lt - 0.35 - i * 0.28) / 0.45)
+        a = ease_back((lt - 0.35 - i * 0.28) / 0.45); cue(("prom", id(sc), i), "pop", a > 0)
         if a <= 0: continue
         x = x0 + i * (cw + gap); yy = y + (1 - a) * 120
         card(d, [x, yy, x + cw, yy + 380], 36, fill=SKY if i == 0 else WHITE)
@@ -253,7 +259,7 @@ def people(d, cx, cy, col, s=1.0):
     d.ellipse([cx - 18 * s, cy - 58 * s, cx + 18 * s, cy - 22 * s], fill=col)
     rrect(d, [cx - 30 * s, cy - 16 * s, cx + 30 * s, cy + 40 * s], 26 * s, fill=col)
 def sc_meter(d, sc, lt):
-    y = badge(d, sc, lt); a = ease_back((lt - 0.15) / 0.5)
+    y = badge(d, sc, lt); a = ease_back((lt - 0.15) / 0.5); cue(("badge", id(sc)), "pop", a > 0)
     box = [90, y + (1 - a) * 80, W - 90, y + 640 + (1 - a) * 80]; card(d, box)
     gone = clamp((lt - when(sc.get("say", "chhutti"), 1.0)) / 1.4); keep = sc.get("keep", 4); tot = 12
     for i in range(tot):
@@ -267,7 +273,7 @@ def sc_meter(d, sc, lt):
     text_c(d, box[3] + 40, "Hypothetical", font(28, False), MUTED)
 
 def sc_spread(d, sc, lt):
-    y = badge(d, sc, lt); a = ease_back((lt - 0.15) / 0.5)
+    y = badge(d, sc, lt); a = ease_back((lt - 0.15) / 0.5); cue(("badge", id(sc)), "pop", a > 0)
     box = [90, y + (1 - a) * 80, W - 90, y + 600 + (1 - a) * 80]; card(d, box)
     g = ease((lt - when(sc.get("say", "chauda"), 1.2)) / 0.8); gap = 70 + 420 * g; cy = box[1] + 230; cx = W / 2
     for side, lab, col in ((-1, "BID", UP), (1, "ASK", DOWN)):
@@ -280,7 +286,7 @@ def sc_spread(d, sc, lt):
     text_c(d, box[3] + 40, "Hypothetical", font(28, False), MUTED)
 
 def sc_spike(d, sc, lt):
-    y = badge(d, sc, lt); a = ease_back((lt - 0.15) / 0.5)
+    y = badge(d, sc, lt); a = ease_back((lt - 0.15) / 0.5); cue(("badge", id(sc)), "pop", a > 0)
     box = [90, y + (1 - a) * 80, W - 90, y + 680 + (1 - a) * 80]; card(d, box)
     base = box[1] + 380; cw = 62; n_ = 11; x0 = box[0] + 60
     calm = [(0, 30, -30, 14), (14, 40, -10, -6), (-6, 20, -36, 10), (10, 34, -12, 4), (4, 26, -20, 16), (16, 40, -4, 8), (8, 24, -26, -10)]
@@ -297,6 +303,7 @@ def sc_spike(d, sc, lt):
         rrect(d, [x, top, x + cw, bot], 6, fill=c(DOWN))
         x2 = x + cw + 14; d.line([x2 + cw / 2, base - 60, x2 + cw / 2, base + 220 * p], fill=c(UP), width=6)
         rrect(d, [x2, base - 20, x2 + cw, base + 180 * p], 6, fill=c(UP))
+        cue(("spike", id(sc)), "hit", True)
         chip(d, (box[0] + box[2]) / 2, box[1] + 40, sc.get("chip", "JHATKA!"), SUN, 36)
     text_c(d, box[3] + 40, "Hypothetical chart", font(28, False), MUTED)
 
@@ -304,7 +311,7 @@ def sc_stamp(d, sc, lt):
     y = STAGE + 60
     for ln in sc["lines"]:
         a = ease(lt / 0.35); f = font(fit(d, ln, 76, W - 120)); text_c(d, y + (1 - a) * 30, ln, f, NAVY); y += 104
-    ts = when(sc.get("say", sc["stamp"]), 1.2); p = ease_back((lt - ts) / 0.35)
+    ts = when(sc.get("say", sc["stamp"]), 1.2); p = ease_back((lt - ts) / 0.35); cue(("stamp", id(sc)), "stamp", p > 0)
     if p > 0:
         s = sc["stamp"]; f = font(150); w = int(d.textlength(s, font=f)) + 100; h = 230
         im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); dd = ImageDraw.Draw(im)
@@ -322,7 +329,7 @@ def sc_checklist(d, sc, lt):
     for i, it in enumerate(sc["items"]):
         t0 = when(it.get("say", it["head"].split()[0]), 0.4 + i * 1.0); a = ease_back((lt - t0) / 0.4)
         if a <= 0: continue
-        box = [90 + (1 - a) * 80, y, W - 90, y + 170]; on = lt > t0 + 0.35
+        box = [90 + (1 - a) * 80, y, W - 90, y + 170]; on = lt > t0 + 0.35; cue(("chk", id(sc), i), "tick", on)
         card(d, box, 32, fill=SKY if on else WHITE)
         bx = box[0] + 40; d.rounded_rectangle([bx, y + 45, bx + 80, y + 125], 18, fill=c(WHITE), outline=c(SKY_L), width=5)
         if on:
@@ -339,6 +346,7 @@ def sc_comment(d, sc, lt):
     d.line([box[0] + 40, box[1] + 110, box[2] - 40, box[1] + 110], fill=c(GRID), width=3)
     tq = when(sc.get("say", "comment"), 1.0); word = sc.get("type_text", "OBSERVE")
     k = int(clamp((lt - tq) / 0.9) * len(word)); shown = word[:k]
+    for j in range(k): cue(("type", id(sc), j), "key", True)
     iy = box[1] + 300; rrect(d, [box[0] + 40, iy, box[2] - 40, iy + 110], 55, fill=c(GRID))
     d.ellipse([box[0] + 60, iy + 20, box[0] + 130, iy + 90], fill=c(SKY_L))
     posted = k >= len(word) and lt > tq + 1.1
@@ -348,7 +356,7 @@ def sc_comment(d, sc, lt):
     d.ellipse([box[2] - 140, iy + 15, box[2] - 60, iy + 95], fill=c(SKY))
     d.polygon([(box[2] - 118, iy + 35), (box[2] - 78, iy + 55), (box[2] - 118, iy + 75)], fill=c(WHITE))
     if posted:
-        p = ease_back((lt - tq - 1.1) / 0.4)
+        p = ease_back((lt - tq - 1.1) / 0.4); cue(("posted", id(sc)), "ding", True)
         rrect(d, [box[0] + 40, box[1] + 140 + (1 - p) * 30, box[2] - 40, box[1] + 260 + (1 - p) * 30], 30, fill=c(WHITE), outline=c(SKY_L), width=3)
         d.ellipse([box[0] + 60, box[1] + 165, box[0] + 130, box[1] + 235], fill=c(SKY))
         d.text((box[0] + 160, box[1] + 158), "you", font=font(26, False), fill=c(MUTED))
@@ -358,7 +366,7 @@ def sc_comment(d, sc, lt):
         d.polygon([(hx - 2 * r, hy - r * 0.1), (hx + 2 * r, hy - r * 0.1), (hx, hy + 2 * r)], fill=c(DOWN))
     ts = when(sc.get("save_say", "follow"), 99)
     if lt > ts:
-        p = ease_back((lt - ts) / 0.4); yy = box[3] + 60 + (1 - p) * 40
+        p = ease_back((lt - ts) / 0.4); yy = box[3] + 60 + (1 - p) * 40; cue(("save", id(sc)), "pop", True)
         chip(d, W / 2 - 170, yy, "SAVE", SUN, 40); chip(d, W / 2 + 140, yy, "FOLLOW", SKY, 40)
     text_c(d, box[3] + 220, "Yeh sirf education hai, trading advice nahi.", font(32, False), MUTED)
 
@@ -366,7 +374,7 @@ R = {"big": sc_big, "road": sc_road, "promise": sc_promise, "meter": sc_meter, "
      "spike": sc_spike, "stamp": sc_stamp, "checklist": sc_checklist, "comment": sc_comment}
 
 def frame(t):
-    im = BG.copy(); d = ImageDraw.Draw(im); header(d, t)
+    im = BG.copy(); d = ImageDraw.Draw(im); header(d, t); CUR["t"] = t
     for k, sc in enumerate(scenes):
         if sc["_t0"] <= t < sc["_t1"] or (k == len(scenes) - 1 and t >= sc["_t0"]):
             lt = t - sc["_t0"]
@@ -374,6 +382,7 @@ def frame(t):
                 pv = scenes[k - 1]; CUR["sc"] = pv; ALPHA[0] = 1 - ease(lt / 0.22)
                 R[pv["type"]](d, pv, t - pv["_t0"])
             CUR["sc"] = sc; ALPHA[0] = 1.0 if k == 0 else ease(lt / 0.22)
+            if k: ALPHA[0], _a = 1.0, ALPHA[0]; cue(("scene", k), "whoosh", True); ALPHA[0] = _a
             R[sc["type"]](d, sc, lt); ALPHA[0] = 1.0
             break
     karaoke(d, t)
@@ -394,7 +403,12 @@ def main():
     for i in range(int(DUR * FPS)): pr.stdin.write(frame(i / FPS).tobytes())
     pr.stdin.close(); pr.wait()
     if voice and os.path.exists(voice):
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmpv, "-i", voice, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+        mixed = voice
+        if spec.get("sound", True):
+            import sfx_mix
+            mixed = os.path.join(os.environ.get("TMP", "/tmp"), "viral_mix.wav")
+            sfx_mix.build(voice, sorted(CUES.values(), key=lambda x: x[1]), DUR, mixed, music=spec.get("music", True))
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmpv, "-i", mixed, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
                         "-ar", "48000", "-ac", "2", "-af", "apad", "-shortest", "-movflags", "+faststart", out], check=True)
     else:
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmpv, "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-c:v", "copy",

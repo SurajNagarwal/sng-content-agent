@@ -23,12 +23,14 @@ jobs:
       - name: Install ffmpeg, Pillow and the Azure Speech SDK
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libssl-dev libasound2-dev
-          pip install --quiet "pillow>=10" "azure-cognitiveservices-speech>=1.40"
+          pip install --quiet "pillow>=10" "numpy>=1.26" "azure-cognitiveservices-speech>=1.40"
       - name: Voice and render new episodes
         env:
           # Azure AI Speech (free F0 tier). Add both under Settings > Secrets and variables > Actions.
           AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
           AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+          # Gemini TTS (free tier). Optional: only jobs with "provider": "gemini" need it.
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 tools/cloud_render.py
       - name: Commit renders and voiceovers
         if: always()

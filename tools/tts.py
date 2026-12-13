@@ -21,6 +21,10 @@ Providers
   azure   Azure AI Speech (free F0 tier: 0.5M neural characters a month).
           Needs env AZURE_SPEECH_KEY and AZURE_SPEECH_REGION (GitHub secrets).
           Word timings come from the SDK's word-boundary events.
+  gemini  Gemini TTS (free tier, about 10 requests a day). Needs env GEMINI_API_KEY.
+          job tts: {"provider": "gemini", "voice": "Puck", "model": "gemini-3.8-flash-tts", "style": "..."}
+          Gemini returns no word timings, so the take is aligned with Azure Speech-to-Text
+          (same Azure key) to keep the karaoke captions in sync.
 """
 import json, os, pathlib, sys
 from xml.sax.saxutils import escape
@@ -93,7 +97,91 @@ def azure(ssml, out_mp3):
     return words
 
 
-PROVIDERS = {"azure": azure}
+def azure_align(audio_path, lang="hi-IN"):
+    """Word timings for any audio (e.g. a Gemini take) from Azure Speech-to-Text.
+    Uses the same free F0 key. Returns [(text, start_s, end_s)] or [] on failure."""
+    key = (os.environ.get("AZURE_SPEECH_KEY") or "").strip()
+    region = "".join((os.environ.get("AZURE_SPEECH_REGION") or "").split()).lower()
+    if not key or not region:
+        return []
+    import subprocess, threading
+    import azure.cognitiveservices.speech as speechsdk
+    wav = str(audio_path) + ".16k.wav"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(audio_path), "-ac", "1", "-ar", "16000", wav], check=True)
+    cfg = speechsdk.SpeechConfig(subscription=key, region=region)
+    cfg.speech_recognition_language = lang
+    cfg.request_word_level_timestamps()
+    cfg.output_format = speechsdk.OutputFormat.Detailed
+    rec = speechsdk.SpeechRecognizer(speech_config=cfg, audio_config=speechsdk.audio.AudioConfig(filename=wav))
+    words, done = [], threading.Event()
+
+    def on_rec(evt):
+        try:
+            det = json.loads(evt.result.json)
+            for w in (det.get("NBest") or [{}])[0].get("Words", []):
+                a = w["Offset"] / 10_000_000
+                words.append((w["Word"], a, a + w["Duration"] / 10_000_000))
+        except Exception as e:  # keep going: a missing phrase only loosens the sync
+            print("tts: align parse:", e, flush=True)
+    rec.recognized.connect(on_rec)
+    rec.session_stopped.connect(lambda e: done.set())
+    rec.canceled.connect(lambda e: done.set())
+    rec.start_continuous_recognition(); done.wait(timeout=300); rec.stop_continuous_recognition()
+    return sorted(words, key=lambda x: x[1])
+
+
+def gemini(parts, out_mp3, cfg):
+    """Gemini TTS (free tier: about 10 requests a day, so one request per Reel and no retry loops).
+    Needs env GEMINI_API_KEY. Style is a natural-language direction, e.g. an energetic Hinglish creator."""
+    import base64, subprocess, urllib.request, urllib.error
+    key = (os.environ.get("GEMINI_API_KEY") or "").strip()
+    if not key:
+        raise SystemExit("tts: GEMINI_API_KEY is not set (add it under GitHub repo Settings > Secrets and variables > Actions)")
+    model = cfg.get("model", "gemini-3.8-flash-tts"); voice = cfg.get("voice", "Puck")
+    style = cfg.get("style", "an energetic young Indian finance creator on Instagram Reels, speaking Hinglish "
+                             "conversationally to a friend: fast, punchy, smiling, clear emphasis on key words, short pauses between ideas")
+    text = "\n".join(parts)
+    bodies = [
+        {"contents": [{"parts": [{"text": text}]}], "speech_metadata": {"style": style},
+         "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"voice": voice}}}},
+        {"contents": [{"parts": [{"text": f"Say this as {style}:\n{text}"}]}],
+         "generationConfig": {"responseModalities": ["AUDIO"],
+                              "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}},
+    ]
+    err = None
+    for body in bodies:   # two request shapes (the API changed over time); at most 2 requests
+        req = urllib.request.Request(
+            f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+            data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": key})
+        try:
+            with urllib.request.urlopen(req, timeout=180) as r:
+                data = json.loads(r.read())
+            b64 = data["candidates"][0]["content"]["parts"][0]["inlineData"]["data"]
+            break
+        except urllib.error.HTTPError as e:
+            err = f"HTTP {e.code}: {e.read()[:300]!r}"
+            if e.code == 429:
+                raise SystemExit("tts: Gemini free quota reached for today (429). Try again tomorrow or use provider azure.")
+        except Exception as e:
+            err = str(e)
+    else:
+        raise SystemExit(f"tts: Gemini TTS failed ({err})")
+    audio = base64.b64decode(b64); raw = pathlib.Path(str(out_mp3) + ".raw")
+    raw.write_bytes(audio)
+    src = ["-i", str(raw)] if audio[:4] == b"RIFF" else ["-f", "s16le", "-ar", "24000", "-ac", "1", "-i", str(raw)]
+    subprocess.run(["ffmpeg", "-v", "error", "-y", *src, "-ar", "24000", "-ac", "1", "-b:a", "96k", str(out_mp3)], check=True)
+    raw.unlink()
+    words = azure_align(out_mp3, cfg.get("lang", "hi-IN"))
+    if not words:   # no alignment: spread the script words over the audio length
+        dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                    str(out_mp3)], capture_output=True, text=True).stdout)
+        toks = text.split(); step = dur / max(1, len(toks))
+        words = [(w, i * step, (i + 0.9) * step) for i, w in enumerate(toks)]
+        print("tts: WARNING no Azure alignment; captions use even spacing", flush=True)
+    return words
+
+
+PROVIDERS = {"azure": azure, "gemini": gemini}
 
 
 def make_voiceover(ep_dir, job):
@@ -108,7 +196,11 @@ def make_voiceover(ep_dir, job):
     ssml = build_ssml(parts, voice, cfg.get("lang", "hi-IN"), cfg.get("rate", "+0%"),
                       cfg.get("pitch", "+0%"), cfg.get("style"))
     mp3 = ep_dir / job.get("voice", "voice.mp3")
-    words = PROVIDERS[provider](ssml, mp3)
+    if provider == "gemini":
+        voice = cfg.get("voice", "Puck")
+        words = gemini(parts, mp3, cfg)
+    else:
+        words = PROVIDERS[provider](ssml, mp3)
     words_path = ep_dir / job.get("words", "words.json")
     words_path.write_text(json.dumps({
         "provider": provider, "voice": voice,
