@@ -1,0 +1,582 @@
+{
+ "provider": "azure",
+ "voice": "hi-IN-KunalNeural",
+ "words": [
+  {
+   "text": "Loss",
+   "start": 0.05,
+   "end": 0.367,
+   "type": "word"
+  },
+  {
+   "text": "हुआ",
+   "start": 0.377,
+   "end": 0.675,
+   "type": "word"
+  },
+  {
+   "text": "और",
+   "start": 0.771,
+   "end": 0.915,
+   "type": "word"
+  },
+  {
+   "text": "तुरंत",
+   "start": 0.925,
+   "end": 1.252,
+   "type": "word"
+  },
+  {
+   "text": "अगला",
+   "start": 1.262,
+   "end": 1.492,
+   "type": "word"
+  },
+  {
+   "text": "trade",
+   "start": 1.502,
+   "end": 1.915,
+   "type": "word"
+  },
+  {
+   "text": "इसे",
+   "start": 2.579,
+   "end": 2.819,
+   "type": "word"
+  },
+  {
+   "text": "कहते",
+   "start": 2.829,
+   "end": 3.146,
+   "type": "word"
+  },
+  {
+   "text": "हैं",
+   "start": 3.156,
+   "end": 3.338,
+   "type": "word"
+  },
+  {
+   "text": "revenge",
+   "start": 3.348,
+   "end": 3.704,
+   "type": "word"
+  },
+  {
+   "text": "trade",
+   "start": 3.713,
+   "end": 4.098,
+   "type": "word"
+  },
+  {
+   "text": "सोचो",
+   "start": 5.012,
+   "end": 5.579,
+   "type": "word"
+  },
+  {
+   "text": "ग़ुस्से",
+   "start": 5.713,
+   "end": 6.06,
+   "type": "word"
+  },
+  {
+   "text": "में",
+   "start": 6.069,
+   "end": 6.185,
+   "type": "word"
+  },
+  {
+   "text": "bike",
+   "start": 6.194,
+   "end": 6.396,
+   "type": "word"
+  },
+  {
+   "text": "तेज़",
+   "start": 6.406,
+   "end": 6.636,
+   "type": "word"
+  },
+  {
+   "text": "भगाना",
+   "start": 6.646,
+   "end": 7.088,
+   "type": "word"
+  },
+  {
+   "text": "Accident",
+   "start": 7.752,
+   "end": 8.233,
+   "type": "word"
+  },
+  {
+   "text": "का",
+   "start": 8.242,
+   "end": 8.367,
+   "type": "word"
+  },
+  {
+   "text": "ख़तरा",
+   "start": 8.377,
+   "end": 8.733,
+   "type": "word"
+  },
+  {
+   "text": "बढ़",
+   "start": 8.742,
+   "end": 8.983,
+   "type": "word"
+  },
+  {
+   "text": "जाता",
+   "start": 8.992,
+   "end": 9.31,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 9.319,
+   "end": 9.579,
+   "type": "word"
+  },
+  {
+   "text": "Revenge",
+   "start": 10.492,
+   "end": 10.963,
+   "type": "word"
+  },
+  {
+   "text": "trade",
+   "start": 10.973,
+   "end": 11.213,
+   "type": "word"
+  },
+  {
+   "text": "में",
+   "start": 11.223,
+   "end": 11.358,
+   "type": "word"
+  },
+  {
+   "text": "तीन",
+   "start": 11.367,
+   "end": 11.617,
+   "type": "word"
+  },
+  {
+   "text": "चीज़ें",
+   "start": 11.627,
+   "end": 11.906,
+   "type": "word"
+  },
+  {
+   "text": "बिगड़ती",
+   "start": 11.915,
+   "end": 12.31,
+   "type": "word"
+  },
+  {
+   "text": "हैं",
+   "start": 12.319,
+   "end": 12.627,
+   "type": "word"
+  },
+  {
+   "text": "एक",
+   "start": 13.54,
+   "end": 13.973,
+   "type": "word"
+  },
+  {
+   "text": "Plan",
+   "start": 14.637,
+   "end": 14.944,
+   "type": "word"
+  },
+  {
+   "text": "भूल",
+   "start": 14.954,
+   "end": 15.175,
+   "type": "word"
+  },
+  {
+   "text": "जाते",
+   "start": 15.185,
+   "end": 15.435,
+   "type": "word"
+  },
+  {
+   "text": "हो",
+   "start": 15.444,
+   "end": 15.694,
+   "type": "word"
+  },
+  {
+   "text": "सबर",
+   "start": 15.79,
+   "end": 16.098,
+   "type": "word"
+  },
+  {
+   "text": "ख़त्म",
+   "start": 16.108,
+   "end": 16.473,
+   "type": "word"
+  },
+  {
+   "text": "दो.",
+   "start": 17.387,
+   "end": 17.656,
+   "type": "word"
+  },
+  {
+   "text": "Loss",
+   "start": 17.665,
+   "end": 17.944,
+   "type": "word"
+  },
+  {
+   "text": "जल्दी",
+   "start": 17.954,
+   "end": 18.223,
+   "type": "word"
+  },
+  {
+   "text": "वापस",
+   "start": 18.233,
+   "end": 18.521,
+   "type": "word"
+  },
+  {
+   "text": "लाने",
+   "start": 18.531,
+   "end": 18.781,
+   "type": "word"
+  },
+  {
+   "text": "के",
+   "start": 18.79,
+   "end": 18.896,
+   "type": "word"
+  },
+  {
+   "text": "लिए",
+   "start": 18.906,
+   "end": 19.098,
+   "type": "word"
+  },
+  {
+   "text": "size",
+   "start": 19.108,
+   "end": 19.415,
+   "type": "word"
+  },
+  {
+   "text": "बड़ा",
+   "start": 19.425,
+   "end": 19.646,
+   "type": "word"
+  },
+  {
+   "text": "कर",
+   "start": 19.656,
+   "end": 19.79,
+   "type": "word"
+  },
+  {
+   "text": "देते",
+   "start": 19.8,
+   "end": 20.021,
+   "type": "word"
+  },
+  {
+   "text": "हो",
+   "start": 20.031,
+   "end": 20.262,
+   "type": "word"
+  },
+  {
+   "text": "तीन",
+   "start": 21.175,
+   "end": 21.617,
+   "type": "word"
+  },
+  {
+   "text": "एक",
+   "start": 22.281,
+   "end": 22.512,
+   "type": "word"
+  },
+  {
+   "text": "और",
+   "start": 22.521,
+   "end": 22.733,
+   "type": "word"
+  },
+  {
+   "text": "उल्टा",
+   "start": 22.742,
+   "end": 23.002,
+   "type": "word"
+  },
+  {
+   "text": "move",
+   "start": 23.012,
+   "end": 23.387,
+   "type": "word"
+  },
+  {
+   "text": "और",
+   "start": 23.473,
+   "end": 23.646,
+   "type": "word"
+  },
+  {
+   "text": "loss",
+   "start": 23.656,
+   "end": 23.887,
+   "type": "word"
+  },
+  {
+   "text": "double",
+   "start": 23.896,
+   "end": 24.233,
+   "type": "word"
+  },
+  {
+   "text": "तो",
+   "start": 25.146,
+   "end": 25.329,
+   "type": "word"
+  },
+  {
+   "text": "क्या",
+   "start": 25.338,
+   "end": 25.483,
+   "type": "word"
+  },
+  {
+   "text": "loss",
+   "start": 25.492,
+   "end": 25.733,
+   "type": "word"
+  },
+  {
+   "text": "तुरंत",
+   "start": 25.742,
+   "end": 26.021,
+   "type": "word"
+  },
+  {
+   "text": "वापस",
+   "start": 26.031,
+   "end": 26.329,
+   "type": "word"
+  },
+  {
+   "text": "लाना",
+   "start": 26.338,
+   "end": 26.588,
+   "type": "word"
+  },
+  {
+   "text": "ज़रूरी",
+   "start": 26.598,
+   "end": 26.954,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 26.963,
+   "end": 27.204,
+   "type": "word"
+  },
+  {
+   "text": "नहीं",
+   "start": 27.867,
+   "end": 28.338,
+   "type": "word"
+  },
+  {
+   "text": "Screen",
+   "start": 29.29,
+   "end": 29.733,
+   "type": "word"
+  },
+  {
+   "text": "बंद",
+   "start": 29.742,
+   "end": 29.954,
+   "type": "word"
+  },
+  {
+   "text": "करो",
+   "start": 29.963,
+   "end": 30.29,
+   "type": "word"
+  },
+  {
+   "text": "पंद्रह",
+   "start": 30.406,
+   "end": 30.713,
+   "type": "word"
+  },
+  {
+   "text": "minute",
+   "start": 30.723,
+   "end": 30.925,
+   "type": "word"
+  },
+  {
+   "text": "break",
+   "start": 30.935,
+   "end": 31.175,
+   "type": "word"
+  },
+  {
+   "text": "लो",
+   "start": 31.185,
+   "end": 31.444,
+   "type": "word"
+  },
+  {
+   "text": "फिर",
+   "start": 31.608,
+   "end": 31.848,
+   "type": "word"
+  },
+  {
+   "text": "journal",
+   "start": 31.858,
+   "end": 32.185,
+   "type": "word"
+  },
+  {
+   "text": "में",
+   "start": 32.194,
+   "end": 32.3,
+   "type": "word"
+  },
+  {
+   "text": "लिखो",
+   "start": 32.31,
+   "end": 32.665,
+   "type": "word"
+  },
+  {
+   "text": "Loss",
+   "start": 33.579,
+   "end": 33.858,
+   "type": "word"
+  },
+  {
+   "text": "के",
+   "start": 33.867,
+   "end": 33.963,
+   "type": "word"
+  },
+  {
+   "text": "बाद",
+   "start": 33.973,
+   "end": 34.185,
+   "type": "word"
+  },
+  {
+   "text": "तुम",
+   "start": 34.194,
+   "end": 34.338,
+   "type": "word"
+  },
+  {
+   "text": "क्या",
+   "start": 34.348,
+   "end": 34.512,
+   "type": "word"
+  },
+  {
+   "text": "करते",
+   "start": 34.521,
+   "end": 34.762,
+   "type": "word"
+  },
+  {
+   "text": "हो",
+   "start": 34.771,
+   "end": 35.012,
+   "type": "word"
+  },
+  {
+   "text": "Comment",
+   "start": 35.675,
+   "end": 36.069,
+   "type": "word"
+  },
+  {
+   "text": "में",
+   "start": 36.079,
+   "end": 36.185,
+   "type": "word"
+  },
+  {
+   "text": "लिखो",
+   "start": 36.194,
+   "end": 36.579,
+   "type": "word"
+  },
+  {
+   "text": "यह",
+   "start": 37.242,
+   "end": 37.483,
+   "type": "word"
+  },
+  {
+   "text": "सिर्फ़",
+   "start": 37.492,
+   "end": 37.733,
+   "type": "word"
+  },
+  {
+   "text": "education",
+   "start": 37.742,
+   "end": 38.271,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 38.281,
+   "end": 38.531,
+   "type": "word"
+  },
+  {
+   "text": "follow",
+   "start": 38.598,
+   "end": 38.944,
+   "type": "word"
+  },
+  {
+   "text": "करो",
+   "start": 38.954,
+   "end": 39.242,
+   "type": "word"
+  },
+  {
+   "text": "SNG",
+   "start": 39.252,
+   "end": 39.704,
+   "type": "word"
+  },
+  {
+   "text": "Chart",
+   "start": 39.713,
+   "end": 39.973,
+   "type": "word"
+  },
+  {
+   "text": "Labs",
+   "start": 39.983,
+   "end": 40.444,
+   "type": "word"
+  }
+ ]
+}

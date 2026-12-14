@@ -1,0 +1,498 @@
+{
+ "provider": "azure",
+ "voice": "hi-IN-KunalNeural",
+ "words": [
+  {
+   "text": "पहले",
+   "start": 0.05,
+   "end": 0.377,
+   "type": "word"
+  },
+  {
+   "text": "हफ़्ते",
+   "start": 0.387,
+   "end": 0.675,
+   "type": "word"
+  },
+  {
+   "text": "का",
+   "start": 0.685,
+   "end": 0.8,
+   "type": "word"
+  },
+  {
+   "text": "learning",
+   "start": 0.81,
+   "end": 1.146,
+   "type": "word"
+  },
+  {
+   "text": "journal",
+   "start": 1.156,
+   "end": 1.588,
+   "type": "word"
+  },
+  {
+   "text": "मैंने",
+   "start": 1.704,
+   "end": 1.973,
+   "type": "word"
+  },
+  {
+   "text": "क्या",
+   "start": 1.983,
+   "end": 2.156,
+   "type": "word"
+  },
+  {
+   "text": "सीखा",
+   "start": 2.165,
+   "end": 2.608,
+   "type": "word"
+  },
+  {
+   "text": "सात",
+   "start": 3.271,
+   "end": 3.637,
+   "type": "word"
+  },
+  {
+   "text": "दिन",
+   "start": 3.646,
+   "end": 3.954,
+   "type": "word"
+  },
+  {
+   "text": "आठ",
+   "start": 4.088,
+   "end": 4.329,
+   "type": "word"
+  },
+  {
+   "text": "सबक",
+   "start": 4.338,
+   "end": 4.762,
+   "type": "word"
+  },
+  {
+   "text": "पहले",
+   "start": 5.675,
+   "end": 6.021,
+   "type": "word"
+  },
+  {
+   "text": "legal",
+   "start": 6.031,
+   "end": 6.329,
+   "type": "word"
+  },
+  {
+   "text": "रास्ता",
+   "start": 6.338,
+   "end": 6.79,
+   "type": "word"
+  },
+  {
+   "text": "पहले",
+   "start": 6.935,
+   "end": 7.242,
+   "type": "word"
+  },
+  {
+   "text": "risk",
+   "start": 7.252,
+   "end": 7.598,
+   "type": "word"
+  },
+  {
+   "text": "entry",
+   "start": 7.752,
+   "end": 8.05,
+   "type": "word"
+  },
+  {
+   "text": "से",
+   "start": 8.06,
+   "end": 8.194,
+   "type": "word"
+  },
+  {
+   "text": "पहले",
+   "start": 8.204,
+   "end": 8.502,
+   "type": "word"
+  },
+  {
+   "text": "stop",
+   "start": 8.512,
+   "end": 8.896,
+   "type": "word"
+  },
+  {
+   "text": "और",
+   "start": 8.992,
+   "end": 9.137,
+   "type": "word"
+  },
+  {
+   "text": "candle",
+   "start": 9.146,
+   "end": 9.444,
+   "type": "word"
+  },
+  {
+   "text": "की",
+   "start": 9.454,
+   "end": 9.569,
+   "type": "word"
+  },
+  {
+   "text": "कहानी",
+   "start": 9.579,
+   "end": 9.992,
+   "type": "word"
+  },
+  {
+   "text": "Line",
+   "start": 10.906,
+   "end": 11.233,
+   "type": "word"
+  },
+  {
+   "text": "नहीं",
+   "start": 11.242,
+   "end": 11.444,
+   "type": "word"
+  },
+  {
+   "text": "zone",
+   "start": 11.454,
+   "end": 11.81,
+   "type": "word"
+  },
+  {
+   "text": "risk",
+   "start": 11.925,
+   "end": 12.194,
+   "type": "word"
+  },
+  {
+   "text": "reward",
+   "start": 12.204,
+   "end": 12.492,
+   "type": "word"
+  },
+  {
+   "text": "के",
+   "start": 12.502,
+   "end": 12.598,
+   "type": "word"
+  },
+  {
+   "text": "साथ",
+   "start": 12.608,
+   "end": 12.838,
+   "type": "word"
+  },
+  {
+   "text": "win",
+   "start": 12.848,
+   "end": 13.031,
+   "type": "word"
+  },
+  {
+   "text": "rate",
+   "start": 13.04,
+   "end": 13.406,
+   "type": "word"
+  },
+  {
+   "text": "कम",
+   "start": 13.531,
+   "end": 13.723,
+   "type": "word"
+  },
+  {
+   "text": "trade",
+   "start": 13.733,
+   "end": 14.137,
+   "type": "word"
+  },
+  {
+   "text": "और",
+   "start": 14.213,
+   "end": 14.348,
+   "type": "word"
+  },
+  {
+   "text": "leverage",
+   "start": 14.358,
+   "end": 14.704,
+   "type": "word"
+  },
+  {
+   "text": "से",
+   "start": 14.713,
+   "end": 14.858,
+   "type": "word"
+  },
+  {
+   "text": "सावधान",
+   "start": 14.867,
+   "end": 15.406,
+   "type": "word"
+  },
+  {
+   "text": "News",
+   "start": 16.319,
+   "end": 16.646,
+   "type": "word"
+  },
+  {
+   "text": "में",
+   "start": 16.656,
+   "end": 16.762,
+   "type": "word"
+  },
+  {
+   "text": "फ़ैसला",
+   "start": 16.771,
+   "end": 17.194,
+   "type": "word"
+  },
+  {
+   "text": "और",
+   "start": 17.204,
+   "end": 17.348,
+   "type": "word"
+  },
+  {
+   "text": "tone",
+   "start": 17.358,
+   "end": 17.617,
+   "type": "word"
+  },
+  {
+   "text": "दोनों",
+   "start": 17.627,
+   "end": 17.896,
+   "type": "word"
+  },
+  {
+   "text": "पढ़ो",
+   "start": 17.906,
+   "end": 18.242,
+   "type": "word"
+  },
+  {
+   "text": "और",
+   "start": 18.319,
+   "end": 18.454,
+   "type": "word"
+  },
+  {
+   "text": "सिर्फ़",
+   "start": 18.463,
+   "end": 18.685,
+   "type": "word"
+  },
+  {
+   "text": "released",
+   "start": 18.694,
+   "end": 19.002,
+   "type": "word"
+  },
+  {
+   "text": "facts",
+   "start": 19.012,
+   "end": 19.483,
+   "type": "word"
+  },
+  {
+   "text": "जल्दी",
+   "start": 20.396,
+   "end": 20.733,
+   "type": "word"
+  },
+  {
+   "text": "profit",
+   "start": 20.742,
+   "end": 21.069,
+   "type": "word"
+  },
+  {
+   "text": "वाली",
+   "start": 21.079,
+   "end": 21.329,
+   "type": "word"
+  },
+  {
+   "text": "सोच",
+   "start": 21.338,
+   "end": 21.579,
+   "type": "word"
+  },
+  {
+   "text": "से",
+   "start": 21.588,
+   "end": 21.723,
+   "type": "word"
+  },
+  {
+   "text": "बेहतर",
+   "start": 21.733,
+   "end": 22.088,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 22.098,
+   "end": 22.223,
+   "type": "word"
+  },
+  {
+   "text": "process",
+   "start": 22.233,
+   "end": 22.598,
+   "type": "word"
+  },
+  {
+   "text": "वाली",
+   "start": 22.608,
+   "end": 22.838,
+   "type": "word"
+  },
+  {
+   "text": "सोच",
+   "start": 22.848,
+   "end": 23.271,
+   "type": "word"
+  },
+  {
+   "text": "सीखना",
+   "start": 24.185,
+   "end": 24.608,
+   "type": "word"
+  },
+  {
+   "text": "slow",
+   "start": 24.617,
+   "end": 24.867,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 24.877,
+   "end": 25.117,
+   "type": "word"
+  },
+  {
+   "text": "पर",
+   "start": 25.194,
+   "end": 25.358,
+   "type": "word"
+  },
+  {
+   "text": "safe",
+   "start": 25.367,
+   "end": 25.665,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 25.675,
+   "end": 25.944,
+   "type": "word"
+  },
+  {
+   "text": "तुम्हारा",
+   "start": 26.858,
+   "end": 27.262,
+   "type": "word"
+  },
+  {
+   "text": "favourite",
+   "start": 27.271,
+   "end": 27.608,
+   "type": "word"
+  },
+  {
+   "text": "सबक",
+   "start": 27.617,
+   "end": 27.858,
+   "type": "word"
+  },
+  {
+   "text": "कौनसा",
+   "start": 27.867,
+   "end": 28.31,
+   "type": "word"
+  },
+  {
+   "text": "Comment",
+   "start": 28.973,
+   "end": 29.348,
+   "type": "word"
+  },
+  {
+   "text": "करो",
+   "start": 29.358,
+   "end": 29.704,
+   "type": "word"
+  },
+  {
+   "text": "यह",
+   "start": 30.367,
+   "end": 30.608,
+   "type": "word"
+  },
+  {
+   "text": "सिर्फ़",
+   "start": 30.617,
+   "end": 30.858,
+   "type": "word"
+  },
+  {
+   "text": "education",
+   "start": 30.867,
+   "end": 31.396,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 31.406,
+   "end": 31.656,
+   "type": "word"
+  },
+  {
+   "text": "follow",
+   "start": 31.723,
+   "end": 32.069,
+   "type": "word"
+  },
+  {
+   "text": "करो",
+   "start": 32.079,
+   "end": 32.367,
+   "type": "word"
+  },
+  {
+   "text": "SNG",
+   "start": 32.377,
+   "end": 32.829,
+   "type": "word"
+  },
+  {
+   "text": "Chart",
+   "start": 32.838,
+   "end": 33.098,
+   "type": "word"
+  },
+  {
+   "text": "Labs",
+   "start": 33.108,
+   "end": 33.569,
+   "type": "word"
+  }
+ ]
+}
