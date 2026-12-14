@@ -1,0 +1,116 @@
+{
+ "episode": "EP20",
+ "topic": "Week 1 learning journal: maine kya seekha",
+ "disclaimer": "Educational content only. Not investment advice.",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "LEARNING JOURNAL · EP20",
+   "title": "Week 1: maine *kya seekha*",
+   "sub": "7 din, 8 sabak",
+   "tag": "SAVE KARO, REVISION KE LIYE"
+  },
+  {
+   "type": "steps",
+   "title": "Sabak *1 se 4*",
+   "items": [
+    {
+     "head": "Legal raasta pehle",
+     "sub": "RBI-authorised, NSE/BSE/MSE",
+     "n": 1
+    },
+    {
+     "head": "Pehle risk",
+     "sub": "Chhota, fixed % risk",
+     "n": 2
+    },
+    {
+     "head": "Stop pehle",
+     "sub": "Entry se pehle exit tay",
+     "n": 3
+    },
+    {
+     "head": "Candle = OHLC",
+     "sub": "Ek candle akele signal nahi",
+     "n": 4
+    }
+   ],
+   "highlight": 0
+  },
+  {
+   "type": "steps",
+   "title": "Sabak *5 se 8*",
+   "items": [
+    {
+     "head": "Line nahi, zone",
+     "sub": "Support aur resistance",
+     "n": 5
+    },
+    {
+     "head": "R:R + win rate",
+     "sub": "Dono saath dekho",
+     "n": 6
+    },
+    {
+     "head": "Kam trade",
+     "sub": "Overtrading = zyada kharcha",
+     "n": 7
+    },
+    {
+     "head": "Leverage = risk",
+     "sub": "Size badhta hai, skill nahi",
+     "n": 8
+    }
+   ],
+   "highlight": 2
+  },
+  {
+   "type": "point",
+   "title": "News se *kya seekha*",
+   "bullets": [
+    "Rate decision: faisla aur *tone* dono padho",
+    "CPI: number ke saath *context* padho",
+    "Sirf *released facts*, koi prediction nahi"
+   ],
+   "card_h": 400
+  },
+  {
+   "type": "compare",
+   "title": "Soch kaise *badli*",
+   "cards": [
+    {
+     "name": "Jaldi wali soch",
+     "value": "Profit",
+     "points": [
+      "Har move pe trade",
+      "Plan baad mein"
+     ]
+    },
+    {
+     "name": "Seekhne wali soch",
+     "value": "Process",
+     "points": [
+      "Risk pehle",
+      "Plan + journal"
+     ],
+     "win": true
+    }
+   ],
+   "win_label": "BETTER",
+   "note": "Education only. Koi guarantee nahi."
+  },
+  {
+   "type": "rule",
+   "lines": [
+    "Seekhna *slow* hai,",
+    "par safe hai."
+   ],
+   "size": 64
+  },
+  {
+   "type": "cta",
+   "takeaway": "Har hafte *ek sabak*, pakka.",
+   "next": "Next: Revenge trading"
+  }
+ ]
+}

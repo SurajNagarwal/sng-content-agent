@@ -1,0 +1,118 @@
+{
+ "episode": "EP21",
+ "series": "Trading Psychology",
+ "style": "viral",
+ "disclaimer": "Educational only. Not investment advice.",
+ "tail": 0.9,
+ "scenes": [
+  {
+   "type": "big",
+   "lines": [
+    "*LOSS*",
+    "~ke baad turant trade?"
+   ],
+   "say": [
+    null,
+    "turant"
+   ],
+   "vo": "Loss hua, aur turant agla trade? Isse kehte hain *revenge* trade.",
+   "speak": "Loss हुआ, और तुरंत अगला trade? इसे कहते हैं revenge trade।",
+   "chip": "Revenge trade",
+   "chip_say": "revenge"
+  },
+  {
+   "type": "road",
+   "tag": "Gusse mein",
+   "big": "TEZ = KHATRA",
+   "say": "bike",
+   "vo": "Socho, gusse mein bike tez bhagana. Accident ka *khatra* badh jaata hai.",
+   "speak": "सोचो, ग़ुस्से में bike तेज़ भगाना। Accident का ख़तरा बढ़ जाता है।"
+  },
+  {
+   "type": "promise",
+   "title": "3 cheezein bigadti hain",
+   "items": [
+    "Plan",
+    "Size",
+    "Loss"
+   ],
+   "vo": "Revenge trade mein *teen* cheezein bigadti hain.",
+   "speak": "Revenge trade में तीन चीज़ें बिगड़ती हैं।"
+  },
+  {
+   "type": "meter",
+   "num": 1,
+   "label": "Plan gayab",
+   "say": "bhool",
+   "bar_say": "sabar",
+   "bar_to": 0.2,
+   "bar_label": "Sabar",
+   "keep": 3,
+   "vo": "Ek. Plan *bhool* jaate ho, sabar khatam.",
+   "speak": "एक. Plan भूल जाते हो, सबर ख़त्म।"
+  },
+  {
+   "type": "big",
+   "lines": [
+    "2. Size *BADA*",
+    "~loss wapas laane ko"
+   ],
+   "say": [
+    "bada",
+    "laane"
+   ],
+   "size": 140,
+   "vo": "Do. Loss jaldi wapas laane ke liye size *bada* kar dete ho.",
+   "speak": "दो. Loss जल्दी वापस लाने के लिए size बड़ा कर देते हो।"
+  },
+  {
+   "type": "spike",
+   "num": 3,
+   "label": "Loss double",
+   "say": "double",
+   "chip": "LOSS DOUBLE",
+   "vo": "Teen. Ek aur ulta move, aur loss *double*.",
+   "speak": "तीन. एक और उल्टा move, और loss double।"
+  },
+  {
+   "type": "stamp",
+   "lines": [
+    "Loss turant wapas",
+    "laana zaroori hai?"
+   ],
+   "stamp": "NAHI",
+   "say": "nahi",
+   "sub": "Pehle break lo",
+   "vo": "Toh kya loss turant wapas laana zaroori hai? *Nahi.*",
+   "speak": "तो क्या loss तुरंत वापस लाना ज़रूरी है? नहीं।"
+  },
+  {
+   "type": "checklist",
+   "title": "Loss ke baad plan",
+   "items": [
+    {
+     "head": "Screen band",
+     "say": "screen"
+    },
+    {
+     "head": "15 min break",
+     "say": "break"
+    },
+    {
+     "head": "Journal likho",
+     "say": "journal"
+    }
+   ],
+   "vo": "Screen band karo, pandrah minute *break* lo, phir journal mein likho.",
+   "speak": "Screen बंद करो, पंद्रह minute break लो, फिर journal में लिखो।"
+  },
+  {
+   "type": "comment",
+   "type_text": "BREAK",
+   "say": "comment",
+   "save_say": "follow",
+   "vo": "Loss ke baad tum kya karte ho? *Comment* mein likho. Yeh sirf education hai, follow karo SNG Chart Labs.",
+   "speak": "Loss के बाद तुम क्या करते हो? Comment में लिखो। यह सिर्फ़ education है, follow करो SNG Chart Labs."
+  }
+ ]
+}
