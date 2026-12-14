@@ -1,0 +1,7 @@
+{
+ "provider": "azure",
+ "voice": "hi-IN-MadhurNeural",
+ "characters": 491,
+ "words": 96,
+ "duration_s": 38.67
+}
