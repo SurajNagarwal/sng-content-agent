@@ -110,6 +110,8 @@ def build(voice_path, cues, dur, out_wav, music=True):
     mix = voice * 1.0 + fx * 0.4
     if music:
         m = music_bed(n / SR)
+        if m.shape[-1] != n:  # float rounding can make the bed 1 sample off
+            m = np.pad(m, [(0, 0)] * (m.ndim - 1) + [(0, max(0, n - m.shape[-1]))])[..., :n]
         # duck the music under the voice (smoothed voice envelope)
         e = np.abs(voice).mean(0); k = int(0.08 * SR)
         e = np.convolve(e, np.ones(k) / k, mode="same"); thr = (np.percentile(e, 90) or 1e-3)
