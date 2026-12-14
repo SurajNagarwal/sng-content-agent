@@ -1,0 +1,22 @@
+{
+ "episode": "EP20S",
+ "series": "Learning Journal",
+ "disclaimer": "Educational only. Not investment advice.",
+ "tail": 0.8,
+ "scenes": [
+  {"slide": 1, "vo": "Pehle hafte ka learning journal: maine *kya* seekha? Saat din, aath sabak.",
+   "speak": "पहले हफ़्ते का learning journal: मैंने क्या सीखा? सात दिन, आठ सबक।"},
+  {"slide": 2, "vo": "Pehle legal raasta, pehle *risk*, entry se pehle stop, aur candle ki kahani.",
+   "speak": "पहले legal रास्ता, पहले risk, entry से पहले stop, और candle की कहानी।"},
+  {"slide": 3, "vo": "Line nahi zone, risk reward ke saath win rate, kam trade, aur leverage se *savdhaan*.",
+   "speak": "Line नहीं zone, risk reward के साथ win rate, कम trade, और leverage से सावधान।"},
+  {"slide": 4, "vo": "News mein faisla aur *tone* dono padho, aur sirf released facts.",
+   "speak": "News में फ़ैसला और tone दोनों पढ़ो, और सिर्फ़ released facts।"},
+  {"slide": 5, "vo": "Jaldi profit wali soch se behtar hai *process* wali soch.",
+   "speak": "जल्दी profit वाली सोच से बेहतर है process वाली सोच।"},
+  {"slide": 6, "vo": "Seekhna *slow* hai, par safe hai.",
+   "speak": "सीखना slow है, पर safe है।"},
+  {"slide": 7, "vo": "Tumhara favourite sabak kaunsa? *Comment* karo. Yeh sirf education hai, follow karo SNG Chart Labs.",
+   "speak": "तुम्हारा favourite सबक कौनसा? Comment करो। यह सिर्फ़ education है, follow करो SNG Chart Labs."}
+ ]
+}

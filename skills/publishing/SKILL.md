@@ -32,7 +32,10 @@ Use the Buffer YouTube channel (`business/accounts.md`). For each approved Reel,
   - metadata.youtube: `type` short, `categoryId` "27" (Education), `privacy` public, `madeForKids` false, `notifySubscribers` true, `isAiGenerated` true (the voice is AI)
   - `title` and `text` (the description), written by the rules in `references/youtube.md`
 - Write the Buffer post ID and title into Publishing Calendar columns Y and Z.
-- Carousels are skipped on YouTube.
+- Carousels go to YouTube as their voiced slideshow Short (`media/<EP>S/<EP>S.mp4`), not as images.
+- YouTube times: the evening window 19:30-21:00 IST (Reel B at 19:30, Reel A's Short at 20:15, the carousel Short at 21:00).
+- Daily limit: until the owner says the channel is phone-verified (youtube.com/verify), schedule at most 2 YouTube uploads a day. Uploads that don't fit go to the next free day. Never retry a failed upload the same day.
+- Weekly recap video: Thursday 20:30 IST as a regular video (type video, not short), after approval.
 
 ## Route 2: Meta Business Suite (Facebook page + Instagram together)
 The Meta Ads connector cannot post organically. Use the built-in browser instead.

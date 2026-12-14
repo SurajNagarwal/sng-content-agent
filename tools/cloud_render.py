@@ -14,6 +14,9 @@ job.json:
   {"type": "reel", "scenes": "scenes.json", "words": "words.json",
    "voice_url": "https://...mp3"}          # or "voice": "voice.mp3" in the folder
   {"type": "carousel", "spec": "carousel.json"}
+  {"type": "carousel_short", "spec": "../EP20/carousel.json", "scenes": "scenes.json", "words": "words.json",
+   "tts": {"provider": "azure", "voice": "hi-IN-KunalNeural", "rate": "+30%"}}   # carousel as a voiced Short
+  {"type": "recap", "spec": "recap.json"}   # weekly recap: the week's Reels joined into one long video
 Set "force": true to re-render. Jobs with "published": true (already posted) are skipped.
 A "tts" job is voiced once: voice.mp3 and words.json are committed and reused after that.
 A Reel is never rendered without a voice: if the voice is missing the episode fails
@@ -58,6 +61,29 @@ def render(job_path):
             "FONT_DIR": FONTS, "SCENES_FILE": job_path.parent / job.get("scenes", "scenes.json"),
             "WORDS_FILE": job_path.parent / job.get("words", "words.json"),
             "VOICE": voice if voice.exists() else "", "OUT": out, "OUTNAME": name})
+        files = [name]
+    elif job["type"] == "carousel_short":
+        # A carousel turned into a voiced YouTube Short (scripts/carousel_short.py)
+        voice = job_path.parent / job.get("voice", "voice.mp3")
+        if job.get("tts") and not voice.exists():
+            tts.make_voiceover(job_path.parent, job)
+        if not voice.exists():
+            raise SystemExit(f"{ep}: no voiceover (add a tts block)")
+        slides = pathlib.Path(os.environ.get("RUNNER_TEMP", "/tmp")) / f"{ep}_slides"
+        slides.mkdir(parents=True, exist_ok=True)
+        run([sys.executable, SK / "scripts" / "carousel_render.py"], {
+            "FONT_DIR": FONTS, "SPEC_FILE": (job_path.parent / job["spec"]).resolve(), "OUT": slides})
+        out.mkdir(parents=True, exist_ok=True); name = f"{ep}.mp4"
+        run([sys.executable, SK / "scripts" / "carousel_short.py"], {
+            "FONT_DIR": FONTS, "SLIDES_DIR": slides, "SCENES_FILE": job_path.parent / job.get("scenes", "scenes.json"),
+            "WORDS_FILE": job_path.parent / job.get("words", "words.json"), "VOICE": voice, "OUT": out, "OUTNAME": name})
+        files = [name]
+    elif job["type"] == "recap":
+        # Weekly recap: the week's Reels joined into one long YouTube video (scripts/recap_render.py)
+        out.mkdir(parents=True, exist_ok=True); name = f"{ep}.mp4"
+        run([sys.executable, SK / "scripts" / "recap_render.py"], {
+            "FONT_DIR": FONTS, "SPEC_FILE": job_path.parent / job.get("spec", "recap.json"),
+            "MEDIA_DIR": ROOT / "media", "OUT": out, "OUTNAME": name})
         files = [name]
     elif job["type"] == "carousel":
         out.mkdir(parents=True, exist_ok=True)

@@ -5,7 +5,7 @@
  "words": "words.json",
  "tts": {
   "provider": "azure",
-  "voice": "hi-IN-MadhurNeural",
-  "rate": "+45%"
+  "voice": "hi-IN-KunalNeural",
+  "rate": "+30%"
  }
 }

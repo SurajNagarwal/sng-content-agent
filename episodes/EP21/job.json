@@ -3,5 +3,9 @@
  "renderer": "viral",
  "scenes": "scenes.json",
  "words": "words.json",
- "tts": {"provider": "azure", "voice": "hi-IN-MadhurNeural", "rate": "+40%"}
+ "tts": {
+  "provider": "azure",
+  "voice": "hi-IN-KunalNeural",
+  "rate": "+30%"
+ }
 }

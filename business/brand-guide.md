@@ -43,7 +43,7 @@ Rules:
 - **Safe zones (Reels):** keep the bottom 320 px free of key content. Subtitles sit at 1360 px from the top.
 
 ## Voice
-- **Azure AI Speech `hi-IN-MadhurNeural`** (male, Hindi), free F0 tier, from 13 Dec 2026. One take per Reel, same voice on every Reel. Scripts are written in Hinglish Roman script (`vo`, used for subtitles), with a Devanagari `speak` line for the voice. The owner can switch the voice (for example `hi-IN-SwaraNeural`, female) by changing it here.
+- **Azure AI Speech `hi-IN-KunalNeural`** (native Hindi male voice), free F0 tier, chosen by the owner on 14 Dec 2026 (EP19 onwards; EP16 and EP18 kept Madhur). One take per Reel, same voice on every Reel. Scripts are written in Hinglish Roman script (`vo`, used for subtitles), with a Devanagari `speak` line for the voice. The owner can switch the voice (for example `hi-IN-SwaraNeural`, female) by changing it here.
 - Until 12 Dec 2026 (EP01–EP15): ElevenLabs **Neeraj** `H9oourY5nVeVuzarh4D5`, eleven_v4. Retired because of credit cost.
 - Write numbers the way they should be spoken and show the digits on screen.
 

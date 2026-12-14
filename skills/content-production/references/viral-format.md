@@ -15,7 +15,7 @@ Taken from two reference Reels with millions of views (see the project doc "Vira
 
 ## job.json
 {"type": "reel", "renderer": "viral", "scenes": "scenes.json", "words": "words.json",
- "tts": {"provider": "azure", "voice": "hi-IN-MadhurNeural", "rate": "+35%"}}
+ "tts": {"provider": "azure", "voice": "hi-IN-KunalNeural", "rate": "+30%"}}
 
 ## Scene types (scripts/reel_viral.py)
 | type | fields |
@@ -36,4 +36,4 @@ Preview without a voice: `FONT_DIR=assets/fonts SCENES_FILE=... OUT=out SNAPDIR=
 `reel_viral.py` mixes the voice with an original synthesized music bed (112 BPM, Am-F-C-G, ducked about 9 dB under the voice) and UI sound effects on every visual beat: whoosh (scene change), boom (hook), pop (chips, badges), tick (checklist), vroom (analogy bike), hit (spike), stamp, typing keys and a ding (comment posted). All generated in `scripts/sfx_mix.py`, so there is no copyright music. Turn off with `"sound": false` or just the bed with `"music": false` in scenes.json.
 
 ## Voice
-Azure Madhur sounds flat for this format. Preferred: Gemini TTS (`"provider": "gemini"`, voice `Puck` = upbeat or `Fenrir` = excitable, with a `style` direction). It needs the `GEMINI_API_KEY` GitHub secret. The free tier allows about 10 requests a day, so voice each Reel once. Word timings come from Azure Speech-to-Text on the Gemini take.
+Default (owner choice, 14 Dec 2026): Azure `hi-IN-KunalNeural`, native Hindi male voice, rate +30%. Alternative if the owner asks:  Preferred: Gemini TTS (`"provider": "gemini"`, voice `Puck` = upbeat or `Fenrir` = excitable, with a `style` direction). It needs the `GEMINI_API_KEY` GitHub secret. The free tier allows about 10 requests a day, so voice each Reel once. Word timings come from Azure Speech-to-Text on the Gemini take.

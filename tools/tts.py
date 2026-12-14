@@ -192,7 +192,7 @@ def make_voiceover(ep_dir, job):
         raise SystemExit(f"tts: unknown provider {provider!r} (have: {', '.join(PROVIDERS)})")
     spec = json.loads((ep_dir / job.get("scenes", "scenes.json")).read_text())
     parts = spoken_parts(spec["scenes"])
-    voice = cfg.get("voice", "hi-IN-MadhurNeural")
+    voice = cfg.get("voice", "hi-IN-KunalNeural")
     ssml = build_ssml(parts, voice, cfg.get("lang", "hi-IN"), cfg.get("rate", "+0%"),
                       cfg.get("pitch", "+0%"), cfg.get("style"))
     mp3 = ep_dir / job.get("voice", "voice.mp3")

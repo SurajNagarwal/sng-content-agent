@@ -37,7 +37,7 @@ Take the next row from the Publishing Calendar in the Command Centre sheet (IDs 
 
 ### 4. Voiceover (Azure AI Speech, free tier; from 13 Dec 2026)
 The voice is made inside the GitHub render workflow (`tools/tts.py`), not by a connector. Nothing to call: put a `tts` block in `job.json` (step 5) and push.
-- Voice: the one set in `business/brand-guide.md` (default `hi-IN-MadhurNeural`, male). Same voice on every Reel.
+- Voice: the one set in `business/brand-guide.md` (default `hi-IN-KunalNeural`, native Hindi male, from 14 Dec 2026). Same voice on every Reel.
 - **Free allowance:** 500,000 characters a month on the F0 tier. A Reel is about 800–900 characters (≈ 3 Reels a day = 80K a month). Each episode writes `episodes/<EP>/tts.json` with the characters used. If a month's total in `tts.json` files passes 400K, warn the owner.
 - **What it reads:** each scene's `speak` if set, otherwise its `vo`. hi-IN voices read Devanagari far better than Roman Hinglish, so give every Reel scene a `speak` line in Devanagari Hindi, saying the same words as `vo`, and keep English terms in Latin ("stop loss", "R:R", "NSE"). Write numbers as words. Subtitles still come from `vo`.
 - Word timings come back with the audio and are saved as `words.json`. `voice.mp3`, `words.json` and `tts.json` are committed, so a take is never made twice.
@@ -49,8 +49,8 @@ The motion design is word-synced. Lines, cards, chips and chart marks animate in
 
 **Path C, GitHub Actions (preferred, works in the cloud).**
 1. Commit `episodes/<EP>/scenes.json` and `job.json` to the repo:
-   `{"type": "reel", "scenes": "scenes.json", "words": "words.json", "tts": {"provider": "azure", "voice": "hi-IN-MadhurNeural", "rate": "+25%"}}`
-   (Madhur at +0% runs about 25% slower than Neeraj; +25% keeps a 140-word script near 60 s.)
+   `{"type": "reel", "scenes": "scenes.json", "words": "words.json", "tts": {"provider": "azure", "voice": "hi-IN-KunalNeural", "rate": "+25%"}}`
+   (Kunal at +0% is slow; +25% keeps a 140-word classic script near 60 s, +30% keeps a 100-word viral script near 35 s.)
    (Older form, still supported: `voice_url` with an audio URL, or a committed `voice.mp3` plus `words.json`.)
 2. The `Render SNG content` workflow voices the episode, renders it, and commits `media/<EP>/` with `manifest.json` (public URLs) and the voice files. A Reel with no voice fails instead of rendering silent. The other episodes still render.
 3. Pass those URLs to Buffer `upload_asset(url=...)`.
@@ -72,6 +72,16 @@ OUT=out OUTNAME=SNG_EP01_Topic.mp4 python3 scripts/reel_render.py
 A 53-second Reel renders in about 20 seconds. Add `SNAPS=3,20,45 SNAPDIR=out` to save preview frames.
 
 The renderer stops with an error rather than silently falling back if a font is missing or corrupt. Never publish anything rendered in a fallback font.
+
+### 5b. Carousel as a YouTube Short (from 14 Dec 2026)
+Every carousel also gets a voiced slideshow Short, because carousels can't go to YouTube and get little Instagram reach.
+- Folder `episodes/<EP>S/` with `scenes.json` (one scene per slide: `slide`, `vo`, `speak`, same rules as Reels: vo/speak word counts equal, 70-90 words, end with the comment question + "Yeh sirf education hai, follow karo SNG Chart Labs") and
+  `job.json`: `{"type": "carousel_short", "spec": "../<EP>/carousel.json", "scenes": "scenes.json", "words": "words.json", "tts": {"provider": "azure", "voice": "hi-IN-KunalNeural", "rate": "+30%"}}`
+- Renderer: `scripts/carousel_short.py` (slide card, karaoke captions on top, music bed, whoosh per slide). Output `media/<EP>S/<EP>S.mp4`.
+- It goes to YouTube only (and, if the owner wants, Facebook Reels). Put its URL in the carousel row notes; it is approved together with the carousel.
+
+### 5c. Weekly recap video (Thursday)
+`episodes/RECAP_W<n>/recap.json`: `{"title", "sub", "lessons": [{"ep": "EP16", "title": "Hawkish vs Dovish"}, ...], "outro"}` and job `{"type": "recap", "spec": "recap.json"}`. Use the week's published Reels only. Renderer `scripts/recap_render.py` adds an intro card, a LESSON n card before each Reel and a subscribe outro. It is a regular (long) YouTube video, not a Short; it needs owner approval like every post.
 
 ### 6. Render the carousel
 Write a spec (`references/spec-format.md`, example `examples/EP02_carousel.json`) and render it:

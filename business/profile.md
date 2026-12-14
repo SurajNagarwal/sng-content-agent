@@ -39,7 +39,7 @@ The agent reads this file first, every run. It decides what to make, for whom, i
 - Topics come from the Publishing Calendar (next 30 days, detailed) and the 90-Day Roadmap tab (weekly themes). Every Thursday, extend the calendar by one week from the next roadmap theme, with new unique keys.
 
 ## 5. Production
-- **Voice:** Azure AI Speech (free F0 tier, 500K characters a month), `hi-IN-MadhurNeural`, one take per Reel, voiced in GitHub Actions by `tools/tts.py`. Before 13 Dec 2026: ElevenLabs Neeraj.
+- **Voice:** Azure AI Speech (free F0 tier, 500K characters a month), `hi-IN-KunalNeural` (native Hindi male voice, chosen by the owner on 14 Dec 2026), one take per Reel, voiced in GitHub Actions by `tools/tts.py`. Scripts stay simple Hinglish. 13-14 Dec: Madhur (EP16, EP18). Before 13 Dec 2026: ElevenLabs Neeraj.
 - **Visual style:** see `brand-guide.md`. Renderers: `skills/content-production/scripts/`.
 - **Rendering:** GitHub Actions (`episodes/<EP>/` → `media/<EP>/`).
 
@@ -47,7 +47,7 @@ The agent reads this file first, every run. It decides what to make, for whom, i
 - **Approval:** the owner sets Founder Approved = Y in the Publishing Calendar, or replies "approve EPxx".
 - **Instagram:** Buffer, using media URLs from GitHub.
 - **Facebook:** Buffer Facebook page channel (Meta Business Suite as a fallback).
-- **YouTube:** Buffer YouTube channel. Every Reel is also posted as a YouTube Short at the same slot. Carousels are not posted to YouTube (no video). See `skills/publishing/references/youtube.md` for titles, descriptions and tags.
+- **YouTube:** Buffer YouTube channel. Every Reel is also posted as a YouTube Short, in the evening window 19:30-21:00 IST. Carousels go to YouTube as voiced slideshow Shorts (`carousel_short`). Every Thursday a weekly recap video (the week's Reels joined) goes to YouTube. Max 2 YouTube uploads a day until the owner confirms the channel is phone-verified. See `skills/publishing/references/youtube.md`. See `skills/publishing/references/youtube.md` for titles, descriptions and tags.
 - **Alerts:** a push notification immediately on any blocker, plus a daily summary.
 
 ## 7. Schedule
