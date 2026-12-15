@@ -10,6 +10,11 @@ The agent reads this file first, every run. It decides what to make, for whom, i
 - **Audience:** Indian beginners aged 18–35, mobile-first, Hinglish speakers.
 - **Goal:** trust and education, measured by saves, shares and follows. No selling.
 
+## 1b. Direction from 15 Dec 2026 (read first)
+- New main theme: **learn trading and trade with AI**. 2 videos a day (09:00 Missed Move chart study, 19:30 Trade with AI). Full spec: `business/format-v2.md`.
+- Transition: until the owner approves the first v2 test video, keep making 1-2 basics Reels a day from the calendar. After approval, follow `format-v2.md` only.
+- Voice: ElevenLabs Neeraj again once the owner has ElevenLabs Pro (test 2-3 voices first).
+
 ## 2. Content
 - **Language and tone:** Hinglish in Roman script. Simple, friendly, Indian analogies (FD, chai, cricket). One concept per post.
 - **Pillars:**

@@ -1,0 +1,61 @@
+# SNG Chart Labs: Format v2, "Learn trading and trade with AI" (decided 15 Dec 2026)
+
+The owner set this format on 15 Dec 2026, in one live session. It replaces the basics-topic calendar **once the owner approves the first v2 test video**. Until then, the daily run keeps making 1-2 basics Reels a day (EP25 onwards). Carousels are stopped.
+
+## Daily output: 2 videos
+| Slot (IST) | Video | What it is |
+|---|---|---|
+| 09:00 | **Missed Move** | Yesterday's real chart. The move a liquidity setup would have caught (or a day it failed), explained step by step. |
+| 19:30 | **Trade with AI** | How to use AI to read and mark a chart, using the same strategy. Naming AI assistants (ChatGPT, Claude, Gemini) is allowed. Never name brokers, exchanges or trading apps. |
+Both go to Instagram and Facebook Reels. YouTube Shorts: **Buffer allows 1 YouTube upload per day**, so post the Missed Move Short on YouTube and move any extra Shorts to free days.
+
+## Missed Move: how to make it
+1. **Pick the chart yourself, every day.** Choose the market people research most that day (BTC/USDT, XAUUSD, EURUSD, ETH/USDT; rotate). Data: Tauric `list_crypto_history` / `list_fx_history` (15m and 1h bars, recent window). Draw the chart in our own renderer: no platform screenshots, no platform logos.
+2. **Find the move from yesterday (IST day)** with the strategy below. Crop to the part that matters (about 60-120 candles).
+3. **Bottom label (always):** `<date of the move> · <pair> · <timeframe> · Hypothetical study, not a signal`, e.g. `14 Dec 2026 · BTC/USDT · 15m`.
+4. **Honesty rule: hits and misses.** Most days show a move the setup caught. Some days (at least 1 in 5) show where the same setup failed and why. Never claim "you would have made X"; say "setup ne yahan se 1:3 tak move diya" with R multiples only, no money amounts.
+5. **No forward calls.** Never say what price will do next. Every video is about a move that is already over.
+
+## The strategy (taken from the owner's 9 reference videos and the Move Finder study)
+Liquidity first, then confirmation:
+1. **Mark liquidity:** previous day high/low (PDH/PDL), Asian session high/low, equal highs/lows, trendline touches, the prior swing.
+2. **Sweep:** a wick takes that level and the candle closes back inside.
+3. **MSS / BOS:** price closes through the last swing on the other side (within about 12 candles).
+4. **FVG / demand-supply zone:** the imbalance left by the displacement candle (within about 6 candles).
+5. **Entry, stop and targets:** entry on the return to the FVG, stop beyond the sweep wick, targets drawn as 1:1 to 1:5 lines; mark which were reached.
+Move Finder (XAUUSD M5, 1 year) supports the teaching: sweep + MSS + FVG points reached 1:2 in 50% and 1:3 in 34% of cases, against 24% / 16% for all swing points. **But** MSS and FVG are only known after the swing, so real entries come later and at worse prices; it shows where moves start, not a tested edge. Say this whenever these numbers are used.
+
+## Look and feel (from the reference videos, made faceless)
+- **Layout:** top 40% = emoji character(s) (narrator emoji + "beginner" emoji) reacting: shocked, thinking, facepalm, celebrating; bottom 60% = the chart. This copies the references' face-plus-chart split without a real face.
+- **Chart marks animate in on the spoken word:** hand-drawn circles on the sweep, a purple liquidity line, a dashed MSS line, an orange FVG box, a red/green R:R box, 1:1-1:5 dotted lines with ✓ / ✗.
+- **Big bold captions** with one coloured key word (green = good, red = danger, yellow = key term), as in the references ("BOS", "FVG", "DEMAND ZONE", "STRONG LOW").
+- **Title bar at the top** for the whole video (e.g. "YAHAN SE 1:4 MOVE MISS HUA 🎯").
+- **Skits:** characters (beginner and mentor) act out the mistake, e.g. "maine breakout pe buy kiya…", "wahi toh liquidity thi 😅".
+- Colours: still waiting for the owner's look reference. Until then, use the dark chart theme (the references are mostly dark charts with bright marks) with the brand Sky Blue as the accent.
+
+## Sound and voice
+- **ElevenLabs Neeraj** (`H9oourY5nVeVuzarh4D5`, eleven_v4, one take, generations_count 1) once the owner buys ElevenLabs Pro. The first v2 test video gives 2-3 voice options; the owner picks. Check credits before every generation; never repeat a paid call.
+- High energy: a punchy beat, plus whoosh, boom, pop, riser and "ding ✓" when a target is reached.
+- Tone: curious and emotional ("touch the heart"). The hook makes the viewer feel they missed something ("Kal ye move dekha? Sirf 4 candle mein 1:4…").
+
+## Hook and angle
+- 30-40 s. A curiosity hook in the first 2 seconds, then the skit, the 5 steps on the chart, the result (✓ or ✗), and the lesson.
+- **Ending (every video):** comment question + "Poori 1 saal ki research chahiye? Link bio mein. ₹199" + "Yeh sirf education hai."
+
+## Products (₹199 each, Superprofile; link in bio)
+1. **Move Finder XAUUSD M5 (1 year)**: the existing PDF (Drive `1rIlHxwQAbDLqS2MWd1EsdTqnPGm-P222`). Sell as a research study, not a strategy.
+2. **Move Finder BTC/USDT (1 year)**: still to build. It needs 1 year of 5m or 15m BTC/USDT data. Tauric only holds about 2 weeks of intraday bars, so the owner must supply the data export or approve another source.
+The owner creates the Superprofile pages and sends the links; the agent writes the listing copy.
+
+## Compliance (unchanged, plus crypto)
+- Education only: no buy/sell calls, signals, targets or predictions for the future. No broker, exchange or trading-app names or links. Every chart is labelled "Hypothetical study, not a signal".
+- Forex in India: only with RBI-authorised entities, on ETPs or recognised exchanges (NSE, BSE, MSE), under FEMA; check the RBI Alert List. XAUUSD and EURUSD charts are studies only; never suggest trading them on overseas platforms.
+- Crypto: say "crypto is high risk and unregulated in many ways; India taxes it; learn before you risk money". Never name an exchange.
+- Nothing goes public without the owner's approval.
+
+## Open items (ask the owner)
+- Look reference for colours (dark vs light).
+- Superprofile links for both products.
+- ElevenLabs Pro bought? Then make the v2 test video with 2-3 voices.
+- BTC/USDT 1-year data source for product 2.
+- Audio of the reference videos was not transcribed (no speech-to-text tool here); the strategy above comes from their on-screen charts and captions.
