@@ -82,8 +82,10 @@ On screen: "📘 MOVE FINDER · 1 saal ki Gold research · ₹199 · Link in bio
 
 **Testimonials:** only real ones from clients (collected on WhatsApp, with permission to show a first name). Never invented.
 
-### Status
-- The draft page exists in the wrong SuperProfile account (eliteconversionhub, product `6b214348fde4ad0007566f63`). Rebuild it in the SNG Chart Labs account once it is connected; delete the old draft only with the owner's OK.
+### Status (15 Dec 2026)
+- SuperProfile draft `6b214348fde4ad0007566f63`, slug **superprofile.bio/vp/sngchartlab-move-finder**. Built in the connected account (store `eliteconversionhub`) on the owner's instruction; the page itself is SNG-branded (About section = SNG Chart Labs + @sngchartlab). Includes a 7-day 'how to study it' plan, FAQs, a thank-you note and the disclaimer.
+- Before publishing, still missing: the cover image and the PDF (the owner uploads them through the links), and the owner's final go.
+- Share only the product link, never the eliteconversionhub store page, in SNG bio/captions.
 
 ---
 
