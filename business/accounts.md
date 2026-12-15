@@ -16,7 +16,7 @@ These are IDs, not passwords or tokens. The repo is public so Buffer can fetch m
 | Voiceover: Azure AI Speech (free F0) | voice `hi-IN-KunalNeural` (from 14 Dec 2026; Madhur 13-14 Dec). The key and region are GitHub Actions secrets `AZURE_SPEECH_KEY` and `AZURE_SPEECH_REGION`; never write them here |
 | ElevenLabs voice (retired 12 Dec 2026): Neeraj | `H9oourY5nVeVuzarh4D5`, model `eleven_v4` |
 | ElevenLabs EP01 flow (reference template) | `vgv3tjyNl2deEoTOuQzl` |
-| SuperProfile (connected 15 Dec 2026) | creator `65d5aaeb8ae2cc0013831c1e`, store `superprofile.bio/eliteconversionhub`: **does NOT match the SNG brand** (it sells other ebooks; no Instagram connected). Move Finder draft `6b214348fde4ad0007566f63` waits for the owner's decision on an SNG-branded account |
+| SuperProfile (connected 15 Dec 2026) | creator `65d5aaeb8ae2cc0013831c1e`, store `superprofile.bio/eliteconversionhub`. **Owner decision 15 Dec 2026:** all products, including SNG Chart Labs ones, are hosted in this account. SNG product pages must be SNG-branded (title, About = SNG Chart Labs + @sngchartlab, slug starting `sngchartlab-`). In SNG bio/captions/videos share only the SNG product link, never the store page. Move Finder: draft `6b214348fde4ad0007566f63`, `superprofile.bio/vp/sngchartlab-move-finder` |
 | Local video folder (founder's PC) | `C:\Users\acer\Videos` |
 
 Command Centre tabs: Publishing Calendar, Content Ideas, Video Production, Carousel Production, Voice Library, Analytics, Weekly Reports, Posting and Analysis Plan, System Activity Log, Research Bank, Learning Input.

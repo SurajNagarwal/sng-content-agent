@@ -6,6 +6,7 @@ The agent reads this file first, every run. It decides what to make, for whom, i
 - This is the **SNG Chart Labs** project. Instagram: **@sngchartlab**. Facebook page: SNG Chart Lab.
 - Before making any change on any platform (Buffer, SuperProfile, Meta, YouTube, Drive), check that the account, page name, handle, slug and links all match SNG Chart Labs / @sngchartlab. If they don't match, stop and tell the owner before changing anything.
 - Every link we put in the Instagram bio, captions or video endings must point to an SNG Chart Labs page.
+- Exception the owner approved (15 Dec 2026): SuperProfile products are hosted in the owner's `eliteconversionhub` account. That is allowed only if the product page itself is SNG-branded and we link only the product page (slug `sngchartlab-...`), never the store.
 
 ## 1. Business
 - **Name:** SNG Chart Labs
