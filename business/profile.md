@@ -2,6 +2,11 @@
 
 The agent reads this file first, every run. It decides what to make, for whom, in what voice and how to publish. To use this repo for another business, run the `business-setup` skill or edit this file, `brand-guide.md` and `accounts.md`.
 
+## 0. Brand-match rule (owner, 15 Dec 2026, applies to every chat and run)
+- This is the **SNG Chart Labs** project. Instagram: **@sngchartlab**. Facebook page: SNG Chart Lab.
+- Before making any change on any platform (Buffer, SuperProfile, Meta, YouTube, Drive), check that the account, page name, handle, slug and links all match SNG Chart Labs / @sngchartlab. If they don't match, stop and tell the owner before changing anything.
+- Every link we put in the Instagram bio, captions or video endings must point to an SNG Chart Labs page.
+
 ## 1. Business
 - **Name:** SNG Chart Labs
 - **Owner / approver:** Suraj Nagarwal (founder). Nothing goes public without his approval.
