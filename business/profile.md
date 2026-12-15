@@ -21,10 +21,10 @@ The agent reads this file first, every run. It decides what to make, for whom, i
   6. Founder journey
 - **Formats and cadence:** 3 posts a day.
   - Reel A at 09:00 IST: motion design, 45–60 s, 1080x1920.
-  - Carousel at 13:30 IST: 6–8 slides, 1080x1350.
+  - ~~Carousel at 13:30 IST~~: **stopped by the owner on 15 Dec 2026. Make no new carousels or carousel Shorts.** Calendar carousel rows are on hold until the owner gives the new plan.
   - Reel B at 19:30 IST.
 - **Hook types to rotate:** Question, Analogy, Visual-first, Story, Myth-buster, Number/List.
-- **Weekly:** Thursday learning-journal carousel and weekly report.
+- **Weekly:** weekly report (the Thursday learning-journal carousel is stopped, 15 Dec 2026).
 
 ## 3. Rules (compliance)
 - Education only: no buy or sell calls, signals, targets or predictions. No broker, app or platform names or links.
@@ -47,7 +47,7 @@ The agent reads this file first, every run. It decides what to make, for whom, i
 - **Approval:** the owner sets Founder Approved = Y in the Publishing Calendar, or replies "approve EPxx".
 - **Instagram:** Buffer, using media URLs from GitHub.
 - **Facebook:** Buffer Facebook page channel (Meta Business Suite as a fallback).
-- **YouTube:** Buffer YouTube channel. Every Reel is also posted as a YouTube Short, in the evening window 19:30-21:00 IST. Carousels go to YouTube as voiced slideshow Shorts (`carousel_short`). Every Thursday a weekly recap video (the week's Reels joined) goes to YouTube. Max 2 YouTube uploads a day until the owner confirms the channel is phone-verified. See `skills/publishing/references/youtube.md`. See `skills/publishing/references/youtube.md` for titles, descriptions and tags.
+- **YouTube:** Buffer YouTube channel. Every Reel is also posted as a YouTube Short, in the evening window 19:30-21:00 IST. Every Thursday a weekly recap video (the week's Reels joined) goes to YouTube. Max 2 YouTube uploads a day until the owner confirms the channel is phone-verified. See `skills/publishing/references/youtube.md`. See `skills/publishing/references/youtube.md` for titles, descriptions and tags.
 - **Alerts:** a push notification immediately on any blocker, plus a daily summary.
 
 ## 7. Schedule

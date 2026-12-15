@@ -10,7 +10,7 @@ SNG Chart Labs is a founder learning journal ("main seekh raha hoon, aap bhi see
 ## Output per day
 - **New Reels use the viral format** (`references/viral-format.md`, renderer `scripts/reel_viral.py`, job `"renderer": "viral"`): 30-40 s. Older episodes keep `reel_render.py`.
 - **2 motion Reels:** 45-60 s (classic format), 1080x1920, 30 fps, H.264 High 4.1, AAC 48 kHz stereo, faststart. One file works for Instagram Reels, Facebook Reels and YouTube Shorts.
-- **1 carousel:** 6-8 slides, 1080x1350 PNG.
+- **Carousels: stopped by the owner on 15 Dec 2026.** Don't make carousels or carousel Shorts (sections 5b and 6 are kept only for reference).
 
 ## Steps
 
