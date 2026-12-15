@@ -34,9 +34,18 @@ Move Finder (XAUUSD M5, 1 year) supports the teaching: sweep + MSS + FVG points 
 - Colours: still waiting for the owner's look reference. Until then, use the dark chart theme (the references are mostly dark charts with bright marks) with the brand Sky Blue as the accent.
 
 ## Sound and voice
-- **ElevenLabs Neeraj** (`H9oourY5nVeVuzarh4D5`, eleven_v4, one take, generations_count 1) once the owner buys ElevenLabs Pro. The first v2 test video gives 2-3 voice options; the owner picks. Check credits before every generation; never repeat a paid call.
+- **ElevenLabs Neeraj** (`H9oourY5nVeVuzarh4D5`, eleven_v4, one take, generations_count 1) once the owner buys ElevenLabs Pro. The v2 test video (15 Dec) gave 3 voice options; the owner picks one, and no more multi-voice tests are made. Check credits before every generation; never repeat a paid call.
 - High energy: a punchy beat, plus whoosh, boom, pop, riser and "ding ✓" when a target is reached.
 - Tone: curious and emotional ("touch the heart"). The hook makes the viewer feel they missed something ("Kal ye move dekha? Sirf 4 candle mein 1:4…").
+
+## ElevenLabs credit budget (owner, 15 Dec 2026: credits are expensive)
+The owner bought 30,000 credits on 15 Dec; 17,566 were left at 22:50 IST (reset about 15 Jan 2027). Every run follows these rules:
+1. **One voice, one take.** Never generate several voices or takes for a choice. The voice is fixed once the owner picks it.
+2. **Short scripts:** 30-40 s, about 650 characters (about 170 credits). Trim the script before generating, never after.
+3. **Product ending is recorded once** (`assets/audio/move_finder_ending.mp3`) and joined onto every video; never re-voice it.
+4. **Estimate first, cap 400 credits a day.** Call `account_get_usage` and `creative_generate_speech` with `estimate_only` before every generation. If the day's total would pass 400 credits, or fewer than 3,000 credits are left, stop and ask the owner.
+5. Never repeat a paid call to retry. Log every generation's credits in the System Activity Log.
+6. If credits run short, fall back to Azure (free tier) and tell the owner.
 
 ## Hook and angle
 - 30-40 s. A curiosity hook in the first 2 seconds, then the skit, the 5 steps on the chart, the result (✓ or ✗), and the lesson.
