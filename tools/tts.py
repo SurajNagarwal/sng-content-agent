@@ -26,7 +26,7 @@ Providers
           Gemini returns no word timings, so the take is aligned with Azure Speech-to-Text
           (same Azure key) to keep the karaoke captions in sync.
 """
-import json, os, pathlib, sys
+import json, os, pathlib, re, sys
 from xml.sax.saxutils import escape
 
 SCENE_GAP_MS = 250  # short pause between scenes
@@ -36,7 +36,8 @@ def spoken_parts(scenes):
     """One string per scene: what the voice will say."""
     parts = []
     for sc in scenes:
-        txt = (sc.get("speak") or sc.get("vo") or "").replace("*", "").strip()
+        txt = (sc.get("speak") or sc.get("say") or sc.get("vo") or "").replace("*", "")
+        txt = re.sub(r"\[[^\]]*\]", "", txt).strip()   # drop ElevenLabs-style [tags]
         if txt:
             parts.append(txt)
     if not parts:
@@ -148,15 +149,18 @@ def gemini(parts, out_mp3, cfg):
          "generationConfig": {"responseModalities": ["AUDIO"],
                               "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}},
     ]
-    err = None
-    for body in bodies:   # two request shapes (the API changed over time); at most 2 requests
+    err = None; b64 = None
+    models = [model] + [m for m in cfg.get("fallback_models", ["gemini-2.5-flash-preview-tts"]) if m != model]
+    tries = [(m, b) for m in models for b in bodies][:4]   # at most 4 requests (free tier is ~10 a day)
+    for m, body in tries:   # request shapes and model names changed over time
         req = urllib.request.Request(
-            f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+            f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
             data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": key})
         try:
             with urllib.request.urlopen(req, timeout=180) as r:
                 data = json.loads(r.read())
             b64 = data["candidates"][0]["content"]["parts"][0]["inlineData"]["data"]
+            print(f"tts: gemini model {m} OK", flush=True)
             break
         except urllib.error.HTTPError as e:
             err = f"HTTP {e.code}: {e.read()[:300]!r}"
@@ -164,7 +168,8 @@ def gemini(parts, out_mp3, cfg):
                 raise SystemExit("tts: Gemini free quota reached for today (429). Try again tomorrow or use provider azure.")
         except Exception as e:
             err = str(e)
-    else:
+        print(f"tts: gemini {m} failed: {err}", flush=True)
+    if b64 is None:
         raise SystemExit(f"tts: Gemini TTS failed ({err})")
     audio = base64.b64decode(b64); raw = pathlib.Path(str(out_mp3) + ".raw")
     raw.write_bytes(audio)
