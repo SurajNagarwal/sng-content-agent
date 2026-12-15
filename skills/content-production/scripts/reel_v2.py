@@ -83,6 +83,10 @@ if wf and os.path.exists(wf):
             for v in o: walk(v)
     walk(data)
 def norm(s): return re.sub(r"[^\w]", "", s.lower())
+def pauses(p):
+    r = subprocess.run(["ffmpeg", "-v", "info", "-i", p, "-af", "silencedetect=n=-35dB:d=0.18", "-f", "null", "-"], capture_output=True, text=True)
+    return [float(x) for x in re.findall(r"silence_end: ([0-9.]+)", r.stderr)]
+PAUSES = pauses(voice) if not words else []
 starts = []
 for k, sc in enumerate(scenes):
     if k == 0: starts.append(0.0); continue
@@ -94,9 +98,11 @@ for k, sc in enumerate(scenes):
             if any(nw.startswith(a) for a in alts if a):
                 seen += 1
                 if seen == need and st > (starts[-1] + 0.3): t = st - 0.12; break
-    if t is None:   # no transcript: place scenes by the length of their spoken text
+    if t is None:   # no transcript: place scenes by the length of their spoken text, snapped to a real pause
         tot = sum(len(x.get("say", "")) for x in scenes) or 1
         t = VD * sum(len(x.get("say", "")) for x in scenes[:k]) / tot
+        near = [p for p in PAUSES if abs(p - t) <= 1.6 and p > starts[-1] + 1.0]
+        if near: t = min(near, key=lambda p: abs(p - t)) - 0.05
     starts.append(t)
 for k, sc in enumerate(scenes):
     sc["t0"] = starts[k]; sc["t1"] = starts[k + 1] if k + 1 < len(scenes) else DUR
@@ -215,18 +221,18 @@ def caption(d, text, a, y=850):
         parts.append((tk.upper() if col != TXT else tk.upper(), col))
     lines, cur, cw = [], [], 0
     for p in parts:
-        wdt = d.textlength(p[0] + " ", font=f)
+        wdt = d.textlength(p[0], font=f) + 24
         if cur and cw + wdt > 960: lines.append(cur); cur, cw = [], 0
         cur.append(p); cw += wdt
     if cur: lines.append(cur)
     s = 0.85 + 0.15 * back(a)
     for j, ln in enumerate(lines):
-        f2 = font(62 * s); tw = sum(d.textlength(p[0] + " ", font=f2) for p in ln); x = (W - tw) / 2
+        f2 = font(62 * s); tw = sum(d.textlength(p[0], font=f2) + 24 * s for p in ln) - 24 * s; x = (W - tw) / 2
         yy = y + j * 78 - (len(lines) - 1) * 39
         for p in ln:
             d.text((x + 4, yy + 5), p[0], font=f2, fill=(0, 0, 0))
             d.text((x, yy), p[0], font=f2, fill=mix(BG, p[1], clamp(a * 4)), stroke_width=3, stroke_fill=(0, 0, 0))
-            x += d.textlength(p[0] + " ", font=f2)
+            x += d.textlength(p[0], font=f2) + 24 * s
 
 def tick(d, x, y, sz, ok, a):
     if a <= 0: return
