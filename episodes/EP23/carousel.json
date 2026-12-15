@@ -1,0 +1,96 @@
+{
+ "episode": "EP23",
+ "topic": "Interest rate differential: ek simple example",
+ "disclaimer": "Educational content only. Not investment advice.",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "FOREX BASICS · EP23",
+   "title": "Interest rate *differential*",
+   "sub": "Ek simple FD example",
+   "tag": "SAVE KARO, KAAM AAYEGA"
+  },
+  {
+   "type": "point",
+   "num": 1,
+   "title": "Pehle ek *FD* sawaal",
+   "bullets": [
+    "Bank A: FD pe *7%* saalana",
+    "Bank B: FD pe *3%* saalana",
+    "Baaki sab same, toh paisa *kahan* rakhoge?"
+   ],
+   "example": "Hypothetical rates, sirf samjhane ke liye."
+  },
+  {
+   "type": "formula",
+   "title": "Differential = *fark*",
+   "formula": "Differential = Rate A − Rate B",
+   "fsize": 48,
+   "rows": [
+    [
+     "Country A ka rate",
+     "5.0%"
+    ],
+    [
+     "Country B ka rate",
+     "2.0%"
+    ],
+    [
+     "Differential",
+     "3.0%"
+    ]
+   ],
+   "note": "Hypothetical numbers. Asli rates central bank tay karta hai."
+  },
+  {
+   "type": "steps",
+   "title": "Currency tak ka *raasta*",
+   "items": [
+    {
+     "head": "Rate ka fark",
+     "sub": "Ek jagah zyada return",
+     "n": 1
+    },
+    {
+     "head": "Paisa ka flow",
+     "sub": "Zyada return ki taraf",
+     "n": 2
+    },
+    {
+     "head": "Currency demand",
+     "sub": "Maang badh sakti hai",
+     "n": 3
+    },
+    {
+     "head": "Expectation",
+     "sub": "Market pehle hi price karta hai",
+     "n": 4
+    }
+   ],
+   "highlight": 3
+  },
+  {
+   "type": "point",
+   "num": 2,
+   "title": "Sirf rate *nahi*",
+   "bullets": [
+    "Inflation, growth, risk mood bhi *asar* daalte hain",
+    "Market *expectation* pehle hi price kar leta hai",
+    "Differential ek *clue* hai, signal nahi"
+   ]
+  },
+  {
+   "type": "rule",
+   "lines": [
+    "Rate ka fark *paisa kheenchta* hai,",
+    "par akela *kaaran* nahi."
+   ],
+   "size": 60
+  },
+  {
+   "type": "cta",
+   "takeaway": "Rate ka *fark*, currency ki kahani.",
+   "next": "Next: Spread kya hota hai"
+  }
+ ]
+}

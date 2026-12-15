@@ -1,0 +1,11 @@
+{
+ "type": "reel",
+ "renderer": "viral",
+ "scenes": "scenes.json",
+ "words": "words.json",
+ "tts": {
+  "provider": "azure",
+  "voice": "hi-IN-KunalNeural",
+  "rate": "+30%"
+ }
+}

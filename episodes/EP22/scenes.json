@@ -1,0 +1,119 @@
+{
+ "episode": "EP22",
+ "series": "Macro News",
+ "style": "viral",
+ "disclaimer": "Educational only. Not investment advice.",
+ "tail": 0.9,
+ "scenes": [
+  {
+   "type": "big",
+   "lines": [
+    "*17 DEC*",
+    "~2 central banks, 1 din"
+   ],
+   "say": [
+    null,
+    "central"
+   ],
+   "chip": "ECB + BoE",
+   "chip_say": "ecb",
+   "vo": "Satrah December ko do central banks ka *faisla*: ECB aur Bank of England.",
+   "speak": "सत्रह December को दो central banks का फ़ैसला: ECB और Bank of England।"
+  },
+  {
+   "type": "stamp",
+   "lines": [
+    "Decision day pe",
+    "trade zaroori hai?"
+   ],
+   "stamp": "NAHI",
+   "say": "nahi",
+   "sub": "Sirf observe karo",
+   "vo": "Kya decision day pe trade karna zaroori hai? *Nahi.* Sirf observe karo.",
+   "speak": "क्या decision day पे trade करना ज़रूरी है? नहीं। सिर्फ़ observe करो।"
+  },
+  {
+   "type": "promise",
+   "title": "3 cheezein observe karo",
+   "items": [
+    "Faisla",
+    "Tone",
+    "Spread"
+   ],
+   "vo": "Yeh *teen* cheezein dhyan se dekho.",
+   "speak": "ये तीन चीज़ें ध्यान से देखो।"
+  },
+  {
+   "type": "big",
+   "lines": [
+    "1. *FAISLA*",
+    "~rate upar, neeche ya same?"
+   ],
+   "say": [
+    "faisla",
+    "upar"
+   ],
+   "size": 140,
+   "vo": "Ek. *Faisla*: rate upar gaya, neeche gaya, ya same raha?",
+   "speak": "एक. फ़ैसला: rate ऊपर गया, नीचे गया, या same रहा?"
+  },
+  {
+   "type": "big",
+   "lines": [
+    "2. *TONE*",
+    "~hawkish ya dovish?"
+   ],
+   "say": [
+    "tone",
+    "hawkish"
+   ],
+   "size": 140,
+   "vo": "Do. *Tone*: statement hawkish laga ya dovish? Faisla aur tone, dono padho.",
+   "speak": "दो. Tone: statement hawkish लगा या dovish? फ़ैसला और tone, दोनों पढ़ो।"
+  },
+  {
+   "type": "spread",
+   "num": 3,
+   "label": "Spread",
+   "say": "chauda",
+   "vo": "Teen. Announcement ke aas paas spread *chauda* ho sakta hai.",
+   "speak": "तीन. Announcement के आस पास spread चौड़ा हो सकता है।"
+  },
+  {
+   "type": "spike",
+   "label": "Jhatke",
+   "say": "jhatke",
+   "chip": "JHATKA!",
+   "vo": "Aur price *jhatke* se dono taraf hil sakta hai.",
+   "speak": "और price झटके से दोनों तरफ़ हिल सकता है।"
+  },
+  {
+   "type": "checklist",
+   "title": "Observe journal",
+   "items": [
+    {
+     "head": "Faisla likho",
+     "say": "faisla"
+    },
+    {
+     "head": "Tone likho",
+     "say": "tone"
+    },
+    {
+     "head": "Chart ka react",
+     "say": "chart"
+    }
+   ],
+   "vo": "Journal mein likho: faisla kya aaya, tone kaisi thi, aur chart ne kaise *react* kiya.",
+   "speak": "Journal में लिखो: फ़ैसला क्या आया, tone कैसी थी, और chart ने कैसे react किया।"
+  },
+  {
+   "type": "comment",
+   "type_text": "OBSERVE",
+   "say": "comment",
+   "save_say": "follow",
+   "vo": "Satrah December ko tum kya karoge? *Comment* karo. Yeh sirf education hai, follow karo SNG Chart Labs.",
+   "speak": "सत्रह December को तुम क्या करोगे? Comment करो। यह सिर्फ़ education है, follow करो SNG Chart Labs."
+  }
+ ]
+}

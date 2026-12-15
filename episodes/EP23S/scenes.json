@@ -1,0 +1,43 @@
+{
+ "episode": "EP23S",
+ "series": "Forex Basics",
+ "disclaimer": "Educational only. Not investment advice.",
+ "tail": 0.8,
+ "scenes": [
+  {
+   "slide": 1,
+   "vo": "Interest rate *differential* kya hota hai? Ek simple example se samjho.",
+   "speak": "Interest rate differential क्या होता है? एक simple example से समझो।"
+  },
+  {
+   "slide": 2,
+   "vo": "Ek bank FD pe saat percent de, doosra *teen* percent. Paisa kahan rakhoge?",
+   "speak": "एक bank FD पे सात percent दे, दूसरा तीन percent। पैसा कहाँ रखोगे?"
+  },
+  {
+   "slide": 3,
+   "vo": "Do countries ke rates ka *fark* hi differential hai. Paanch minus do, teen percent.",
+   "speak": "दो countries के rates का फ़र्क ही differential है। पांच minus दो, तीन percent।"
+  },
+  {
+   "slide": 4,
+   "vo": "Zyada return ki taraf paisa ja sakta hai, aur us currency ki *maang* badh sakti hai.",
+   "speak": "ज़्यादा return की तरफ़ पैसा जा सकता है, और उस currency की माँग बढ़ सकती है।"
+  },
+  {
+   "slide": 5,
+   "vo": "Lekin inflation, growth aur *expectation* bhi asar daalte hain.",
+   "speak": "लेकिन inflation, growth और expectation भी असर डालते हैं।"
+  },
+  {
+   "slide": 6,
+   "vo": "Differential ek *clue* hai, signal nahi.",
+   "speak": "Differential एक clue है, signal नहीं।"
+  },
+  {
+   "slide": 7,
+   "vo": "Tumhe yeh FD example samajh aaya? *Comment* karo. Yeh sirf education hai, follow karo SNG Chart Labs.",
+   "speak": "तुम्हें यह FD example समझ आया? Comment करो। यह सिर्फ़ education है, follow करो SNG Chart Labs."
+  }
+ ]
+}

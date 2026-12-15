@@ -1,0 +1,119 @@
+{
+ "episode": "EP24",
+ "series": "Forex Basics",
+ "style": "viral",
+ "disclaimer": "Educational only. Not investment advice.",
+ "tail": 0.9,
+ "scenes": [
+  {
+   "type": "big",
+   "lines": [
+    "*SPREAD*",
+    "~ek chhupa kharcha"
+   ],
+   "say": [
+    null,
+    "chhupa"
+   ],
+   "chip": "Bid vs Ask",
+   "chip_say": "spread",
+   "vo": "Har trade mein ek chhupa *kharcha* hota hai: spread.",
+   "speak": "हर trade में एक छुपा ख़र्चा होता है: spread।"
+  },
+  {
+   "type": "big",
+   "lines": [
+    "Money *changer*",
+    "~khareedo alag, becho alag"
+   ],
+   "say": [
+    null,
+    "khareedne"
+   ],
+   "size": 130,
+   "vo": "Airport pe money changer socho. Dollar *khareedne* ka rate alag, bechne ka alag.",
+   "speak": "Airport पे money changer सोचो। Dollar ख़रीदने का rate अलग, बेचने का अलग।"
+  },
+  {
+   "type": "spread",
+   "label": "Bid vs Ask",
+   "say": "fark",
+   "vo": "Yahi *fark* spread hai. Bid aur ask ke beech ki doori.",
+   "speak": "यही फ़र्क spread है। Bid और ask के बीच की दूरी।"
+  },
+  {
+   "type": "promise",
+   "title": "News pe spread kyun badhta hai",
+   "items": [
+    "Darr",
+    "Orders kam",
+    "Jhatke"
+   ],
+   "vo": "News ke time spread *teen* wajah se badh sakta hai.",
+   "speak": "News के time spread तीन वजह से बढ़ सकता है।"
+  },
+  {
+   "type": "big",
+   "lines": [
+    "1. *DARR*",
+    "~result pata nahi"
+   ],
+   "say": [
+    null,
+    "result"
+   ],
+   "size": 150,
+   "vo": "Ek. Result pata nahi, toh quote dene wale *savdhaan* ho jaate hain.",
+   "speak": "एक. Result पता नहीं, तो quote देने वाले सावधान हो जाते हैं।"
+  },
+  {
+   "type": "meter",
+   "num": 2,
+   "label": "Orders kam",
+   "say": "hat",
+   "bar_say": "kam",
+   "bar_to": 0.25,
+   "bar_label": "Orders",
+   "keep": 4,
+   "vo": "Do. Kai log news se pehle *hat* jaate hain, orders kam.",
+   "speak": "दो. कई लोग news से पहले हट जाते हैं, orders कम।"
+  },
+  {
+   "type": "spike",
+   "num": 3,
+   "label": "Tez movement",
+   "say": "jhatke",
+   "chip": "JHATKA!",
+   "vo": "Teen. Price *jhatke* se hilta hai, aur fill pe slippage aa sakta hai.",
+   "speak": "तीन. Price झटके से हिलता है, और fill पे slippage आ सकता है।"
+  },
+  {
+   "type": "checklist",
+   "title": "News time ka plan",
+   "items": [
+    {
+     "head": "Spread check karo",
+     "say": "spread"
+    },
+    {
+     "head": "Size chhota",
+     "say": "size"
+    },
+    {
+     "head": "Ya sirf observe",
+     "say": "observe"
+    }
+   ],
+   "vo": "Plan: pehle *spread* check karo, size chhota rakho, ya sirf observe karo.",
+   "speak": "Plan: पहले spread check करो, size छोटा रखो, या सिर्फ़ observe करो।"
+  },
+  {
+   "type": "comment",
+   "type_text": "SPREAD",
+   "say": "comment",
+   "save_say": "follow",
+   "vo": "Tumne kabhi spread notice kiya? *Comment* karo. Yeh sirf education hai, follow karo SNG Chart Labs.",
+   "speak": "तुमने कभी spread notice किया? Comment करो। यह सिर्फ़ education है, follow करो SNG Chart Labs."
+  }
+ ]
+}

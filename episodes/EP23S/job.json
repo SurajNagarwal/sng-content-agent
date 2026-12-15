@@ -1,0 +1,11 @@
+{
+ "type": "carousel_short",
+ "spec": "../EP23/carousel.json",
+ "scenes": "scenes.json",
+ "words": "words.json",
+ "tts": {
+  "provider": "azure",
+  "voice": "hi-IN-KunalNeural",
+  "rate": "+30%"
+ }
+}
