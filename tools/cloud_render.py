@@ -11,6 +11,8 @@ job.json:
   {"type": "reel", "scenes": "scenes.json", "words": "words.json",
    "tts": {"provider": "azure", "voice": "hi-IN-MadhurNeural"}}   # voiced here (tools/tts.py)
   add "renderer": "viral" to use scripts/reel_viral.py (viral format v1) instead of reel_render.py
+  {"type": "reel", "renderer": "v2", "spec": "../EPV2T/spec.json", "bars": "../EPV2T/bars.csv",
+   "voice_url": "https://...mp3", "tempo": 1.25}   # Format v2 Missed Move (scripts/reel_v2.py)
   {"type": "reel", "scenes": "scenes.json", "words": "words.json",
    "voice_url": "https://...mp3"}          # or "voice": "voice.mp3" in the folder
   {"type": "carousel", "spec": "carousel.json"}
@@ -56,6 +58,15 @@ def render(job_path):
             raise SystemExit(f"{ep}: no voiceover (add a tts block, voice_url or voice.mp3)")
         out.mkdir(parents=True, exist_ok=True)
         name = f"{ep}.mp4"
+        if job.get("renderer") == "v2":   # Format v2 Missed Move (scripts/reel_v2.py)
+            env = {"FONT_DIR": FONTS, "SPEC_FILE": (job_path.parent / job["spec"]).resolve(),
+                   "BARS_FILE": (job_path.parent / job["bars"]).resolve(), "VOICE": voice, "OUT": out, "OUTNAME": name}
+            if job.get("tempo"): env["TEMPO"] = job["tempo"]
+            words = job_path.parent / job.get("words", "words.json")
+            if words.exists(): env["WORDS_FILE"] = words
+            run([sys.executable, SK / "scripts" / "reel_v2.py"], env)
+            man.write_text(json.dumps({"episode": ep, "type": "reel", "files": [f"{RAW}/media/{ep}/{name}"]}, indent=1))
+            return True
         script = "reel_viral.py" if job.get("renderer") == "viral" else "reel_render.py"
         run([sys.executable, SK / "scripts" / script], {
             "FONT_DIR": FONTS, "SCENES_FILE": job_path.parent / job.get("scenes", "scenes.json"),

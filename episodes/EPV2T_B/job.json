@@ -1,0 +1,10 @@
+{
+ "type": "reel",
+ "renderer": "v2",
+ "spec": "../EPV2T/spec.json",
+ "bars": "../EPV2T/bars_btcusdt_15m.csv",
+ "voice_url": "https://elevenlabsusercontent.com/database/workspace/d8264f201dff47f4833180a1d3138519/content_generation/3ZjfNekNnc3mahcJU8yd/pGEkCO97H6dZkkXt15j3/content.mp3?Expires=1797361200&KeyName=assets-cdn-key-1&Signature=jXHJKYmfKqh0vlJeS-dJQ7UQ2sg=",
+ "tempo": 1.25,
+ "voice_name": "amit",
+ "note": "Format v2 test video, voice option; not for publishing until the owner picks a voice"
+}
