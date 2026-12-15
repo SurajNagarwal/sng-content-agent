@@ -40,7 +40,7 @@ Move Finder (XAUUSD M5, 1 year) supports the teaching: sweep + MSS + FVG points 
 
 ## Hook and angle
 - 30-40 s. A curiosity hook in the first 2 seconds, then the skit, the 5 steps on the chart, the result (✓ or ✗), and the lesson.
-- **Ending (every video):** comment question + "Poori 1 saal ki research chahiye? Link bio mein. ₹199" + "Yeh sirf education hai."
+- **Ending (every video):** comment question + the product ending from `business/products.md` (exact wording) + "Yeh sirf education hai."
 
 ## Products (₹199 each, Superprofile; link in bio)
 1. **Move Finder XAUUSD M5 (1 year)**: the existing PDF (Drive `1rIlHxwQAbDLqS2MWd1EsdTqnPGm-P222`). Sell as a research study, not a strategy.
