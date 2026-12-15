@@ -82,10 +82,12 @@ On screen: "📘 MOVE FINDER · 1 saal ki Gold research · ₹199 · Link in bio
 
 **Testimonials:** only real ones from clients (collected on WhatsApp, with permission to show a first name). Never invented.
 
-### Status (15 Dec 2026)
-- SuperProfile draft `6b214348fde4ad0007566f63`, slug **superprofile.bio/vp/sngchartlab-move-finder**. Built in the connected account (store `eliteconversionhub`) on the owner's instruction; the page itself is SNG-branded (About section = SNG Chart Labs + @sngchartlab). Includes a 7-day 'how to study it' plan, FAQs, a thank-you note and the disclaimer.
-- Before publishing, still missing: the cover image and the PDF (the owner uploads them through the links), and the owner's final go.
-- Share only the product link, never the eliteconversionhub store page, in SNG bio/captions.
+### Status (15 Dec 2026): LIVE
+- **https://superprofile.bio/vp/sngchartlab-move-finder** (product `6b214348fde4ad0007566f63`, hosted in the eliteconversionhub account by owner decision; the page is SNG-branded).
+- Delivery: the branded 54-page PDF (SNG cover, 7-day plan, marking key, 'Pehle sach padho', SNG footer on every page, 'Aage kya?'). Built by `tools/brand_move_finder_pdf.py`.
+- The page has: cover, preview gallery (`business/brand-kit/move-finder-previews/`), data table, 7-day plan, FAQ, About = SNG Chart Labs, dark theme (owner's choice), ₹199.
+- Testimonials: none yet (only real ones, with permission). Refund policy: not set.
+- Bio, caption and video links use this product URL only.
 
 ---
 
