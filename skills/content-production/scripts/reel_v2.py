@@ -76,7 +76,7 @@ if wf and os.path.exists(wf):
             if isinstance(o.get("words"), list):
                 for w in o["words"]:
                     if isinstance(w, dict) and w.get("type", "word") == "word" and w.get("start") is not None:
-                        words.append((str(w.get("text") or w.get("word")).strip(), float(w["start"])))
+                        words.append((str(w.get("text") or w.get("word")).strip(), float(w["start"]) / TEMPO))
                 return
             for v in o.values(): walk(v)
         elif isinstance(o, list):
@@ -103,6 +103,7 @@ for k, sc in enumerate(scenes):
         t = VD * sum(len(x.get("say", "")) for x in scenes[:k]) / tot
         near = [p for p in PAUSES if abs(p - t) <= 1.6 and p > starts[-1] + 1.0]
         if near: t = min(near, key=lambda p: abs(p - t)) - 0.05
+    t = max(t, starts[-1] + 1.0)   # scenes always move forward
     starts.append(t)
 for k, sc in enumerate(scenes):
     sc["t0"] = starts[k]; sc["t1"] = starts[k + 1] if k + 1 < len(scenes) else DUR

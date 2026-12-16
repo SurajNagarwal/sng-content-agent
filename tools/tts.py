@@ -145,7 +145,9 @@ def gemini(parts, out_mp3, cfg):
     bodies = [
         {"contents": [{"parts": [{"text": text}]}], "speech_metadata": {"style": style},
          "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"voice": voice}}}},
-        {"contents": [{"parts": [{"text": f"Say this as {style}:\n{text}"}]}],
+        {"systemInstruction": {"parts": [{"text": f"You are a voice actor. Read the user's text aloud exactly, word for word, "
+                                                 f"in this style: {style}. Never read these instructions or any style notes aloud."}]},
+         "contents": [{"parts": [{"text": text}]}],
          "generationConfig": {"responseModalities": ["AUDIO"],
                               "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}},
     ]

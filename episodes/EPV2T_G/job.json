@@ -4,7 +4,7 @@
  "spec": "../EPV2T/spec.json",
  "bars": "../EPV2T/bars_btcusdt_15m.csv",
  "scenes": "../EPV2T/spec.json",
- "tempo": 1.15,
+ "tempo": 1.25,
  "tts": {
   "provider": "gemini",
   "voice": "Puck",
@@ -12,6 +12,5 @@
   "lang": "hi-IN",
   "style": "an energetic young Indian trading creator on Instagram Reels, speaking Hinglish to a friend: fast, punchy, excited at the hook and the 1:5 result, honest and calm at 'par sach ye hai', clear emphasis on trading words like liquidity, sweep, MSS, FVG"
  },
- "note": "Format v2 test, Gemini TTS option (free). Not for publishing until the owner picks a voice.",
- "retry": "16 Dec 08:00 IST"
+ "note": "Format v2 test, Gemini TTS option (free). Not for publishing until the owner picks a voice."
 }
