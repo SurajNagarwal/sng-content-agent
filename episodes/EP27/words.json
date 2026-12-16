@@ -1,0 +1,552 @@
+{
+ "provider": "azure",
+ "voice": "hi-IN-KunalNeural",
+ "words": [
+  {
+   "text": "USD",
+   "start": 0.05,
+   "end": 0.598,
+   "type": "word"
+  },
+  {
+   "text": "INR",
+   "start": 0.608,
+   "end": 1.079,
+   "type": "word"
+  },
+  {
+   "text": "ऊपर",
+   "start": 1.088,
+   "end": 1.329,
+   "type": "word"
+  },
+  {
+   "text": "गया",
+   "start": 1.338,
+   "end": 1.637,
+   "type": "word"
+  },
+  {
+   "text": "Rupee",
+   "start": 2.3,
+   "end": 2.656,
+   "type": "word"
+  },
+  {
+   "text": "कमज़ोर",
+   "start": 2.665,
+   "end": 3.04,
+   "type": "word"
+  },
+  {
+   "text": "हुआ",
+   "start": 3.05,
+   "end": 3.262,
+   "type": "word"
+  },
+  {
+   "text": "या",
+   "start": 3.271,
+   "end": 3.396,
+   "type": "word"
+  },
+  {
+   "text": "मज़बूत",
+   "start": 3.406,
+   "end": 3.935,
+   "type": "word"
+  },
+  {
+   "text": "Pair",
+   "start": 4.848,
+   "end": 5.117,
+   "type": "word"
+  },
+  {
+   "text": "पढ़ने",
+   "start": 5.127,
+   "end": 5.435,
+   "type": "word"
+  },
+  {
+   "text": "के",
+   "start": 5.444,
+   "end": 5.579,
+   "type": "word"
+  },
+  {
+   "text": "तीन",
+   "start": 5.588,
+   "end": 5.838,
+   "type": "word"
+  },
+  {
+   "text": "step",
+   "start": 5.848,
+   "end": 6.098,
+   "type": "word"
+  },
+  {
+   "text": "समझो",
+   "start": 6.108,
+   "end": 6.55,
+   "type": "word"
+  },
+  {
+   "text": "एक",
+   "start": 7.463,
+   "end": 7.896,
+   "type": "word"
+  },
+  {
+   "text": "पहली",
+   "start": 8.56,
+   "end": 8.887,
+   "type": "word"
+  },
+  {
+   "text": "currency",
+   "start": 8.896,
+   "end": 9.319,
+   "type": "word"
+  },
+  {
+   "text": "base",
+   "start": 9.329,
+   "end": 9.617,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 9.627,
+   "end": 9.896,
+   "type": "word"
+  },
+  {
+   "text": "USD",
+   "start": 10.56,
+   "end": 11.069,
+   "type": "word"
+  },
+  {
+   "text": "INR",
+   "start": 11.079,
+   "end": 11.473,
+   "type": "word"
+  },
+  {
+   "text": "में",
+   "start": 11.483,
+   "end": 11.598,
+   "type": "word"
+  },
+  {
+   "text": "dollar",
+   "start": 11.608,
+   "end": 11.877,
+   "type": "word"
+  },
+  {
+   "text": "base",
+   "start": 11.887,
+   "end": 12.242,
+   "type": "word"
+  },
+  {
+   "text": "हमेशा",
+   "start": 12.329,
+   "end": 12.781,
+   "type": "word"
+  },
+  {
+   "text": "एक",
+   "start": 12.79,
+   "end": 12.973,
+   "type": "word"
+  },
+  {
+   "text": "unit",
+   "start": 12.983,
+   "end": 13.406,
+   "type": "word"
+  },
+  {
+   "text": "दो.",
+   "start": 14.319,
+   "end": 14.579,
+   "type": "word"
+  },
+  {
+   "text": "दूसरी",
+   "start": 14.588,
+   "end": 14.935,
+   "type": "word"
+  },
+  {
+   "text": "currency",
+   "start": 14.944,
+   "end": 15.338,
+   "type": "word"
+  },
+  {
+   "text": "quote",
+   "start": 15.348,
+   "end": 15.617,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 15.627,
+   "end": 15.896,
+   "type": "word"
+  },
+  {
+   "text": "मतलब",
+   "start": 16.56,
+   "end": 17.05,
+   "type": "word"
+  },
+  {
+   "text": "एक",
+   "start": 17.06,
+   "end": 17.252,
+   "type": "word"
+  },
+  {
+   "text": "dollar",
+   "start": 17.262,
+   "end": 17.531,
+   "type": "word"
+  },
+  {
+   "text": "के",
+   "start": 17.54,
+   "end": 17.656,
+   "type": "word"
+  },
+  {
+   "text": "कितने",
+   "start": 17.665,
+   "end": 17.973,
+   "type": "word"
+  },
+  {
+   "text": "रुपये",
+   "start": 17.983,
+   "end": 18.358,
+   "type": "word"
+  },
+  {
+   "text": "तीन",
+   "start": 19.271,
+   "end": 19.713,
+   "type": "word"
+  },
+  {
+   "text": "Example",
+   "start": 20.377,
+   "end": 21.021,
+   "type": "word"
+  },
+  {
+   "text": "एक",
+   "start": 21.194,
+   "end": 21.406,
+   "type": "word"
+  },
+  {
+   "text": "dollar",
+   "start": 21.415,
+   "end": 21.694,
+   "type": "word"
+  },
+  {
+   "text": "नब्बे",
+   "start": 21.704,
+   "end": 21.973,
+   "type": "word"
+  },
+  {
+   "text": "से",
+   "start": 21.983,
+   "end": 22.175,
+   "type": "word"
+  },
+  {
+   "text": "इक्यानवे",
+   "start": 22.185,
+   "end": 22.617,
+   "type": "word"
+  },
+  {
+   "text": "रुपये",
+   "start": 22.627,
+   "end": 22.877,
+   "type": "word"
+  },
+  {
+   "text": "हुआ",
+   "start": 22.887,
+   "end": 23.185,
+   "type": "word"
+  },
+  {
+   "text": "Pair",
+   "start": 23.848,
+   "end": 24.165,
+   "type": "word"
+  },
+  {
+   "text": "ऊपर",
+   "start": 24.175,
+   "end": 24.406,
+   "type": "word"
+  },
+  {
+   "text": "गया",
+   "start": 24.415,
+   "end": 24.733,
+   "type": "word"
+  },
+  {
+   "text": "तो",
+   "start": 25.646,
+   "end": 25.829,
+   "type": "word"
+  },
+  {
+   "text": "rupee",
+   "start": 25.838,
+   "end": 26.06,
+   "type": "word"
+  },
+  {
+   "text": "मज़बूत",
+   "start": 26.069,
+   "end": 26.425,
+   "type": "word"
+  },
+  {
+   "text": "हुआ",
+   "start": 26.435,
+   "end": 26.704,
+   "type": "word"
+  },
+  {
+   "text": "नहीं",
+   "start": 27.367,
+   "end": 27.838,
+   "type": "word"
+  },
+  {
+   "text": "एक",
+   "start": 28.54,
+   "end": 28.771,
+   "type": "word"
+  },
+  {
+   "text": "dollar",
+   "start": 28.781,
+   "end": 29.05,
+   "type": "word"
+  },
+  {
+   "text": "के",
+   "start": 29.06,
+   "end": 29.156,
+   "type": "word"
+  },
+  {
+   "text": "लिए",
+   "start": 29.165,
+   "end": 29.367,
+   "type": "word"
+  },
+  {
+   "text": "ज़्यादा",
+   "start": 29.377,
+   "end": 29.675,
+   "type": "word"
+  },
+  {
+   "text": "रुपये",
+   "start": 29.685,
+   "end": 30.031,
+   "type": "word"
+  },
+  {
+   "text": "rupee",
+   "start": 30.137,
+   "end": 30.444,
+   "type": "word"
+  },
+  {
+   "text": "कमज़ोर",
+   "start": 30.454,
+   "end": 30.954,
+   "type": "word"
+  },
+  {
+   "text": "याद",
+   "start": 31.867,
+   "end": 32.156,
+   "type": "word"
+  },
+  {
+   "text": "रखो",
+   "start": 32.165,
+   "end": 32.55,
+   "type": "word"
+  },
+  {
+   "text": "पहला",
+   "start": 32.723,
+   "end": 33.031,
+   "type": "word"
+  },
+  {
+   "text": "base",
+   "start": 33.04,
+   "end": 33.425,
+   "type": "word"
+  },
+  {
+   "text": "दूसरा",
+   "start": 33.56,
+   "end": 33.915,
+   "type": "word"
+  },
+  {
+   "text": "quote",
+   "start": 33.925,
+   "end": 34.31,
+   "type": "word"
+  },
+  {
+   "text": "pair",
+   "start": 34.473,
+   "end": 34.713,
+   "type": "word"
+  },
+  {
+   "text": "ऊपर",
+   "start": 34.723,
+   "end": 34.944,
+   "type": "word"
+  },
+  {
+   "text": "मतलब",
+   "start": 34.954,
+   "end": 35.262,
+   "type": "word"
+  },
+  {
+   "text": "base",
+   "start": 35.271,
+   "end": 35.502,
+   "type": "word"
+  },
+  {
+   "text": "मज़बूत",
+   "start": 35.512,
+   "end": 36.04,
+   "type": "word"
+  },
+  {
+   "text": "EUR",
+   "start": 36.954,
+   "end": 37.415,
+   "type": "word"
+  },
+  {
+   "text": "INR",
+   "start": 37.425,
+   "end": 37.752,
+   "type": "word"
+  },
+  {
+   "text": "में",
+   "start": 37.762,
+   "end": 37.858,
+   "type": "word"
+  },
+  {
+   "text": "base",
+   "start": 37.867,
+   "end": 38.088,
+   "type": "word"
+  },
+  {
+   "text": "कौन",
+   "start": 38.098,
+   "end": 38.473,
+   "type": "word"
+  },
+  {
+   "text": "Comment",
+   "start": 39.137,
+   "end": 39.512,
+   "type": "word"
+  },
+  {
+   "text": "करो",
+   "start": 39.521,
+   "end": 39.867,
+   "type": "word"
+  },
+  {
+   "text": "यह",
+   "start": 40.531,
+   "end": 40.771,
+   "type": "word"
+  },
+  {
+   "text": "सिर्फ़",
+   "start": 40.781,
+   "end": 41.021,
+   "type": "word"
+  },
+  {
+   "text": "education",
+   "start": 41.031,
+   "end": 41.56,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 41.569,
+   "end": 41.819,
+   "type": "word"
+  },
+  {
+   "text": "follow",
+   "start": 41.887,
+   "end": 42.233,
+   "type": "word"
+  },
+  {
+   "text": "करो",
+   "start": 42.242,
+   "end": 42.531,
+   "type": "word"
+  },
+  {
+   "text": "SNG",
+   "start": 42.54,
+   "end": 42.992,
+   "type": "word"
+  },
+  {
+   "text": "Chart",
+   "start": 43.002,
+   "end": 43.262,
+   "type": "word"
+  },
+  {
+   "text": "Labs",
+   "start": 43.271,
+   "end": 43.733,
+   "type": "word"
+  }
+ ]
+}
