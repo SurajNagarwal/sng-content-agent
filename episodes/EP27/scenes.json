@@ -1,0 +1,79 @@
+{
+ "episode": "EP27",
+ "series": "Forex Basics",
+ "style": "viral",
+ "disclaimer": "Educational only. Not investment advice.",
+ "tail": 0.9,
+ "scenes": [
+  {
+   "type": "big",
+   "lines": ["USD/INR *UPAR*", "~rupee kamzor ya mazboot?"],
+   "say": [null, "rupee"],
+   "chip": "Base vs Quote",
+   "chip_say": "mazboot",
+   "vo": "USD INR upar gaya. Rupee *kamzor* hua ya mazboot?",
+   "speak": "USD INR ऊपर गया। Rupee कमज़ोर हुआ या मज़बूत?"
+  },
+  {
+   "type": "promise",
+   "title": "Pair padhne ke 3 step",
+   "items": ["Base", "Quote", "Upar / Neeche"],
+   "vo": "Pair padhne ke *teen* step samjho.",
+   "speak": "Pair पढ़ने के तीन step समझो।"
+  },
+  {
+   "type": "big",
+   "lines": ["1. *BASE*", "~pehli currency = 1 unit"],
+   "say": [null, "pehli"],
+   "size": 150,
+   "vo": "Ek. Pehli currency base hai. USD INR mein *dollar* base, hamesha ek unit.",
+   "speak": "एक. पहली currency base है। USD INR में dollar base, हमेशा एक unit।"
+  },
+  {
+   "type": "big",
+   "lines": ["2. *QUOTE*", "~1 $ = kitne ₹?"],
+   "say": [null, "kitne"],
+   "size": 150,
+   "vo": "Do. Doosri currency quote hai. Matlab ek dollar ke kitne *rupaye*.",
+   "speak": "दो. दूसरी currency quote है। मतलब एक dollar के कितने रुपये।"
+  },
+  {
+   "type": "big",
+   "lines": ["3. ₹90 → *₹91*", "~Hypothetical example"],
+   "say": [null, "upar"],
+   "size": 140,
+   "chip": "Hypothetical",
+   "chip_say": "example",
+   "vo": "Teen. Example: ek dollar nabbe se *ikyaanve* rupaye hua. Pair upar gaya.",
+   "speak": "तीन. Example: एक dollar नब्बे से इक्यानवे रुपये हुआ। Pair ऊपर गया।"
+  },
+  {
+   "type": "stamp",
+   "lines": ["Toh rupee", "mazboot hua?"],
+   "stamp": "NAHI",
+   "say": "nahi",
+   "sub": "Zyada ₹ dene pade = rupee kamzor",
+   "vo": "Toh rupee mazboot hua? *Nahi.* Ek dollar ke liye zyada rupaye, rupee kamzor.",
+   "speak": "तो rupee मज़बूत हुआ? नहीं। एक dollar के लिए ज़्यादा रुपये, rupee कमज़ोर।"
+  },
+  {
+   "type": "checklist",
+   "title": "Yaad rakho",
+   "items": [
+    {"head": "Pehla = Base", "say": "pehla"},
+    {"head": "Doosra = Quote", "say": "doosra"},
+    {"head": "Pair upar = Base mazboot", "say": "mazboot"}
+   ],
+   "vo": "Yaad rakho: *pehla* base, doosra quote, pair upar matlab base mazboot.",
+   "speak": "याद रखो: पहला base, दूसरा quote, pair ऊपर मतलब base मज़बूत।"
+  },
+  {
+   "type": "comment",
+   "type_text": "EUR",
+   "say": "comment",
+   "save_say": "follow",
+   "vo": "EUR INR mein base kaun? *Comment* karo. Yeh sirf education hai, follow karo SNG Chart Labs.",
+   "speak": "EUR INR में base कौन? Comment करो। यह सिर्फ़ education है, follow करो SNG Chart Labs."
+  }
+ ]
+}
