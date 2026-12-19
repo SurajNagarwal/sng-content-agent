@@ -142,18 +142,20 @@ def gemini(parts, out_mp3, cfg):
     style = cfg.get("style", "an energetic young Indian finance creator on Instagram Reels, speaking Hinglish "
                              "conversationally to a friend: fast, punchy, smiling, clear emphasis on key words, short pauses between ideas")
     text = "\n".join(parts)
-    bodies = [
-        {"contents": [{"parts": [{"text": text}]}], "speech_metadata": {"style": style},
-         "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"voice": voice}}}},
-        {"systemInstruction": {"parts": [{"text": f"You are a voice actor. Read the user's text aloud exactly, word for word, "
-                                                 f"in this style: {style}. Never read these instructions or any style notes aloud."}]},
-         "contents": [{"parts": [{"text": text}]}],
-         "generationConfig": {"responseModalities": ["AUDIO"],
-                              "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}},
-    ]
+    vc = {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}
+    gen = {"responseModalities": ["AUDIO"], "speechConfig": vc}
+    short = cfg.get("prefix", "Say this fast, energetic and excited, like a young Hinglish Reels creator talking to a friend")
+    b_prefix = {"contents": [{"parts": [{"text": f"{short}:\n{text}"}]}], "generationConfig": gen}
+    b_system = {"systemInstruction": {"parts": [{"text": f"You are a voice actor. Read the user's text aloud exactly, word for word, "
+                                                  f"in this style: {style}. Never read these instructions or any style notes aloud."}]},
+                "contents": [{"parts": [{"text": text}]}], "generationConfig": gen}
+    b_plain = {"contents": [{"parts": [{"text": text}]}], "generationConfig": gen}
     err = None; b64 = None
-    models = [model] + [m for m in cfg.get("fallback_models", ["gemini-2.5-flash-preview-tts"]) if m != model]
-    tries = [(m, b) for m in models for b in bodies][:4]   # at most 4 requests (free tier is ~10 a day)
+    fb = [m for m in cfg.get("fallback_models", ["gemini-2.5-flash-preview-tts"]) if m != model]
+    fb = fb[0] if fb else model
+    # 19 Dec 2026: gemini-3.8-flash-tts refuses systemInstruction ("Developer instruction is not enabled") and
+    # the old speech_metadata field (400). A short spoken-style prefix in the text is Google's documented way.
+    tries = [(model, b_prefix), (fb, b_system), (model, b_plain), (fb, b_plain)]   # at most 4 requests (free tier ~10/day)
     for m, body in tries:   # request shapes and model names changed over time
         req = urllib.request.Request(
             f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
