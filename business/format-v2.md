@@ -1,6 +1,8 @@
 # SNG Chart Labs: Format v2, "Learn trading and trade with AI" (decided 15 Dec 2026)
 
-The owner set this format on 15 Dec 2026, in one live session. It replaces the basics-topic calendar **once the owner approves the first v2 test video**. Until then, the daily run keeps making 1-2 basics Reels a day (EP25 onwards). Carousels are stopped.
+The owner set this format on 15 Dec 2026, in one live session.
+
+> **LIVE since 19 Dec 2026 (owner: "Approved new version only").** Only v2 videos are made, approved and published from now on. The old basics Reels (EP27, EP28, EP30-EP36 in the old viral format) are **not published**. Carousels stay stopped. **Voice: Google Gemini TTS** (`provider: gemini`, voice `Puck`, as in test option G, tempo 1.25), chosen by the owner on 19 Dec; this replaces the ElevenLabs Neeraj plan below. Missed Move timing: the 09:00 video studies the previous IST day's chart, so it is produced in the 22:00 IST run (the day's chart up to then) or early the same morning.
 
 ## Daily output: 2 videos
 | Slot (IST) | Video | What it is |

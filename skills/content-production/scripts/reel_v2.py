@@ -335,6 +335,14 @@ def draw_chart(d, t, sc_idx):
                 key = f"r{k}"
                 if key not in HIT_AT: HIT_AT[key] = t; cue(key, "ding" if k < nR else "boom", t)
                 tick(d, x1 - 24, yk, 20, True, clamp((t - HIT_AT[key]) / 0.25))
+        sh = S.get("stop_hit_t")   # honest "miss" days: the stop is hit after the targets shown
+        if sh and sh in bi and bi[sh] < reveal_count(t):
+            if "stop" not in HIT_AT: HIT_AT["stop"] = t; cue("stop", "boom", t)
+            ka = clamp((t - HIT_AT["stop"]) / 0.25)
+            tick(d, x1 - 24, ys, 24, False, ka)
+            if ka > 0.5:
+                f = font(34); lab = "STOP HIT"; lx = x0 + 12
+                d.text((lx, ys - 48 if dirn < 0 else ys + 8), lab, font=f, fill=DNC, stroke_width=3, stroke_fill=(0, 0, 0))
         if a < 0.05: cue("rr", "whoosh", t)
 
 def product_card(d, a):

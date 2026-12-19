@@ -1,0 +1,16 @@
+{
+ "type": "reel",
+ "renderer": "v2",
+ "spec": "spec.json",
+ "bars": "bars_btcusdt_15m.csv",
+ "scenes": "spec.json",
+ "tempo": 1.25,
+ "tts": {
+  "provider": "gemini",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "lang": "hi-IN",
+  "style": "an energetic young Indian trading creator on Instagram Reels, speaking Hinglish to a friend: fast, punchy, excited at the hook, a dramatic drop at 'phir seedha stop tak', honest and calm at 'sach ye hai', clear emphasis on trading words like liquidity, sweep, MSS, FVG"
+ },
+ "note": "Format v2 Missed Move, first live v2 episode (owner approved v2 and Google Gemini TTS on 19 Dec 2026)."
+}
