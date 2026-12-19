@@ -65,6 +65,8 @@ The owner creates the Superprofile pages and sends the links; the agent writes t
 - Nothing goes public without the owner's approval.
 
 ## Open items (ask the owner)
+- **Owner, 19 Dec 2026: update the v2 video format as soon as possible.** EP30 (the first live v2) was approved on the current look as a stopgap. Get the owner's new look and changes, then update reel_v2.py before more v2 videos.
+- The 19:30 "Trade with AI" video has no renderer yet.
 - Look reference for colours (dark vs light).
 - Superprofile links for both products.
 - ElevenLabs Pro bought? Then make the v2 test video with 2-3 voices.
