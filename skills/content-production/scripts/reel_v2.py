@@ -82,7 +82,7 @@ if wf and os.path.exists(wf):
         elif isinstance(o, list):
             for v in o: walk(v)
     walk(data)
-def norm(s): return re.sub(r"[^\w]", "", s.lower())
+def norm(s): return re.sub(r"[^\w\u0900-\u097F]", "", s.lower())   # keep Devanagari vowel signs: else स्टॉप (stop) == स्टेप (step)
 def pauses(p):
     r = subprocess.run(["ffmpeg", "-v", "info", "-i", p, "-af", "silencedetect=n=-35dB:d=0.18", "-f", "null", "-"], capture_output=True, text=True)
     return [float(x) for x in re.findall(r"silence_end: ([0-9.]+)", r.stderr)]

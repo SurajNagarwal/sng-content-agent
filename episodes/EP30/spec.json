@@ -5,59 +5,242 @@
  "tempo": 1.25,
  "tail": 1.2,
  "chart": {
-  "window": ["2026-12-17T22:00", "2026-12-18T16:30"],
+  "window": [
+   "2026-12-17T22:00",
+   "2026-12-18T16:30"
+  ],
   "label": "18 Dec 2026 · BTC/USDT · 15m · Hypothetical study, not a signal"
  },
  "setup": {
   "side": "bear",
-  "liq_t": "2026-12-18T00:15", "liq_price": 45448.8,
+  "liq_t": "2026-12-18T00:15",
+  "liq_price": 45448.8,
   "sweep_t": "2026-12-18T01:30",
-  "mss_from_t": "2026-12-17T23:30", "mss_price": 44520.4, "mss_t": "2026-12-18T02:30",
-  "fvg_t": "2026-12-18T02:15", "fvg_lo": 44699.7, "fvg_hi": 44971.3,
-  "entry": 44699.7, "entry_t": "2026-12-18T03:00", "stop": 45500.0,
-  "rr_max": 2, "stop_hit_t": "2026-12-18T16:15"
+  "mss_from_t": "2026-12-17T23:30",
+  "mss_price": 44520.4,
+  "mss_t": "2026-12-18T02:30",
+  "fvg_t": "2026-12-18T02:15",
+  "fvg_lo": 44699.7,
+  "fvg_hi": 44971.3,
+  "entry": 44699.7,
+  "entry_t": "2026-12-18T03:00",
+  "stop": 45500.0,
+  "rr_max": 2,
+  "stop_hit_t": "2026-12-18T16:15"
  },
  "scenes": [
-  {"say": "कल Bitcoin पे perfect setup बना... फिर भी stop hit हो गया!",
-   "caption": ["Kal *PERFECT* setup bana...", "Phir bhi !STOP HIT!"],
-   "moods": ["excited", "shocked"], "sfx": "boom"},
-  {"say": "Beginner बोला: सारे steps मिल गए, अब तो पक्का!",
-   "anchor": {"any": ["beginner", "बिगिनर"], "nth": 1},
-   "caption": ["Saare steps mil gaye...", "Ab toh *PAKKA!*"],
-   "moods": ["excited", "thinking"],
-   "bubbles": [{"who": "b", "text": "Saare steps mil gaye!\nAb toh PAKKA!", "at": 0.1}]},
-  {"say": "Step one: पिछला high, liquidity.",
-   "anchor": {"any": ["step", "स्टेप"], "nth": 1},
-   "caption": ["Step 1: pichhla *HIGH*", "= *LIQUIDITY*"],
-   "moods": ["thinking", "neutral"], "marks": ["liq"]},
-  {"say": "Step two: Sweep. Wick ऊपर, close वापस नीचे।",
-   "anchor": {"any": ["step", "स्टेप"], "nth": 2},
-   "caption": ["Step 2: *SWEEP*", "Wick upar, close *wapas neeche*"],
-   "moods": ["shocked", "neutral"], "marks": ["sweep"], "reveal_to": "2026-12-18T01:30"},
-  {"say": "Step three: MSS. पिछला low टूटा।",
-   "anchor": {"any": ["step", "स्टेप"], "nth": 3},
-   "caption": ["Step 3: *MSS*", "Pichhla low !TOOTA!"],
-   "moods": ["thinking", "neutral"], "marks": ["mss"], "reveal_to": "2026-12-18T02:30"},
-  {"say": "Step four: FVG. Price वापस आया, entry zone.",
-   "anchor": {"any": ["step", "स्टेप"], "nth": 4},
-   "caption": ["Step 4: *FVG*", "Price wapas = *ENTRY ZONE*"],
-   "moods": ["neutral", "excited"], "marks": ["fvg"], "reveal_to": "2026-12-18T03:00"},
-  {"say": "Step five: Stop sweep के ऊपर। शाम को एक-एक आया... और फिर price सीधा stop तक!",
-   "anchor": {"any": ["step", "स्टेप"], "nth": 5},
-   "caption": ["Step 5: stop *sweep ke upar*", "Shaam ko +1:1+ aaya...", "Phir seedha !STOP!"],
-   "moods": ["celebrate", "facepalm"], "marks": ["rr"], "reveal_to": "2026-12-18T16:15", "reveal_frac": 0.9},
-  {"say": "सच ये है: कोई setup guarantee नहीं। इसलिए risk हमेशा छोटा।",
-   "anchor": {"any": ["सच", "sach"], "nth": 1},
-   "caption": ["Sach: koi setup *GUARANTEE* nahi", "Isliye risk hamesha *CHHOTA*"],
-   "moods": ["facepalm", "thinking"]},
-  {"say": "तुम होते तो क्या करते? Comment करो।",
-   "anchor": {"any": ["तुम", "tum"], "nth": 1},
-   "caption": ["Tum hote toh *kya karte*?", "Comment karo!"],
-   "moods": ["thinking", "excited"],
-   "bubbles": [{"who": "m", "text": "Tum kya karte?\nComment karo!", "at": 0.2}]},
-  {"say": "ऐसे ही एक साल के एक हज़ार नौ सौ उन्यासी बड़े moves, मैंने एक PDF में marked रखे हैं: हर move कहाँ से शुरू हुआ। Link bio में, सिर्फ़ एक सौ निन्यानवे रुपये। ये signal नहीं, सीखने का tool है। ये सिर्फ़ education है।",
-   "anchor": {"any": ["ऐसे", "aise"], "nth": 1},
-   "caption": ["1 saal ke *1,979* bade moves", "Ek PDF mein *marked*", "*₹199* · Link in bio", "Signal nahi, *seekhne ka tool*", "Yeh sirf *education* hai"],
-   "moods": ["celebrate", "neutral"], "product": true}
+  {
+   "say": "कल Bitcoin पे perfect setup बना... फिर भी stop hit हो गया!",
+   "caption": [
+    "Kal *PERFECT* setup bana...",
+    "Phir bhi !STOP HIT!"
+   ],
+   "moods": [
+    "excited",
+    "shocked"
+   ],
+   "sfx": "boom"
+  },
+  {
+   "say": "Beginner बोला: सारे steps मिल गए, अब तो पक्का!",
+   "anchor": {
+    "any": [
+     "beginner",
+     "बिगिनर"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Saare steps mil gaye...",
+    "Ab toh *PAKKA!*"
+   ],
+   "moods": [
+    "excited",
+    "thinking"
+   ],
+   "bubbles": [
+    {
+     "who": "b",
+     "text": "Saare steps mil gaye!\nAb toh PAKKA!",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "say": "Step one: पिछला high, liquidity.",
+   "anchor": {
+    "any": [
+     "step",
+     "स्टेप"
+    ],
+    "nth": 2
+   },
+   "caption": [
+    "Step 1: pichhla *HIGH*",
+    "= *LIQUIDITY*"
+   ],
+   "moods": [
+    "thinking",
+    "neutral"
+   ],
+   "marks": [
+    "liq"
+   ]
+  },
+  {
+   "say": "Step two: Sweep. Wick ऊपर, close वापस नीचे।",
+   "anchor": {
+    "any": [
+     "step",
+     "स्टेप"
+    ],
+    "nth": 3
+   },
+   "caption": [
+    "Step 2: *SWEEP*",
+    "Wick upar, close *wapas neeche*"
+   ],
+   "moods": [
+    "shocked",
+    "neutral"
+   ],
+   "marks": [
+    "sweep"
+   ],
+   "reveal_to": "2026-12-18T01:30"
+  },
+  {
+   "say": "Step three: MSS. पिछला low टूटा।",
+   "anchor": {
+    "any": [
+     "step",
+     "स्टेप"
+    ],
+    "nth": 4
+   },
+   "caption": [
+    "Step 3: *MSS*",
+    "Pichhla low !TOOTA!"
+   ],
+   "moods": [
+    "thinking",
+    "neutral"
+   ],
+   "marks": [
+    "mss"
+   ],
+   "reveal_to": "2026-12-18T02:30"
+  },
+  {
+   "say": "Step four: FVG. Price वापस आया, entry zone.",
+   "anchor": {
+    "any": [
+     "step",
+     "स्टेप"
+    ],
+    "nth": 5
+   },
+   "caption": [
+    "Step 4: *FVG*",
+    "Price wapas = *ENTRY ZONE*"
+   ],
+   "moods": [
+    "neutral",
+    "excited"
+   ],
+   "marks": [
+    "fvg"
+   ],
+   "reveal_to": "2026-12-18T03:00"
+  },
+  {
+   "say": "Step five: Stop sweep के ऊपर। शाम को एक-एक आया... और फिर price सीधा stop तक!",
+   "anchor": {
+    "any": [
+     "step",
+     "स्टेप"
+    ],
+    "nth": 6
+   },
+   "caption": [
+    "Step 5: stop *sweep ke upar*",
+    "Shaam ko +1:1+ aaya...",
+    "Phir seedha !STOP!"
+   ],
+   "moods": [
+    "celebrate",
+    "facepalm"
+   ],
+   "marks": [
+    "rr"
+   ],
+   "reveal_to": "2026-12-18T16:15",
+   "reveal_frac": 0.9
+  },
+  {
+   "say": "सच ये है: कोई setup guarantee नहीं। इसलिए risk हमेशा छोटा।",
+   "anchor": {
+    "any": [
+     "सच",
+     "sach"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Sach: koi setup *GUARANTEE* nahi",
+    "Isliye risk hamesha *CHHOTA*"
+   ],
+   "moods": [
+    "facepalm",
+    "thinking"
+   ]
+  },
+  {
+   "say": "तुम होते तो क्या करते? Comment करो।",
+   "anchor": {
+    "any": [
+     "तुम",
+     "tum"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Tum hote toh *kya karte*?",
+    "Comment karo!"
+   ],
+   "moods": [
+    "thinking",
+    "excited"
+   ],
+   "bubbles": [
+    {
+     "who": "m",
+     "text": "Tum kya karte?\nComment karo!",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "ऐसे ही एक साल के एक हज़ार नौ सौ उन्यासी बड़े moves, मैंने एक PDF में marked रखे हैं: हर move कहाँ से शुरू हुआ। Link bio में, सिर्फ़ एक सौ निन्यानवे रुपये। ये signal नहीं, सीखने का tool है। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "ऐसे",
+     "aise"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1 saal ke *1,979* bade moves",
+    "Ek PDF mein *marked*",
+    "*₹199* · Link in bio",
+    "Signal nahi, *seekhne ka tool*",
+    "Yeh sirf *education* hai"
+   ],
+   "moods": [
+    "celebrate",
+    "neutral"
+   ],
+   "product": true
+  }
  ]
 }
