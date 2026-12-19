@@ -370,8 +370,62 @@ def sc_comment(d, sc, lt):
         chip(d, W / 2 - 170, yy, "SAVE", SUN, 40); chip(d, W / 2 + 140, yy, "FOLLOW", SKY, 40)
     text_c(d, box[3] + 220, "Yeh sirf education hai, trading advice nahi.", font(32, False), MUTED)
 
+COLS = {"sky": SKY, "red": DOWN, "green": UP, "navy": NAVY, "deep": SKY_D}
+def sc_candles(d, sc, lt):
+    """Hypothetical candle chart: `bars` [[o,h,l,c],...] draw in on `say`; optional `level`
+    {y, label, say, col} (dashed horizontal line), `line` {pts: [[i,v],[j,v]], say, col},
+    `marks` [{i, text, say, pos: up|down, col}] (ring + chip), `chip` / `chip_say`."""
+    y = badge(d, sc, lt); a = ease_back((lt - 0.15) / 0.5); cue(("badge", id(sc)), "pop", a > 0)
+    box = [90, y + (1 - a) * 80, W - 90, y + 700 + (1 - a) * 80]; card(d, box)
+    bars = sc["bars"]; n_ = len(bars)
+    lo = min(b[2] for b in bars); hi = max(b[1] for b in bars)
+    if sc.get("level"): lo = min(lo, sc["level"]["y"]); hi = max(hi, sc["level"]["y"])
+    pad = (hi - lo) * 0.12 or 1; lo -= pad; hi += pad
+    top, bot = box[1] + 110, box[3] - 90; left, right = box[0] + 50, box[2] - 50
+    slot = (right - left) / n_; cw = max(10, slot * 0.62)
+    def Y(v): return bot - (v - lo) / (hi - lo) * (bot - top)
+    def X(i): return left + slot * i + slot / 2
+    t0 = when(sc.get("say"), 0.4); dt = float(sc.get("draw_time", 1.6))
+    shown = clamp((lt - t0) / dt) * n_
+    for i, (o, h, l, cl) in enumerate(bars):
+        if i >= shown: break
+        g = ease_back(clamp(shown - i)); col = UP if cl >= o else DOWN; x = X(i)
+        mid = (o + cl) / 2
+        def S(v): return Y(mid + (v - mid) * g)
+        d.line([x, S(h), x, S(l)], fill=c(col), width=5)
+        t1, b1 = sorted([S(o), S(cl)]); rrect(d, [x - cw / 2, t1, x + cw / 2, max(b1, t1 + 6)], 5, fill=c(col))
+        if i % 3 == 0: cue(("cdl", id(sc), i), "tick", True)
+    lv = sc.get("level")
+    if lv:
+        p = ease((lt - when(lv.get("say"), 0.6)) / 0.5); cue(("lvl", id(sc)), "pop", p > 0)
+        if p > 0:
+            yy = Y(lv["y"]); col = COLS.get(lv.get("col", "deep"), SKY_D); xe = left + (right - left) * p
+            for xs in range(int(left), int(xe), 34): d.line([xs, yy, min(xs + 20, xe), yy], fill=c(col), width=6)
+            if lv.get("label") and p > 0.6:
+                f = font(30); w = d.textlength(lv["label"], font=f) + 30
+                rrect(d, [right - w, yy - 50, right, yy - 8], 14, fill=c(col)); d.text((right - w + 15, yy - 46), lv["label"], font=f, fill=c(WHITE))
+    ln = sc.get("line")
+    if ln:
+        p = ease((lt - when(ln.get("say"), 1.0)) / 0.6); cue(("tl", id(sc)), "pop", p > 0)
+        if p > 0:
+            (i1, v1), (i2, v2) = ln["pts"]; x1, y1, x2, y2 = X(i1), Y(v1), X(i2), Y(v2)
+            d.line([x1, y1, x1 + (x2 - x1) * p, y1 + (y2 - y1) * p], fill=c(COLS.get(ln.get("col", "sky"), SKY)), width=8)
+    for k, m in enumerate(sc.get("marks", [])):
+        p = ease_back((lt - when(m.get("say"), 1.0 + 0.5 * k)) / 0.35); cue(("mk", id(sc), k), "pop", p > 0)
+        if p <= 0: continue
+        o, h, l, cl = bars[m["i"]]; x = X(m["i"]); up = m.get("pos", "up") == "up"
+        vy = Y(h) if up else Y(l); col = COLS.get(m.get("col", "sky"), SKY); r = 34 * p
+        d.ellipse([x - r, vy - r, x + r, vy + r], outline=c(col), width=6)
+        f = font(32); s = m["text"]; w = d.textlength(s, font=f) + 28; cy = vy - 90 if up else vy + 46
+        cx = min(max(x, left + w / 2), right - w / 2)
+        rrect(d, [cx - w / 2, cy, cx + w / 2, cy + 46], 16, fill=c(col)); d.text((cx - w / 2 + 14, cy + 4), s, font=f, fill=c(WHITE))
+    if sc.get("chip"):
+        p = ease_back((lt - when(sc.get("chip_say"), 2.0)) / 0.4); cue(("cchip", id(sc)), "pop", p > 0)
+        if p > 0: chip(d, (box[0] + box[2]) / 2, box[1] + 26 + (1 - p) * 20, sc["chip"], SUN, 34)
+    text_c(d, box[3] + 40, sc.get("foot", "Hypothetical chart"), font(28, False), MUTED)
+
 R = {"big": sc_big, "road": sc_road, "promise": sc_promise, "meter": sc_meter, "spread": sc_spread,
-     "spike": sc_spike, "stamp": sc_stamp, "checklist": sc_checklist, "comment": sc_comment}
+     "spike": sc_spike, "stamp": sc_stamp, "checklist": sc_checklist, "comment": sc_comment, "candles": sc_candles}
 
 def frame(t):
     im = BG.copy(); d = ImageDraw.Draw(im); header(d, t); CUR["t"] = t

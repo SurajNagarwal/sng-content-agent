@@ -1,0 +1,193 @@
+{
+ "episode": "EP36",
+ "series": "Chart Basics",
+ "style": "viral",
+ "disclaimer": "Educational only. Not investment advice.",
+ "tail": 0.9,
+ "scenes": [
+  {
+   "type": "big",
+   "lines": [
+    "Lambi *WICK*",
+    "~kya bol rahi hai?"
+   ],
+   "say": [
+    null,
+    "bol"
+   ],
+   "size": 140,
+   "vo": "Candle ki yeh lambi *wick* kya bol rahi hai?",
+   "speak": "Candle की यह लंबी wick क्या बोल रही है?"
+  },
+  {
+   "type": "candles",
+   "num": 1,
+   "label": "NEECHE WALI WICK",
+   "bars": [
+    [
+     22,
+     23,
+     20,
+     21
+    ],
+    [
+     21,
+     22,
+     18,
+     19
+    ],
+    [
+     19,
+     20,
+     17,
+     18
+    ],
+    [
+     18,
+     19,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     9,
+     15
+    ],
+    [
+     15,
+     18,
+     14,
+     17
+    ],
+    [
+     17,
+     19,
+     16,
+     18
+    ],
+    [
+     18,
+     20,
+     17,
+     19
+    ]
+   ],
+   "say": "price",
+   "marks": [
+    {
+     "i": 4,
+     "text": "REJECTION",
+     "say": "wick",
+     "pos": "down",
+     "col": "green"
+    }
+   ],
+   "vo": "Ek. Price neeche gaya, par wahan tik nahi paaya, aur wapas upar *close* hua. Lambi neeche wali wick.",
+   "speak": "एक. Price नीचे गया, पर वहाँ टिक नहीं पाया, और वापस ऊपर close हुआ। लंबी नीचे वाली wick."
+  },
+  {
+   "type": "candles",
+   "num": 2,
+   "label": "UPAR WALI WICK",
+   "bars": [
+    [
+     8,
+     10,
+     7,
+     9
+    ],
+    [
+     9,
+     12,
+     8,
+     11
+    ],
+    [
+     11,
+     13,
+     10,
+     12
+    ],
+    [
+     12,
+     15,
+     11,
+     14
+    ],
+    [
+     14,
+     21,
+     13,
+     15
+    ],
+    [
+     15,
+     16,
+     12,
+     13
+    ],
+    [
+     13,
+     14,
+     11,
+     12
+    ],
+    [
+     12,
+     13,
+     10,
+     11
+    ]
+   ],
+   "say": "upar",
+   "marks": [
+    {
+     "i": 4,
+     "text": "REJECTION",
+     "say": "wapas",
+     "pos": "up",
+     "col": "red"
+    }
+   ],
+   "vo": "Do. Upar wali lambi wick: price upar gaya, par sellers ne *wapas* dhakel diya.",
+   "speak": "दो. ऊपर वाली लंबी wick: price ऊपर गया, पर sellers ने वापस धकेल दिया।"
+  },
+  {
+   "type": "big",
+   "lines": [
+    "3. WICK =",
+    "*REJECTION*",
+    "~level pe ladaai"
+   ],
+   "say": [
+    null,
+    "rejection",
+    "ladaai"
+   ],
+   "size": 120,
+   "vo": "Teen. Wick matlab rejection: us level pe buyers aur sellers ki *ladaai* hui.",
+   "speak": "तीन. Wick मतलब rejection: उस level पे buyers और sellers की लड़ाई हुई।"
+  },
+  {
+   "type": "stamp",
+   "lines": [
+    "Har lambi wick =",
+    "reversal?"
+   ],
+   "stamp": "NAHI",
+   "say": "nahi",
+   "sub": "Level + agli candle dekho",
+   "vo": "Toh har lambi wick reversal hai? *Nahi.* Level kahan hai aur agli candle kya karti hai, woh dekho.",
+   "speak": "तो हर लंबी wick reversal है? नहीं। Level कहाँ है और अगली candle क्या करती है, वो देखो।"
+  },
+  {
+   "type": "comment",
+   "type_text": "REJECTION",
+   "say": "comment",
+   "save_say": "follow",
+   "vo": "Lambi wick ka ek shabd mein matlab? *Comment* karo. Yeh sirf education hai, follow karo SNG Chart Labs.",
+   "speak": "लंबी wick का एक शब्द में मतलब? Comment करो। यह सिर्फ़ education है, follow करो SNG Chart Labs."
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "episode": "EP31",
+ "series": "Chart Basics",
+ "style": "viral",
+ "disclaimer": "Educational only. Not investment advice.",
+ "tail": 0.9,
+ "scenes": [
+  {
+   "type": "big",
+   "lines": [
+    "*TREND*",
+    "~ya sirf shor?"
+   ],
+   "say": [
+    null,
+    "shor"
+   ],
+   "chip": "HH · HL · LH · LL",
+   "chip_say": "shor",
+   "vo": "Chart upar neeche ho raha hai. Yeh *trend* hai ya sirf shor?",
+   "speak": "Chart ऊपर नीचे हो रहा है। यह trend है या सिर्फ़ शोर?"
+  },
+  {
+   "type": "promise",
+   "title": "Trend pehchano: 3 step",
+   "items": [
+    "Uptrend",
+    "Downtrend",
+    "Sideways"
+   ],
+   "vo": "Chart pe *teen* tarah ka market hota hai.",
+   "speak": "Chart पे तीन तरह का market होता है।"
+  },
+  {
+   "type": "candles",
+   "num": 1,
+   "label": "UPTREND",
+   "bars": [
+    [
+     10,
+     14,
+     9,
+     13
+    ],
+    [
+     13,
+     17,
+     12,
+     16
+    ],
+    [
+     16,
+     18,
+     13,
+     14
+    ],
+    [
+     14,
+     15,
+     11,
+     12
+    ],
+    [
+     12,
+     17,
+     11,
+     16
+    ],
+    [
+     16,
+     21,
+     15,
+     20
+    ],
+    [
+     20,
+     22,
+     17,
+     18
+    ],
+    [
+     18,
+     19,
+     15,
+     16
+    ],
+    [
+     16,
+     22,
+     15,
+     21
+    ],
+    [
+     21,
+     25,
+     20,
+     24
+    ]
+   ],
+   "say": "high",
+   "marks": [
+    {
+     "i": 6,
+     "text": "HH",
+     "say": "higher",
+     "pos": "up",
+     "col": "green"
+    },
+    {
+     "i": 7,
+     "text": "HL",
+     "say": "low",
+     "pos": "down",
+     "col": "sky"
+    },
+    {
+     "i": 9,
+     "text": "HH",
+     "say": "uptrend",
+     "pos": "up",
+     "col": "green"
+    }
+   ],
+   "vo": "Ek. Har naya high pichhle se upar, har low bhi upar. Higher high, higher *low*. Yeh uptrend.",
+   "speak": "एक. हर नया high पिछले से ऊपर, हर low भी ऊपर। Higher high, higher low. यह uptrend."
+  },
+  {
+   "type": "candles",
+   "num": 2,
+   "label": "DOWNTREND",
+   "bars": [
+    [
+     25,
+     26,
+     21,
+     22
+    ],
+    [
+     22,
+     23,
+     18,
+     19
+    ],
+    [
+     19,
+     22,
+     17,
+     21
+    ],
+    [
+     21,
+     24,
+     20,
+     23
+    ],
+    [
+     23,
+     24,
+     18,
+     19
+    ],
+    [
+     19,
+     20,
+     14,
+     15
+    ],
+    [
+     15,
+     18,
+     13,
+     17
+    ],
+    [
+     17,
+     20,
+     16,
+     19
+    ],
+    [
+     19,
+     20,
+     13,
+     14
+    ],
+    [
+     14,
+     15,
+     10,
+     11
+    ]
+   ],
+   "say": "ulta",
+   "marks": [
+    {
+     "i": 6,
+     "text": "LL",
+     "say": "lower",
+     "pos": "down",
+     "col": "red"
+    },
+    {
+     "i": 7,
+     "text": "LH",
+     "say": "high",
+     "pos": "up",
+     "col": "sky"
+    }
+   ],
+   "vo": "Do. Ulta case: lower high, lower *low*. Yeh downtrend.",
+   "speak": "दो. उल्टा case: lower high, lower low. यह downtrend."
+  },
+  {
+   "type": "candles",
+   "num": 3,
+   "label": "SIDEWAYS",
+   "bars": [
+    [
+     14,
+     19,
+     13,
+     18
+    ],
+    [
+     18,
+     20,
+     16,
+     17
+    ],
+    [
+     17,
+     18,
+     13,
+     14
+    ],
+    [
+     14,
+     15,
+     12,
+     13
+    ],
+    [
+     13,
+     18,
+     12,
+     17
+    ],
+    [
+     17,
+     20,
+     16,
+     19
+    ],
+    [
+     19,
+     20,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     12,
+     13
+    ],
+    [
+     13,
+     17,
+     12,
+     16
+    ],
+    [
+     16,
+     20,
+     15,
+     18
+    ]
+   ],
+   "say": "highs",
+   "level": {
+    "y": 20,
+    "label": "RANGE",
+    "say": "range",
+    "col": "deep"
+   },
+   "vo": "Teen. Highs aur lows ek hi *range* mein? Yeh sideways, koi trend nahi.",
+   "speak": "तीन. Highs और lows एक ही range में? यह sideways, कोई trend नहीं।"
+  },
+  {
+   "type": "stamp",
+   "lines": [
+    "Ek badi green candle",
+    "= uptrend?"
+   ],
+   "stamp": "NAHI",
+   "say": "nahi",
+   "sub": "Kam se kam 2 highs + 2 lows dekho",
+   "vo": "Ek badi green candle matlab uptrend? *Nahi.* Kam se kam do highs aur do lows dekho.",
+   "speak": "एक बड़ी green candle मतलब uptrend? नहीं। कम से कम दो highs और दो lows देखो।"
+  },
+  {
+   "type": "comment",
+   "type_text": "SIDEWAYS",
+   "say": "comment",
+   "save_say": "follow",
+   "vo": "Aapke last chart mein kaunsa trend tha? *Comment* karo. Yeh sirf education hai, follow karo SNG Chart Labs.",
+   "speak": "आपके last chart में कौनसा trend था? Comment करो। यह सिर्फ़ education है, follow करो SNG Chart Labs."
+  }
+ ]
+}

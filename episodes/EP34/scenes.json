@@ -1,0 +1,237 @@
+{
+ "episode": "EP34",
+ "series": "Chart Basics",
+ "style": "viral",
+ "disclaimer": "Educational only. Not investment advice.",
+ "tail": 0.9,
+ "scenes": [
+  {
+   "type": "big",
+   "lines": [
+    "*BREAKOUT?*",
+    "~ya fakeout?"
+   ],
+   "say": [
+    null,
+    "fakeout"
+   ],
+   "size": 140,
+   "chip": "Hypothetical",
+   "chip_say": "fakeout",
+   "vo": "Price level ke upar gaya. *Breakout* hai ya fakeout?",
+   "speak": "Price level के ऊपर गया। Breakout है या fakeout?"
+  },
+  {
+   "type": "candles",
+   "num": 1,
+   "label": "BREAKOUT",
+   "bars": [
+    [
+     14,
+     16,
+     13,
+     15
+    ],
+    [
+     15,
+     18,
+     14,
+     17
+    ],
+    [
+     17,
+     19,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     14,
+     15
+    ],
+    [
+     15,
+     19,
+     14,
+     18
+    ],
+    [
+     18,
+     19,
+     16,
+     17
+    ],
+    [
+     17,
+     23,
+     17,
+     22
+    ],
+    [
+     22,
+     24,
+     20,
+     23
+    ],
+    [
+     23,
+     24,
+     21,
+     22
+    ],
+    [
+     22,
+     26,
+     21,
+     25
+    ]
+   ],
+   "say": "breakout",
+   "level": {
+    "y": 19.5,
+    "label": "LEVEL",
+    "say": "level",
+    "col": "deep"
+   },
+   "marks": [
+    {
+     "i": 6,
+     "text": "CLOSE",
+     "say": "close",
+     "pos": "up",
+     "col": "green"
+    }
+   ],
+   "chip": "CLOSE + HOLD",
+   "chip_say": "tikta",
+   "vo": "Ek. Breakout: candle level ke upar *close* hoti hai, aur price wahan tikta hai.",
+   "speak": "एक. Breakout: candle level के ऊपर close होती है, और price वहाँ टिकता है।"
+  },
+  {
+   "type": "candles",
+   "num": 2,
+   "label": "FAKEOUT",
+   "bars": [
+    [
+     14,
+     16,
+     13,
+     15
+    ],
+    [
+     15,
+     18,
+     14,
+     17
+    ],
+    [
+     17,
+     19,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     14,
+     15
+    ],
+    [
+     15,
+     19,
+     14,
+     18
+    ],
+    [
+     18,
+     23,
+     17,
+     18
+    ],
+    [
+     18,
+     19,
+     15,
+     16
+    ],
+    [
+     16,
+     17,
+     13,
+     14
+    ],
+    [
+     14,
+     15,
+     11,
+     12
+    ],
+    [
+     12,
+     13,
+     10,
+     11
+    ]
+   ],
+   "say": "fakeout",
+   "level": {
+    "y": 19.5,
+    "label": "LEVEL",
+    "say": "fakeout",
+    "col": "deep"
+   },
+   "marks": [
+    {
+     "i": 5,
+     "text": "SIRF WICK",
+     "say": "wick",
+     "pos": "up",
+     "col": "red"
+    }
+   ],
+   "vo": "Do. Fakeout: sirf *wick* upar gayi, candle wapas neeche close hui, aur price gir gaya.",
+   "speak": "दो. Fakeout: सिर्फ़ wick ऊपर गई, candle वापस नीचे close हुई, और price गिर गया।"
+  },
+  {
+   "type": "checklist",
+   "title": "Farak ke 3 clue",
+   "items": [
+    {
+     "head": "Close kahan hua?",
+     "say": "close"
+    },
+    {
+     "head": "Level hold hua?",
+     "say": "hold"
+    },
+    {
+     "head": "Thoda sabr",
+     "say": "sabr"
+    }
+   ],
+   "vo": "Farak ke *teen* clue: close kahan hua, level hold hua ya nahi, aur thoda sabr.",
+   "speak": "फ़र्क़ के तीन clue: close कहाँ हुआ, level hold हुआ या नहीं, और थोड़ा सब्र।"
+  },
+  {
+   "type": "stamp",
+   "lines": [
+    "Pehli hi candle pe",
+    "excited ho jao?"
+   ],
+   "stamp": "NAHI",
+   "say": "nahi",
+   "sub": "Fakeout jaldi waalon ko pakadta hai",
+   "vo": "Pehli hi candle pe excited ho jao? *Nahi.* Fakeout unko pakadta hai jo jaldi karte hain.",
+   "speak": "पहली ही candle पे excited हो जाओ? नहीं। Fakeout उनको पकड़ता है जो जल्दी करते हैं।"
+  },
+  {
+   "type": "comment",
+   "type_text": "HAAN",
+   "say": "comment",
+   "save_say": "follow",
+   "vo": "Aapne kabhi fakeout dekha hai? *Comment* karo. Yeh sirf education hai, follow karo SNG Chart Labs.",
+   "speak": "आपने कभी fakeout देखा है? Comment करो। यह सिर्फ़ education है, follow करो SNG Chart Labs."
+  }
+ ]
+}

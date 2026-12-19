@@ -1,0 +1,295 @@
+{
+ "episode": "EP33",
+ "series": "Chart Basics",
+ "style": "viral",
+ "disclaimer": "Educational only. Not investment advice.",
+ "tail": 0.9,
+ "scenes": [
+  {
+   "type": "big",
+   "lines": [
+    "1 PAIR",
+    "*3 KAHANIYAN*",
+    "~kaise?"
+   ],
+   "say": [
+    null,
+    "teen",
+    "kaise"
+   ],
+   "size": 150,
+   "chip": "Daily · 4H · 1H",
+   "chip_say": "kaise",
+   "vo": "Ek hi pair, teen timeframe, aur teen *alag* kahaniyan. Kaise?",
+   "speak": "एक ही pair, तीन timeframe, और तीन अलग कहानियाँ। कैसे?"
+  },
+  {
+   "type": "promise",
+   "title": "Map jaisa zoom",
+   "items": [
+    "Daily",
+    "4H",
+    "1H"
+   ],
+   "note": "Zoom out → zoom in",
+   "vo": "Isse *map* ki tarah socho, teen zoom level.",
+   "speak": "इसे map की तरह सोचो, तीन zoom level."
+  },
+  {
+   "type": "candles",
+   "num": 1,
+   "label": "DAILY = poora desh",
+   "bars": [
+    [
+     10,
+     14,
+     9,
+     13
+    ],
+    [
+     13,
+     17,
+     12,
+     16
+    ],
+    [
+     16,
+     18,
+     13,
+     14
+    ],
+    [
+     14,
+     15,
+     11,
+     12
+    ],
+    [
+     12,
+     17,
+     11,
+     16
+    ],
+    [
+     16,
+     21,
+     15,
+     20
+    ],
+    [
+     20,
+     22,
+     17,
+     18
+    ],
+    [
+     18,
+     19,
+     15,
+     16
+    ],
+    [
+     16,
+     22,
+     15,
+     21
+    ],
+    [
+     21,
+     25,
+     20,
+     24
+    ]
+   ],
+   "say": "daily",
+   "chip": "BADI PICTURE",
+   "chip_say": "direction",
+   "vo": "Ek. Daily chart poora desh dikhata hai: bada *direction*, jaise uptrend.",
+   "speak": "एक. Daily chart पूरा देश दिखाता है: बड़ा direction, जैसे uptrend."
+  },
+  {
+   "type": "candles",
+   "num": 2,
+   "label": "4H = shehar",
+   "bars": [
+    [
+     24,
+     25,
+     21,
+     22
+    ],
+    [
+     22,
+     23,
+     19,
+     20
+    ],
+    [
+     20,
+     22,
+     18,
+     21
+    ],
+    [
+     21,
+     22,
+     18,
+     19
+    ],
+    [
+     19,
+     20,
+     16,
+     17
+    ],
+    [
+     17,
+     19,
+     16,
+     18
+    ],
+    [
+     18,
+     19,
+     15,
+     16
+    ],
+    [
+     16,
+     18,
+     15,
+     17
+    ]
+   ],
+   "say": "four",
+   "chip": "PULLBACK",
+   "chip_say": "pullback",
+   "vo": "Do. Four hour chart shehar hai: usi uptrend ke andar ek *pullback* dikh sakta hai.",
+   "speak": "दो. Four hour chart शहर है: उसी uptrend के अंदर एक pullback दिख सकता है।"
+  },
+  {
+   "type": "candles",
+   "num": 3,
+   "label": "1H = gali",
+   "bars": [
+    [
+     16,
+     18,
+     14,
+     15
+    ],
+    [
+     15,
+     17,
+     13,
+     16
+    ],
+    [
+     16,
+     17,
+     14,
+     14
+    ],
+    [
+     14,
+     16,
+     13,
+     15
+    ],
+    [
+     15,
+     18,
+     14,
+     17
+    ],
+    [
+     17,
+     18,
+     15,
+     15
+    ],
+    [
+     15,
+     16,
+     13,
+     14
+    ],
+    [
+     14,
+     17,
+     13,
+     16
+    ],
+    [
+     16,
+     17,
+     14,
+     15
+    ],
+    [
+     15,
+     17,
+     14,
+     16
+    ],
+    [
+     16,
+     18,
+     15,
+     17
+    ],
+    [
+     17,
+     18,
+     15,
+     16
+    ]
+   ],
+   "say": "one",
+   "chip": "SHOR ZYADA",
+   "chip_say": "shor",
+   "vo": "Teen. One hour chart gali hai: detail zyada, par *shor* bhi zyada.",
+   "speak": "तीन. One hour chart गली है: detail ज़्यादा, पर शोर भी ज़्यादा।"
+  },
+  {
+   "type": "stamp",
+   "lines": [
+    "1H pe neeche =",
+    "trend badal gaya?"
+   ],
+   "stamp": "NAHI",
+   "say": "nahi",
+   "sub": "Pehle bada timeframe, phir chhota",
+   "vo": "Toh one hour pe neeche gaya matlab trend badal gaya? *Nahi.* Pehle bada timeframe, phir chhota.",
+   "speak": "तो one hour पे नीचे गया मतलब trend बदल गया? नहीं। पहले बड़ा timeframe, फिर छोटा।"
+  },
+  {
+   "type": "checklist",
+   "title": "Yaad rakho",
+   "items": [
+    {
+     "head": "Daily = direction",
+     "say": "daily"
+    },
+    {
+     "head": "4H = context",
+     "say": "context"
+    },
+    {
+     "head": "1H = detail",
+     "say": "detail"
+    }
+   ],
+   "vo": "Yaad rakho: *daily* direction, four hour context, one hour detail.",
+   "speak": "याद रखो: daily direction, four hour context, one hour detail."
+  },
+  {
+   "type": "comment",
+   "type_text": "DAILY",
+   "say": "comment",
+   "save_say": "follow",
+   "vo": "Aap sabse pehle kaunsa timeframe dekhte ho? *Comment* karo. Yeh sirf education hai, follow karo SNG Chart Labs.",
+   "speak": "आप सबसे पहले कौनसा timeframe देखते हो? Comment करो। यह सिर्फ़ education है, follow करो SNG Chart Labs."
+  }
+ ]
+}
