@@ -29,6 +29,7 @@ Taken from two reference Reels with millions of views (see the project doc "Vira
 | stamp | `lines`, `stamp` (e.g. NAHI), `say`, `sub` |
 | checklist | `title`, `items` [{`head`, `say`}] |
 | comment | `type_text` (what the comment box types), `say`, `save_say` |
+| candles | `num`, `label`, `bars` [[o,h,l,c],...] (hypothetical units), `say` (start drawing), `draw_time`, `level` {`y`,`label`,`say`,`col`}, `line` {`pts` [[i,v],[j,v]],`say`,`col`}, `marks` [{`i`,`text`,`say`,`pos` up/down,`col`}], `chip`/`chip_say`, `foot` (default "Hypothetical chart"). Colours: sky, red, green, navy, deep. Added 19 Dec 2026 (EP31). |
 
 Preview without a voice: `FONT_DIR=assets/fonts SCENES_FILE=... OUT=out SNAPDIR=out SNAPS_ONLY=1 SNAPS=1,5,10 python3 scripts/reel_viral.py`
 
