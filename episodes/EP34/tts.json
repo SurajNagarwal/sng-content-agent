@@ -1,0 +1,7 @@
+{
+ "provider": "azure",
+ "voice": "hi-IN-KunalNeural",
+ "characters": 441,
+ "words": 85,
+ "duration_s": 35.12
+}

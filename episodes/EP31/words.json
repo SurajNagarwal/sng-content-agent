@@ -1,0 +1,564 @@
+{
+ "provider": "azure",
+ "voice": "hi-IN-KunalNeural",
+ "words": [
+  {
+   "text": "Chart",
+   "start": 0.05,
+   "end": 0.348,
+   "type": "word"
+  },
+  {
+   "text": "ऊपर",
+   "start": 0.358,
+   "end": 0.608,
+   "type": "word"
+  },
+  {
+   "text": "नीचे",
+   "start": 0.617,
+   "end": 0.896,
+   "type": "word"
+  },
+  {
+   "text": "हो",
+   "start": 0.906,
+   "end": 1.06,
+   "type": "word"
+  },
+  {
+   "text": "रहा",
+   "start": 1.069,
+   "end": 1.319,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 1.329,
+   "end": 1.569,
+   "type": "word"
+  },
+  {
+   "text": "यह",
+   "start": 2.233,
+   "end": 2.483,
+   "type": "word"
+  },
+  {
+   "text": "trend",
+   "start": 2.492,
+   "end": 2.752,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 2.762,
+   "end": 2.944,
+   "type": "word"
+  },
+  {
+   "text": "या",
+   "start": 2.954,
+   "end": 3.117,
+   "type": "word"
+  },
+  {
+   "text": "सिर्फ़",
+   "start": 3.127,
+   "end": 3.319,
+   "type": "word"
+  },
+  {
+   "text": "शोर",
+   "start": 3.329,
+   "end": 3.771,
+   "type": "word"
+  },
+  {
+   "text": "Chart",
+   "start": 4.685,
+   "end": 4.983,
+   "type": "word"
+  },
+  {
+   "text": "पे",
+   "start": 4.992,
+   "end": 5.156,
+   "type": "word"
+  },
+  {
+   "text": "तीन",
+   "start": 5.165,
+   "end": 5.406,
+   "type": "word"
+  },
+  {
+   "text": "तरह",
+   "start": 5.415,
+   "end": 5.665,
+   "type": "word"
+  },
+  {
+   "text": "का",
+   "start": 5.675,
+   "end": 5.81,
+   "type": "word"
+  },
+  {
+   "text": "market",
+   "start": 5.819,
+   "end": 6.146,
+   "type": "word"
+  },
+  {
+   "text": "होता",
+   "start": 6.156,
+   "end": 6.435,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 6.444,
+   "end": 6.694,
+   "type": "word"
+  },
+  {
+   "text": "एक",
+   "start": 7.608,
+   "end": 8.04,
+   "type": "word"
+  },
+  {
+   "text": "हर",
+   "start": 8.704,
+   "end": 8.954,
+   "type": "word"
+  },
+  {
+   "text": "नया",
+   "start": 8.963,
+   "end": 9.185,
+   "type": "word"
+  },
+  {
+   "text": "high",
+   "start": 9.194,
+   "end": 9.387,
+   "type": "word"
+  },
+  {
+   "text": "पिछले",
+   "start": 9.396,
+   "end": 9.704,
+   "type": "word"
+  },
+  {
+   "text": "से",
+   "start": 9.713,
+   "end": 9.867,
+   "type": "word"
+  },
+  {
+   "text": "ऊपर",
+   "start": 9.877,
+   "end": 10.204,
+   "type": "word"
+  },
+  {
+   "text": "हर",
+   "start": 10.338,
+   "end": 10.54,
+   "type": "word"
+  },
+  {
+   "text": "low",
+   "start": 10.55,
+   "end": 10.723,
+   "type": "word"
+  },
+  {
+   "text": "भी",
+   "start": 10.733,
+   "end": 10.925,
+   "type": "word"
+  },
+  {
+   "text": "ऊपर",
+   "start": 10.935,
+   "end": 11.29,
+   "type": "word"
+  },
+  {
+   "text": "Higher",
+   "start": 11.954,
+   "end": 12.281,
+   "type": "word"
+  },
+  {
+   "text": "high",
+   "start": 12.29,
+   "end": 12.617,
+   "type": "word"
+  },
+  {
+   "text": "higher",
+   "start": 12.704,
+   "end": 13.021,
+   "type": "word"
+  },
+  {
+   "text": "low",
+   "start": 13.031,
+   "end": 13.367,
+   "type": "word"
+  },
+  {
+   "text": "यह",
+   "start": 14.031,
+   "end": 14.3,
+   "type": "word"
+  },
+  {
+   "text": "uptrend",
+   "start": 14.31,
+   "end": 14.79,
+   "type": "word"
+  },
+  {
+   "text": "दो.",
+   "start": 15.704,
+   "end": 16.002,
+   "type": "word"
+  },
+  {
+   "text": "उल्टा",
+   "start": 16.012,
+   "end": 16.281,
+   "type": "word"
+  },
+  {
+   "text": "case",
+   "start": 16.29,
+   "end": 16.665,
+   "type": "word"
+  },
+  {
+   "text": "lower",
+   "start": 16.781,
+   "end": 17.108,
+   "type": "word"
+  },
+  {
+   "text": "high",
+   "start": 17.117,
+   "end": 17.425,
+   "type": "word"
+  },
+  {
+   "text": "lower",
+   "start": 17.512,
+   "end": 17.819,
+   "type": "word"
+  },
+  {
+   "text": "low",
+   "start": 17.829,
+   "end": 18.156,
+   "type": "word"
+  },
+  {
+   "text": "यह",
+   "start": 18.819,
+   "end": 19.079,
+   "type": "word"
+  },
+  {
+   "text": "downtrend",
+   "start": 19.088,
+   "end": 19.685,
+   "type": "word"
+  },
+  {
+   "text": "तीन",
+   "start": 20.598,
+   "end": 21.04,
+   "type": "word"
+  },
+  {
+   "text": "Highs",
+   "start": 21.704,
+   "end": 22.079,
+   "type": "word"
+  },
+  {
+   "text": "और",
+   "start": 22.088,
+   "end": 22.223,
+   "type": "word"
+  },
+  {
+   "text": "lows",
+   "start": 22.233,
+   "end": 22.54,
+   "type": "word"
+  },
+  {
+   "text": "एक",
+   "start": 22.55,
+   "end": 22.713,
+   "type": "word"
+  },
+  {
+   "text": "ही",
+   "start": 22.723,
+   "end": 22.829,
+   "type": "word"
+  },
+  {
+   "text": "range",
+   "start": 22.838,
+   "end": 23.079,
+   "type": "word"
+  },
+  {
+   "text": "में",
+   "start": 23.088,
+   "end": 23.319,
+   "type": "word"
+  },
+  {
+   "text": "यह",
+   "start": 23.983,
+   "end": 24.242,
+   "type": "word"
+  },
+  {
+   "text": "sideways",
+   "start": 24.252,
+   "end": 24.858,
+   "type": "word"
+  },
+  {
+   "text": "कोई",
+   "start": 25.002,
+   "end": 25.223,
+   "type": "word"
+  },
+  {
+   "text": "trend",
+   "start": 25.233,
+   "end": 25.502,
+   "type": "word"
+  },
+  {
+   "text": "नहीं",
+   "start": 25.512,
+   "end": 25.838,
+   "type": "word"
+  },
+  {
+   "text": "एक",
+   "start": 26.752,
+   "end": 26.983,
+   "type": "word"
+  },
+  {
+   "text": "बड़ी",
+   "start": 26.992,
+   "end": 27.223,
+   "type": "word"
+  },
+  {
+   "text": "green",
+   "start": 27.233,
+   "end": 27.483,
+   "type": "word"
+  },
+  {
+   "text": "candle",
+   "start": 27.492,
+   "end": 27.79,
+   "type": "word"
+  },
+  {
+   "text": "मतलब",
+   "start": 27.8,
+   "end": 28.137,
+   "type": "word"
+  },
+  {
+   "text": "uptrend",
+   "start": 28.146,
+   "end": 28.656,
+   "type": "word"
+  },
+  {
+   "text": "नहीं",
+   "start": 29.319,
+   "end": 29.79,
+   "type": "word"
+  },
+  {
+   "text": "कम",
+   "start": 30.492,
+   "end": 30.694,
+   "type": "word"
+  },
+  {
+   "text": "से",
+   "start": 30.704,
+   "end": 30.838,
+   "type": "word"
+  },
+  {
+   "text": "कम",
+   "start": 30.848,
+   "end": 31.04,
+   "type": "word"
+  },
+  {
+   "text": "दो",
+   "start": 31.05,
+   "end": 31.185,
+   "type": "word"
+  },
+  {
+   "text": "highs",
+   "start": 31.194,
+   "end": 31.54,
+   "type": "word"
+  },
+  {
+   "text": "और",
+   "start": 31.55,
+   "end": 31.685,
+   "type": "word"
+  },
+  {
+   "text": "दो",
+   "start": 31.694,
+   "end": 31.829,
+   "type": "word"
+  },
+  {
+   "text": "lows",
+   "start": 31.838,
+   "end": 32.079,
+   "type": "word"
+  },
+  {
+   "text": "देखो",
+   "start": 32.088,
+   "end": 32.512,
+   "type": "word"
+  },
+  {
+   "text": "आपके",
+   "start": 33.425,
+   "end": 33.752,
+   "type": "word"
+  },
+  {
+   "text": "last",
+   "start": 33.762,
+   "end": 33.992,
+   "type": "word"
+  },
+  {
+   "text": "chart",
+   "start": 34.002,
+   "end": 34.252,
+   "type": "word"
+  },
+  {
+   "text": "में",
+   "start": 34.262,
+   "end": 34.367,
+   "type": "word"
+  },
+  {
+   "text": "कौनसा",
+   "start": 34.377,
+   "end": 34.704,
+   "type": "word"
+  },
+  {
+   "text": "trend",
+   "start": 34.713,
+   "end": 34.944,
+   "type": "word"
+  },
+  {
+   "text": "था",
+   "start": 34.954,
+   "end": 35.213,
+   "type": "word"
+  },
+  {
+   "text": "Comment",
+   "start": 35.877,
+   "end": 36.252,
+   "type": "word"
+  },
+  {
+   "text": "करो",
+   "start": 36.262,
+   "end": 36.608,
+   "type": "word"
+  },
+  {
+   "text": "यह",
+   "start": 37.271,
+   "end": 37.512,
+   "type": "word"
+  },
+  {
+   "text": "सिर्फ़",
+   "start": 37.521,
+   "end": 37.762,
+   "type": "word"
+  },
+  {
+   "text": "education",
+   "start": 37.771,
+   "end": 38.3,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 38.31,
+   "end": 38.56,
+   "type": "word"
+  },
+  {
+   "text": "follow",
+   "start": 38.627,
+   "end": 38.973,
+   "type": "word"
+  },
+  {
+   "text": "करो",
+   "start": 38.983,
+   "end": 39.271,
+   "type": "word"
+  },
+  {
+   "text": "SNG",
+   "start": 39.281,
+   "end": 39.733,
+   "type": "word"
+  },
+  {
+   "text": "Chart",
+   "start": 39.742,
+   "end": 40.002,
+   "type": "word"
+  },
+  {
+   "text": "Labs",
+   "start": 40.012,
+   "end": 40.473,
+   "type": "word"
+  }
+ ]
+}
