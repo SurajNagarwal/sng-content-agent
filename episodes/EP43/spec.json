@@ -1,0 +1,250 @@
+{
+ "episode": "EP43",
+ "format": "v2 Missed Move (hit)",
+ "title": "EK CANDLE MEIN 1:5 MOVE!",
+ "tempo": 1.25,
+ "tail": 1.2,
+ "chart": {
+  "window": [
+   "2026-12-20T08:00",
+   "2026-12-20T18:45"
+  ],
+  "label": "20 Dec 2026 · ETH/USDT · 15m · Hypothetical study, not a signal"
+ },
+ "setup": {
+  "side": "bull",
+  "liq_t": "2026-12-20T13:45",
+  "liq_price": 1544.47,
+  "sweep_t": "2026-12-20T14:45",
+  "mss_from_t": "2026-12-20T13:30",
+  "mss_price": 1550.12,
+  "mss_t": "2026-12-20T17:00",
+  "fvg_t": "2026-12-20T16:45",
+  "fvg_lo": 1548.18,
+  "fvg_hi": 1549.16,
+  "entry": 1549.16,
+  "entry_t": "2026-12-20T17:30",
+  "stop": 1543.4,
+  "rr_max": 5
+ },
+ "scenes": [
+  {
+   "say": "कल Ethereum पे सिर्फ़ एक candle में one is to five का move! देखा तुमने?",
+   "caption": [
+    "Kal ETH pe *EK CANDLE* mein",
+    "+1:5 MOVE!+"
+   ],
+   "moods": [
+    "excited",
+    "shocked"
+   ],
+   "sfx": "boom"
+  },
+  {
+   "say": "Beginner बोला: नीचे दो बार same low, यही तो strong support है!",
+   "anchor": {
+    "any": [
+     "beginner",
+     "बिगिनर"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Do baar *same low*...",
+    "Yahi toh *STRONG SUPPORT*!"
+   ],
+   "moods": [
+    "excited",
+    "thinking"
+   ],
+   "bubbles": [
+    {
+     "who": "b",
+     "text": "Do baar same low!\nStrong support hai!",
+     "at": 0.1
+    },
+    {
+     "who": "m",
+     "text": "Wahi toh LIQUIDITY thi!",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Step one: Equal lows, यानी liquidity.",
+   "anchor": {
+    "any": [
+     "step",
+     "स्टेप"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Step 1: *EQUAL LOWS*",
+    "= *LIQUIDITY*"
+   ],
+   "moods": [
+    "thinking",
+    "neutral"
+   ],
+   "marks": [
+    "liq"
+   ]
+  },
+  {
+   "say": "Step two: Sweep. Wick नीचे गई, close वापस ऊपर।",
+   "anchor": {
+    "any": [
+     "step",
+     "स्टेप"
+    ],
+    "nth": 2
+   },
+   "caption": [
+    "Step 2: *SWEEP*",
+    "Wick neeche, close *wapas upar*"
+   ],
+   "moods": [
+    "shocked",
+    "neutral"
+   ],
+   "marks": [
+    "sweep"
+   ],
+   "reveal_to": "2026-12-20T14:45"
+  },
+  {
+   "say": "Step three: MSS. पिछला high टूटा।",
+   "anchor": {
+    "any": [
+     "step",
+     "स्टेप"
+    ],
+    "nth": 3
+   },
+   "caption": [
+    "Step 3: *MSS*",
+    "Pichhla high +TOOTA+"
+   ],
+   "moods": [
+    "thinking",
+    "excited"
+   ],
+   "marks": [
+    "mss"
+   ],
+   "reveal_to": "2026-12-20T17:00"
+  },
+  {
+   "say": "Step four: FVG. Price वापस आया, entry zone.",
+   "anchor": {
+    "any": [
+     "step",
+     "स्टेप"
+    ],
+    "nth": 4
+   },
+   "caption": [
+    "Step 4: *FVG*",
+    "Price wapas = *ENTRY ZONE*"
+   ],
+   "moods": [
+    "neutral",
+    "excited"
+   ],
+   "marks": [
+    "fvg"
+   ],
+   "reveal_to": "2026-12-20T17:30"
+  },
+  {
+   "say": "Step five: Stop sweep के नीचे। एक घंटा कुछ नहीं हुआ... फिर एक ही candle में one is to five!",
+   "anchor": {
+    "any": [
+     "step",
+     "स्टेप"
+    ],
+    "nth": 5
+   },
+   "caption": [
+    "Step 5: stop *sweep ke neeche*",
+    "1 ghanta... *kuch nahi*",
+    "Phir ek candle: +1:5!+"
+   ],
+   "moods": [
+    "thinking",
+    "celebrate"
+   ],
+   "marks": [
+    "rr"
+   ],
+   "reveal_to": "2026-12-20T18:30",
+   "reveal_frac": 0.9
+  },
+  {
+   "say": "सबक: setup के बाद सब्र। और risk पहले से fixed।",
+   "anchor": {
+    "any": [
+     "सबक",
+     "sabak"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Sabak: setup ke baad *SABR*",
+    "Risk pehle se *FIXED*"
+   ],
+   "moods": [
+    "neutral",
+    "thinking"
+   ]
+  },
+  {
+   "say": "तुम एक घंटा wait कर पाते? Comment करो।",
+   "anchor": {
+    "any": [
+     "तुम",
+     "tum"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Tum *1 ghanta* wait kar paate?",
+    "Comment karo!"
+   ],
+   "moods": [
+    "thinking",
+    "excited"
+   ],
+   "bubbles": [
+    {
+     "who": "m",
+     "text": "Tum wait kar paate?\nComment karo!",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "ऐसे ही एक साल के एक हज़ार नौ सौ उन्यासी बड़े moves, मैंने एक PDF में marked रखे हैं: हर move कहाँ से शुरू हुआ। Link bio में, सिर्फ़ एक सौ निन्यानवे रुपये। ये signal नहीं, सीखने का tool है। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "ऐसे",
+     "aise"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1 saal ke *1,979* bade moves",
+    "Ek PDF mein *marked*",
+    "*₹199* · Link in bio",
+    "Signal nahi, *seekhne ka tool*",
+    "Yeh sirf *education* hai"
+   ],
+   "moods": [
+    "celebrate",
+    "neutral"
+   ],
+   "product": true
+  }
+ ]
+}

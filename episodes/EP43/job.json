@@ -1,0 +1,16 @@
+{
+ "type": "reel",
+ "renderer": "v2",
+ "spec": "spec.json",
+ "bars": "bars_ethusdt_15m.csv",
+ "scenes": "spec.json",
+ "tempo": 1.25,
+ "tts": {
+  "provider": "gemini",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "lang": "hi-IN",
+  "style": "an energetic young Indian trading creator on Instagram Reels, speaking Hinglish to a friend: fast, punchy, excited at the hook, slow and suspenseful at 'ek ghanta kuch nahi hua', a big excited jump at 'ek hi candle mein one is to five', calm and wise at 'sabak', clear emphasis on trading words like liquidity, sweep, MSS, FVG"
+ },
+ "note": "Format v2 Missed Move: ETH/USDT 15m, 20 Dec 2026 IST (hit day, 1:5). Setup found by code from Tauric 15m bars (format-v2.md rules). For 21 Dec 09:00 IST."
+}
