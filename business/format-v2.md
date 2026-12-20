@@ -2,6 +2,8 @@
 
 The owner set this format on 15 Dec 2026, in one live session.
 
+> **LOOK v3, owner 20 Dec 2026 (live chat): "this type only and don't add any emoji".** The owner sent 9 reference Reels. All v2 videos now use `reel_v3.py` (job `"renderer": "v3"`): **no emoji and no emoji characters anywhere (video, title, captions, post text)**; the chart is the hero (full-width light chart panel), title bar on top + "WATCH TILL THE END", big glowing condensed captions under the chart (white, one key word yellow/green/red), hand-drawn red circles on equal lows and the sweep, red arrows, blue liquidity zone, black MSS line, grey FVG box, green/red position box with 1:1-1:N ticks, "15 MIN TF" + @sngchartlab in the panel, punch-zoom on each step, "LINK IN BIO" ending. Old basics Reels (EP31-EP42 rows) are never produced or posted. The emoji BEGINNER/MENTOR skit layout below is retired. First v3 video: EP43.
+
 > **LIVE since 19 Dec 2026 (owner: "Approved new version only").** Only v2 videos are made, approved and published from now on. The old basics Reels (EP27, EP28, EP30-EP36 in the old viral format) are **not published**. Carousels stay stopped. **Voice: Google Gemini TTS** (`provider: gemini`, voice `Puck`, as in test option G, tempo 1.25), chosen by the owner on 19 Dec; this replaces the ElevenLabs Neeraj plan below. Missed Move timing: the 09:00 video studies the previous IST day's chart, so it is produced in the 22:00 IST run (the day's chart up to then) or early the same morning.
 
 ## Daily output: 2 videos
@@ -65,7 +67,7 @@ The owner creates the Superprofile pages and sends the links; the agent writes t
 - Nothing goes public without the owner's approval.
 
 ## Open items (ask the owner)
-- **Owner, 19 Dec 2026: update the v2 video format as soon as possible.** EP30 (the first live v2) was approved on the current look as a stopgap. Get the owner's new look and changes, then update reel_v2.py before more v2 videos.
+- ~~Owner, 19 Dec 2026: update the v2 video format as soon as possible.~~ Done 20 Dec: look v3 (see top). EP30 (the first live v2) was approved on the current look as a stopgap. Get the owner's new look and changes, then update reel_v2.py before more v2 videos.
 - The 19:30 "Trade with AI" video has no renderer yet.
 - Look reference for colours (dark vs light).
 - Superprofile links for both products.
