@@ -16,6 +16,11 @@ The agent reads this file first, every run. It decides what to make, for whom, i
 - **Audience:** Indian beginners aged 18–35, mobile-first, Hinglish speakers.
 - **Goal:** trust and education, measured by saves, shares and follows. No selling.
 
+## 1a. CURRENT FORMAT (owner, 20 Dec 2026): read business/format-v2.md top notes FIRST; they override everything older here
+- Every day: **2 Missed Move videos** (09:00 and 19:30 IST) in **look v3** (`renderer: "v3"`, the owner's 9 reference Reels). **No emoji anywhere.** Voice Gemini Puck.
+- Old basics topics in the Publishing Calendar are NOT produced (rows are marked "Replaced"); carousels stopped; the ElevenLabs/Azure notes below are history.
+- Failed approved posts are retried at 12:00 and 14:00 IST (scheduled task "SNG failed-post retry").
+
 ## 1b. Direction from 15 Dec 2026 (read first)
 - New main theme: **learn trading and trade with AI**. 2 videos a day (09:00 Missed Move chart study, 19:30 Trade with AI). Full spec: `business/format-v2.md`.
 - Transition: until the owner approves the first v2 test video, keep making 1-2 basics Reels a day from the calendar. After approval, follow `format-v2.md` only.
