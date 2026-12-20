@@ -3,5 +3,6 @@
  "voice": "Puck",
  "characters": 679,
  "words": 152,
- "duration_s": 54.43
+ "duration_s": 48.23,
+ "note": "Gemini read the style prefix aloud; first 6.2 s trimmed, word timings shifted"
 }

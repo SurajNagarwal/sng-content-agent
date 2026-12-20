@@ -131,6 +131,32 @@ def azure_align(audio_path, lang="hi-IN"):
     return sorted(words, key=lambda x: x[1])
 
 
+PREFIX_HINTS = ("say", "this", "fast", "energetic", "excited", "young", "hinglish", "reels", "creator", "talking", "friend",
+                "से", "दिस", "फास्ट", "एनर्जेटिक", "एक्साइटेड", "यंग", "हिंगलिश", "रील्स", "क्रिएटर", "टॉकिंग", "फ्रेंड")
+
+
+def trim_read_prefix(mp3, words):
+    """Gemini sometimes reads the short style prefix aloud (EP30: 5 s, EP43: 6.2 s). If the first words before the
+    first clear pause look like the prefix, cut the audio at that pause and shift the word timings. No new request."""
+    import subprocess
+    if not words: return words
+    for k in range(1, min(len(words), 30)):
+        gap0, gap1 = words[k - 1][2], words[k][1]
+        if gap1 > 12: break
+        if gap1 - gap0 >= 0.45:
+            head = [w[0].lower().strip(".,:!?") for w in words[:k]]
+            if sum(h in PREFIX_HINTS for h in head) >= 3:
+                cut = max(0.0, gap1 - 0.15)
+                tmp = str(mp3) + ".trim.mp3"
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{cut:.3f}", "-i", str(mp3), "-ar", "24000", "-ac", "1",
+                                "-b:a", "96k", tmp], check=True)
+                os.replace(tmp, str(mp3))
+                print(f"tts: trimmed {cut:.2f} s where Gemini read the style prefix aloud ({' '.join(head)})", flush=True)
+                return [(w, a - cut, b - cut) for w, a, b in words[k:]]
+            break
+    return words
+
+
 def gemini(parts, out_mp3, cfg):
     """Gemini TTS (free tier: about 10 requests a day, so one request per Reel and no retry loops).
     Needs env GEMINI_API_KEY. Style is a natural-language direction, e.g. an energetic Hinglish creator."""
@@ -181,6 +207,7 @@ def gemini(parts, out_mp3, cfg):
     subprocess.run(["ffmpeg", "-v", "error", "-y", *src, "-ar", "24000", "-ac", "1", "-b:a", "96k", str(out_mp3)], check=True)
     raw.unlink()
     words = azure_align(out_mp3, cfg.get("lang", "hi-IN"))
+    words = trim_read_prefix(out_mp3, words)
     if not words:   # no alignment: spread the script words over the audio length
         dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                     str(out_mp3)], capture_output=True, text=True).stdout)

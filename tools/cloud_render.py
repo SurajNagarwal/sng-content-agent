@@ -58,13 +58,13 @@ def render(job_path):
             raise SystemExit(f"{ep}: no voiceover (add a tts block, voice_url or voice.mp3)")
         out.mkdir(parents=True, exist_ok=True)
         name = f"{ep}.mp4"
-        if job.get("renderer") == "v2":   # Format v2 Missed Move (scripts/reel_v2.py)
+        if job.get("renderer") in ("v2", "v3"):   # Format v2 Missed Move (v3 = owner's reference look, 20 Dec 2026, no emoji)
             env = {"FONT_DIR": FONTS, "SPEC_FILE": (job_path.parent / job["spec"]).resolve(),
                    "BARS_FILE": (job_path.parent / job["bars"]).resolve(), "VOICE": voice, "OUT": out, "OUTNAME": name}
             if job.get("tempo"): env["TEMPO"] = job["tempo"]
             words = job_path.parent / job.get("words", "words.json")
             if words.exists(): env["WORDS_FILE"] = words
-            run([sys.executable, SK / "scripts" / "reel_v2.py"], env)
+            run([sys.executable, SK / "scripts" / ("reel_v3.py" if job.get("renderer") == "v3" else "reel_v2.py")], env)
             man.write_text(json.dumps({"episode": ep, "type": "reel", "files": [f"{RAW}/media/{ep}/{name}"]}, indent=1))
             return True
         script = "reel_viral.py" if job.get("renderer") == "viral" else "reel_render.py"
