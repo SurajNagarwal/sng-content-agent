@@ -122,8 +122,11 @@ def view_target(nvis, marks):
     if "rr" in marks:
         risk = abs(S["stop"] - S["entry"])
         ps += [S["stop"], S["entry"] + DIRN * risk * S["rr_max"]]
+    if nvis > bi[S["sweep_t"]]:   # the sweep wick is on screen: keep room for its circle, arrow and SWEEP label
+        sb = bars[bi[S["sweep_t"]]]; ps.append(sb["l"] if BULL else sb["h"])
     lo, hi = min(ps), max(ps); rng = max(hi - lo, abs(hi) * 0.004)
-    return lo - rng * 0.1, hi + rng * 0.1, (CX1 - CX0 - 150) / max(nvis + 4, 18)
+    pad_lo = 0.30 if BULL else 0.10; pad_hi = 0.10 if BULL else 0.30
+    return lo - rng * pad_lo, hi + rng * pad_hi, (CX1 - CX0 - 150) / max(nvis + 4, 18)
 def set_view(nvis, marks, t):
     lo, hi, st = view_target(nvis, marks)
     if not VIEW or abs(t - VIEW.get("t", -9) - 1 / FPS) > 1e-3:
@@ -269,12 +272,13 @@ def draw_chart(t, sc_idx):
             lab = spec["chart"].get("liq_label", "LIQUIDITY"); f = font(44, "a")
             tx = max(CX0 + 10, bx(liq_touches()[0]) - 10); ty = lv + (22 if BULL else -76)
             label(d, tx, ty, lab, f, BLUE)
-    if "sweep" in marks:
-        a = since("sweep"); x = bx(sw); y = py(bars[sw]["l"] if BULL else bars[sw]["h"])
+    if "sweep" in marks and nvis > sw:   # mark the sweep only once its candle is on screen
+        if "sweep_vis" not in HIT_AT: HIT_AT["sweep_vis"] = t
+        a = t - HIT_AT["sweep_vis"]; x = bx(sw); y = py(bars[sw]["l"] if BULL else bars[sw]["h"])
         hand_ellipse(d, x, y, max(22, min(40, step * 1.2)), max(26, min(46, step * 1.5)), a / 0.6, DNC, 6, seed=1.3)
         hand_arrow(d, x + 150, y + (110 if BULL else -110), x + 46, y + (24 if BULL else -24), (a - 0.3) / 0.4)
         if a > 0.6:
-            label(d, x + 120, y + (112 if BULL else -168), "SWEEP", font(56, "a"), DNC)
+            label(d, min(x + 120, PW - 190), y + (112 if BULL else -168), "SWEEP", font(56, "a"), DNC)
         cue("sweep", "pop", t - a)
     if "mss" in marks:
         a = ease(since("mss") / 0.6); lv = py(S["mss_price"]); x0 = bx(bi[S["mss_from_t"]]) - 6
