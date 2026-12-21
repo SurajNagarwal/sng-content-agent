@@ -1,0 +1,16 @@
+{
+ "type": "reel",
+ "renderer": "v3",
+ "spec": "spec.json",
+ "bars": "bars_btcusdt_15m.csv",
+ "scenes": "spec.json",
+ "tempo": 1.25,
+ "tts": {
+  "provider": "gemini",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "lang": "hi-IN",
+  "style": "an energetic young Indian trading creator on Instagram Reels, speaking Hinglish to a friend: fast, punchy, excited at the hook, a big excited jump at 'one is to two se one is to four', calm and wise at 'sabak', clear emphasis on trading words like liquidity, sweep, MSS, FVG"
+ },
+ "note": "Format v2 Missed Move, look v3: BTC/USDT 15m, 20 Dec 2026 IST morning, equal highs (47,300) swept 03:15, MSS 03:30, FVG, entry 04:00; 1:1 04:30, 1:2 07:45, 1:4 in the 08:30 candle (hit). Setup found by code from Tauric 15m bars. For 22 Dec 09:00 IST."
+}

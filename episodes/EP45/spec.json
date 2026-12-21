@@ -1,0 +1,198 @@
+{
+ "episode": "EP45",
+ "format": "v2 Missed Move (hit)",
+ "title": "BREAKOUT YA *TRAP*?",
+ "subtitle": "WATCH TILL THE END",
+ "tempo": 1.25,
+ "tail": 1.2,
+ "chart": {
+  "window": [
+   "2026-12-20T00:45",
+   "2026-12-20T09:00"
+  ],
+  "label": "20 Dec 2026 · BTC/USDT · 15m · Hypothetical study, not a signal",
+  "symbol": "BTC/USDT · 15m · 20 Dec 2026",
+  "tf_tag": "15 MIN TF",
+  "liq_label": "EQUAL HIGHS"
+ },
+ "setup": {
+  "side": "bear",
+  "liq_t": "2026-12-20T02:30",
+  "liq_price": 47300.0,
+  "liq_tol": 0.0003,
+  "sweep_t": "2026-12-20T03:15",
+  "mss_from_t": "2026-12-20T03:00",
+  "mss_price": 47177.0,
+  "mss_t": "2026-12-20T03:30",
+  "fvg_t": "2026-12-20T03:45",
+  "fvg_lo": 47124.5,
+  "fvg_hi": 47207.6,
+  "entry": 47124.5,
+  "entry_t": "2026-12-20T04:00",
+  "stop": 47338.3,
+  "rr_max": 4
+ },
+ "scenes": [
+  {
+   "say": "बीस December की सुबह Bitcoin ने दो same highs के ऊपर के stops उड़ाए, और फिर one is to four तक गिरा!",
+   "caption": [
+    "20 Dec subah: *BTC*",
+    "Stops +UDE+...",
+    "phir +1:4 MOVE!+"
+   ],
+   "sfx": "boom"
+  },
+  {
+   "say": "Beginner बोला: high टूट गया, ये तो पक्का breakout है!",
+   "anchor": {
+    "any": [
+     "beginner",
+     "बिगिनर"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "High toot gaya...",
+    "Pakka !BREAKOUT!?"
+   ]
+  },
+  {
+   "say": "Step one: Equal highs, यानी liquidity.",
+   "anchor": {
+    "any": [
+     "step",
+     "स्टेप"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Step 1: *EQUAL HIGHS*",
+    "= *LIQUIDITY*"
+   ],
+   "marks": [
+    "liq"
+   ]
+  },
+  {
+   "say": "Step two: Sweep. Wick ऊपर गई, close वापस नीचे।",
+   "anchor": {
+    "any": [
+     "step",
+     "स्टेप"
+    ],
+    "nth": 2
+   },
+   "caption": [
+    "Step 2: *SWEEP*",
+    "Wick upar, close *wapas neeche*"
+   ],
+   "marks": [
+    "sweep"
+   ],
+   "reveal_to": "2026-12-20T03:15"
+  },
+  {
+   "say": "Step three: MSS. पिछला low टूटा।",
+   "anchor": {
+    "any": [
+     "step",
+     "स्टेप"
+    ],
+    "nth": 3
+   },
+   "caption": [
+    "Step 3: *MSS*",
+    "Pichhla low +TOOTA+"
+   ],
+   "marks": [
+    "mss"
+   ],
+   "reveal_to": "2026-12-20T03:30"
+  },
+  {
+   "say": "Step four: FVG. Price वापस आया, entry zone.",
+   "anchor": {
+    "any": [
+     "step",
+     "स्टेप"
+    ],
+    "nth": 4
+   },
+   "caption": [
+    "Step 4: *FVG*",
+    "Price wapas = *ENTRY ZONE*"
+   ],
+   "marks": [
+    "fvg"
+   ],
+   "reveal_to": "2026-12-20T04:00"
+  },
+  {
+   "say": "Step five: Stop sweep के ऊपर। फिर सुबह साढ़े आठ बजे की एक candle ने one is to two से one is to four कर दिया!",
+   "anchor": {
+    "any": [
+     "step",
+     "स्टेप"
+    ],
+    "nth": 5
+   },
+   "caption": [
+    "Step 5: stop *sweep ke upar*",
+    "Subah 8:30 ki ek candle",
+    "+1:2 se 1:4!+"
+   ],
+   "marks": [
+    "rr"
+   ],
+   "reveal_to": "2026-12-20T08:30",
+   "reveal_frac": 0.9
+  },
+  {
+   "say": "सबक: जो high breakout जैसा दिखता है, कई बार वो सिर्फ़ liquidity होता है।",
+   "anchor": {
+    "any": [
+     "सबक",
+     "sabak"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Jo high *BREAKOUT* jaisa dikhta hai",
+    "Kai baar woh sirf *LIQUIDITY* hota hai"
+   ]
+  },
+  {
+   "say": "तुम उस high पे breakout समझते या wait करते? Comment करो।",
+   "anchor": {
+    "any": [
+     "तुम",
+     "tum"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Tum *breakout* samajhte ya *wait* karte?",
+    "Comment karo!"
+   ]
+  },
+  {
+   "say": "ऐसे ही एक साल के एक हज़ार नौ सौ उन्यासी बड़े moves, मैंने एक PDF में marked रखे हैं: हर move कहाँ से शुरू हुआ। Link bio में, सिर्फ़ एक सौ निन्यानवे रुपये। ये signal नहीं, सीखने का tool है। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "ऐसे",
+     "aise",
+     "ऐसी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1 saal ke *1,979* bade moves",
+    "Ek PDF mein *marked*",
+    "*₹199* · Link in bio",
+    "Signal nahi, *seekhne ka tool*",
+    "Yeh sirf *education* hai"
+   ],
+   "product": true
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "episode": "EP46",
+ "format": "v2 Missed Move (honest miss)",
+ "title": "PERFECT SETUP, PHIR BHI !STOP!",
+ "subtitle": "WATCH TILL THE END",
+ "tempo": 1.25,
+ "tail": 1.2,
+ "chart": {
+  "window": [
+   "2026-12-20T01:30",
+   "2026-12-20T09:00"
+  ],
+  "label": "20 Dec 2026 · ETH/USDT · 15m · Hypothetical study, not a signal",
+  "symbol": "ETH/USDT · 15m · 20 Dec 2026",
+  "tf_tag": "15 MIN TF",
+  "liq_label": "PREVIOUS LOW"
+ },
+ "setup": {
+  "side": "bull",
+  "liq_t": "2026-12-20T03:15",
+  "liq_price": 1552.65,
+  "liq_tol": 0.0003,
+  "sweep_t": "2026-12-20T04:15",
+  "mss_from_t": "2026-12-20T04:00",
+  "mss_price": 1562.0,
+  "mss_t": "2026-12-20T06:00",
+  "fvg_t": "2026-12-20T06:15",
+  "fvg_lo": 1559.14,
+  "fvg_hi": 1559.99,
+  "entry": 1559.99,
+  "entry_t": "2026-12-20T07:30",
+  "stop": 1543.2,
+  "rr_max": 1,
+  "stop_hit_t": "2026-12-20T08:30"
+ },
+ "scenes": [
+  {
+   "say": "बीस December की सुबह Ethereum पे perfect setup बना... फिर भी stop hit!",
+   "caption": [
+    "20 Dec subah: *ETH*",
+    "*PERFECT* setup...",
+    "phir bhi !STOP HIT!"
+   ],
+   "sfx": "boom"
+  },
+  {
+   "say": "Beginner बोला: सब कुछ मिल गया, अब तो पक्का चलेगा!",
+   "anchor": {
+    "any": [
+     "beginner",
+     "बिगिनर"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Sab kuch mil gaya...",
+    "Ab toh *PAKKA*?"
+   ]
+  },
+  {
+   "say": "Step one: पिछला low, यानी liquidity.",
+   "anchor": {
+    "any": [
+     "step",
+     "स्टेप"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Step 1: *PICHHLA LOW*",
+    "= *LIQUIDITY*"
+   ],
+   "marks": [
+    "liq"
+   ]
+  },
+  {
+   "say": "Step two: Sweep. Wick नीचे गई, close वापस ऊपर।",
+   "anchor": {
+    "any": [
+     "step",
+     "स्टेप"
+    ],
+    "nth": 2
+   },
+   "caption": [
+    "Step 2: *SWEEP*",
+    "Wick neeche, close *wapas upar*"
+   ],
+   "marks": [
+    "sweep"
+   ],
+   "reveal_to": "2026-12-20T04:15"
+  },
+  {
+   "say": "Step three: MSS. पिछला high टूटा।",
+   "anchor": {
+    "any": [
+     "step",
+     "स्टेप"
+    ],
+    "nth": 3
+   },
+   "caption": [
+    "Step 3: *MSS*",
+    "Pichhla high +TOOTA+"
+   ],
+   "marks": [
+    "mss"
+   ],
+   "reveal_to": "2026-12-20T06:00"
+  },
+  {
+   "say": "Step four: FVG. Price वापस आया, entry zone.",
+   "anchor": {
+    "any": [
+     "step",
+     "स्टेप"
+    ],
+    "nth": 4
+   },
+   "caption": [
+    "Step 4: *FVG*",
+    "Price wapas = *ENTRY ZONE*"
+   ],
+   "marks": [
+    "fvg"
+   ],
+   "reveal_to": "2026-12-20T07:30"
+  },
+  {
+   "say": "Step five: Stop sweep के नीचे। पर one is to one भी नहीं आया, और साढ़े आठ बजे सीधा stop hit!",
+   "anchor": {
+    "any": [
+     "step",
+     "स्टेप"
+    ],
+    "nth": 5
+   },
+   "caption": [
+    "Step 5: stop *sweep ke neeche*",
+    "1:1 bhi nahi aaya...",
+    "Seedha !STOP HIT!"
+   ],
+   "marks": [
+    "rr"
+   ],
+   "reveal_to": "2026-12-20T08:30",
+   "reveal_frac": 0.9
+  },
+  {
+   "say": "सबक: उसी सुबह Bitcoin नीचे जा रहा था। कोई setup guarantee नहीं, इसलिए risk हमेशा छोटा और पहले से fixed.",
+   "anchor": {
+    "any": [
+     "सबक",
+     "sabak"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Usi subah *BITCOIN* neeche ja raha tha",
+    "Koi setup *GUARANTEE* nahi",
+    "Risk hamesha *chhota*, pehle se *fixed*"
+   ]
+  },
+  {
+   "say": "तुम ये trade लेते या skip करते? Comment करो।",
+   "anchor": {
+    "any": [
+     "तुम",
+     "tum"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Tum *lete* ya *skip* karte?",
+    "Comment karo!"
+   ]
+  },
+  {
+   "say": "ऐसे ही एक साल के एक हज़ार नौ सौ उन्यासी बड़े moves, मैंने एक PDF में marked रखे हैं: हर move कहाँ से शुरू हुआ। Link bio में, सिर्फ़ एक सौ निन्यानवे रुपये। ये signal नहीं, सीखने का tool है। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "ऐसे",
+     "aise",
+     "ऐसी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1 saal ke *1,979* bade moves",
+    "Ek PDF mein *marked*",
+    "*₹199* · Link in bio",
+    "Signal nahi, *seekhne ka tool*",
+    "Yeh sirf *education* hai"
+   ],
+   "product": true
+  }
+ ]
+}
