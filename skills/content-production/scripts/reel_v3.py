@@ -5,6 +5,7 @@ No emoji, no characters (owner, 20 Dec 2026). Faceless version of the reference 
   * dark frame; title bar at the top (condensed bold, one coloured key word) + "WATCH TILL THE END"
   * the chart is the hero: full-width light chart panel (like the references), candles revealed step by step,
     a punch-zoom on every new step
+  * setup "no_fill": true = price never returned to the entry: faded position box + "NO ENTRY" label
   * hand-drawn marks: red circles on the liquidity touches and the sweep, blue liquidity zone, black MSS line,
     grey FVG box, red arrow at the entry, green/red position box with 1:1..1:N lines and ticks
   * big glowing captions under the chart (white, key word yellow / green / red)
@@ -255,8 +256,9 @@ def draw_chart(t, sc_idx):
         a = ease(since("rr") / 0.5); e = S["entry"]; st = S["stop"]; risk = abs(st - e)
         x0 = bx(bi[S["entry_t"]]) - step * 0.5; x1 = x0 + (CX1 - 20 - x0) * a
         tg = e + DIRN * risk * S["rr_max"]
-        d.rectangle([x0, min(py(e), py(tg)), x1, max(py(e), py(tg))], fill=UPC + (60,))
-        d.rectangle([x0, min(py(e), py(st)), x1, max(py(e), py(st))], fill=DNC + (70,))
+        nf = bool(S.get("no_fill"))   # the price never came back to the entry: a faded "what-if" box
+        d.rectangle([x0, min(py(e), py(tg)), x1, max(py(e), py(tg))], fill=UPC + (28 if nf else 60,))
+        d.rectangle([x0, min(py(e), py(st)), x1, max(py(e), py(st))], fill=DNC + (32 if nf else 70,))
     for i in range(nvis):
         b = bars[i]; x = bx(i); col = UPC if b["c"] >= b["o"] else DNC
         d.line([x, py(b["h"]), x, py(b["l"])], fill=col, width=max(2, int(step * 0.12)))
@@ -310,6 +312,8 @@ def draw_chart(t, sc_idx):
                 key = f"r{k}"
                 if key not in HIT_AT: HIT_AT[key] = t; cue(key, "ding" if k < nR else "boom", t)
                 tick(d, x1 - 22, yk - 18, 17, True, clamp((t - HIT_AT[key]) / 0.25))
+        if S.get("no_fill") and a > 0.3:   # setup with no fill: say it on the chart, at the entry line
+            label(d, x0 + 10, py(e) + (14 if BULL else -64), S.get("no_fill_label", "NO ENTRY"), font(44, "a"), DNC)
         sh = S.get("stop_hit_t")
         if sh and sh in bi and bi[sh] < reveal_count(t):
             if "stop" not in HIT_AT: HIT_AT["stop"] = t; cue("stop", "boom", t)

@@ -1,0 +1,186 @@
+{
+ "episode": "EP48",
+ "format": "v2 Missed Move (slow 1:1, stop size lesson)",
+ "title": "GOLD: BADA STOP, *CHHOTA SIZE*",
+ "subtitle": "WATCH TILL THE END",
+ "tempo": 1.25,
+ "tail": 1.2,
+ "chart": {
+  "window": [
+   "2026-12-21T04:30",
+   "2026-12-21T20:00"
+  ],
+  "label": "21 Dec 2026 · Gold (futures) · 15m · Hypothetical study, not a signal",
+  "symbol": "GOLD · 15m · 21 Dec 2026",
+  "tf_tag": "15 MIN TF",
+  "liq_label": "SUBAH KA HIGH"
+ },
+ "setup": {
+  "side": "bear",
+  "liq_t": "2026-12-21T06:00",
+  "liq_price": 3705.5,
+  "liq_tol": 0.0004,
+  "sweep_t": "2026-12-21T06:30",
+  "mss_from_t": "2026-12-21T04:45",
+  "mss_price": 3682.5,
+  "mss_t": "2026-12-21T07:30",
+  "fvg_t": "2026-12-21T07:45",
+  "fvg_lo": 3674.3,
+  "fvg_hi": 3677.8,
+  "entry": 3674.3,
+  "entry_t": "2026-12-21T09:15",
+  "stop": 3708.0,
+  "rr_max": 1
+ },
+ "scenes": [
+  {
+   "say": "इक्कीस December, Gold. Setup सही था, पर stop था तैंतीस dollar दूर! तो क्या trade छोड़ दें?",
+   "caption": [
+    "21 Dec: *GOLD*",
+    "Stop *$33* door!",
+    "Trade !CHHOD! dein?"
+   ],
+   "sfx": "boom"
+  },
+  {
+   "say": "सुबह छह बजे के आसपास तीन बार एक ही high बना। वहाँ ऊपर stops जमा थे।",
+   "anchor": {
+    "any": [
+     "सुबह",
+     "subah"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Subah *3 baar* same high",
+    "Upar *STOPS* jama"
+   ],
+   "marks": [
+    "liq"
+   ]
+  },
+  {
+   "say": "साढ़े छह बजे wick ऊपर गई, और candle वापस नीचे close हुई। Sweep.",
+   "anchor": {
+    "any": [
+     "साढ़े",
+     "sadhe"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Wick upar...",
+    "close !NEECHE!",
+    "= *SWEEP*"
+   ],
+   "marks": [
+    "sweep"
+   ],
+   "reveal_to": "2026-12-21T06:30"
+  },
+  {
+   "say": "फिर सुबह का low टूटा: MSS. और नीचे एक FVG बना।",
+   "anchor": {
+    "any": [
+     "फिर",
+     "phir"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Low !TOOTA! = *MSS*",
+    "Neeche *FVG* bana"
+   ],
+   "marks": [
+    "mss",
+    "fvg"
+   ],
+   "reveal_to": "2026-12-21T07:45"
+  },
+  {
+   "say": "सवा नौ बजे price FVG में वापस आया। Entry यहाँ, stop sweep के ऊपर।",
+   "anchor": {
+    "any": [
+     "सवा",
+     "sawa"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Price *FVG* mein wapas",
+    "Stop *sweep ke upar*"
+   ],
+   "reveal_to": "2026-12-21T09:15",
+   "reveal_frac": 0.6
+  },
+  {
+   "say": "दस घंटे price ऊपर नीचे घूमा, stop नहीं लगा, और शाम साढ़े सात बजे one is to one आया।",
+   "anchor": {
+    "any": [
+     "दस",
+     "das"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "*10 ghante* upar-neeche...",
+    "Stop nahi laga",
+    "Shaam 7:30: +1:1+"
+   ],
+   "marks": [
+    "rr"
+   ],
+   "reveal_to": "2026-12-21T19:30",
+   "reveal_frac": 0.9
+  },
+  {
+   "say": "सबक: stop बड़ा है, तो trade मत छोड़ो, size छोटा करो। Risk हर trade पे वही, पहले से fixed.",
+   "anchor": {
+    "any": [
+     "सबक",
+     "sabak"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Stop *bada* hai? Size *chhota*",
+    "Risk har trade pe *wahi*",
+    "Pehle se *FIXED*"
+   ]
+  },
+  {
+   "say": "तुम बड़ा stop देखकर trade छोड़ते, या size छोटा करते? Comment करो।",
+   "anchor": {
+    "any": [
+     "तुम",
+     "tum"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Trade *chhodte*...",
+    "ya size *chhota*?",
+    "Comment karo!"
+   ]
+  },
+  {
+   "say": "ऐसे ही एक साल के एक हज़ार नौ सौ उन्यासी बड़े moves, मैंने एक PDF में marked रखे हैं: हर move कहाँ से शुरू हुआ। Link bio में, सिर्फ़ एक सौ निन्यानवे रुपये। ये signal नहीं, सीखने का tool है। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "ऐसे",
+     "aise",
+     "ऐसी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1 saal ke *1,979* bade moves",
+    "Ek PDF mein *marked*",
+    "*₹199* · Link in bio",
+    "Signal nahi, *seekhne ka tool*",
+    "Yeh sirf *education* hai"
+   ],
+   "product": true
+  }
+ ]
+}
