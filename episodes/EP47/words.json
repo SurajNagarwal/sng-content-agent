@@ -1,0 +1,1038 @@
+{
+ "provider": "gemini",
+ "voice": "Puck",
+ "words": [
+  {
+   "text": "इक्कीस",
+   "start": 0.07,
+   "end": 0.47,
+   "type": "word"
+  },
+  {
+   "text": "दिसंबर",
+   "start": 0.47,
+   "end": 0.95,
+   "type": "word"
+  },
+  {
+   "text": "को",
+   "start": 0.95,
+   "end": 1.15,
+   "type": "word"
+  },
+  {
+   "text": "बिटकॉइन",
+   "start": 1.15,
+   "end": 1.67,
+   "type": "word"
+  },
+  {
+   "text": "पे",
+   "start": 1.67,
+   "end": 1.79,
+   "type": "word"
+  },
+  {
+   "text": "सेटअप",
+   "start": 1.79,
+   "end": 2.19,
+   "type": "word"
+  },
+  {
+   "text": "ने",
+   "start": 2.19,
+   "end": 2.35,
+   "type": "word"
+  },
+  {
+   "text": "वन",
+   "start": 2.35,
+   "end": 2.63,
+   "type": "word"
+  },
+  {
+   "text": "इस",
+   "start": 2.63,
+   "end": 2.79,
+   "type": "word"
+  },
+  {
+   "text": "टू",
+   "start": 2.79,
+   "end": 2.91,
+   "type": "word"
+  },
+  {
+   "text": "थ्री",
+   "start": 2.91,
+   "end": 3.15,
+   "type": "word"
+  },
+  {
+   "text": "का",
+   "start": 3.15,
+   "end": 3.31,
+   "type": "word"
+  },
+  {
+   "text": "मूव",
+   "start": 3.31,
+   "end": 3.63,
+   "type": "word"
+  },
+  {
+   "text": "दिया",
+   "start": 3.63,
+   "end": 4.11,
+   "type": "word"
+  },
+  {
+   "text": "और",
+   "start": 4.11,
+   "end": 4.39,
+   "type": "word"
+  },
+  {
+   "text": "एंट्री",
+   "start": 4.39,
+   "end": 4.83,
+   "type": "word"
+  },
+  {
+   "text": "मिली",
+   "start": 4.83,
+   "end": 5.23,
+   "type": "word"
+  },
+  {
+   "text": "ही",
+   "start": 5.23,
+   "end": 5.31,
+   "type": "word"
+  },
+  {
+   "text": "नहीं",
+   "start": 5.31,
+   "end": 5.79,
+   "type": "word"
+  },
+  {
+   "text": "पहले",
+   "start": 5.83,
+   "end": 6.23,
+   "type": "word"
+  },
+  {
+   "text": "ज़ोन",
+   "start": 6.23,
+   "end": 6.55,
+   "type": "word"
+  },
+  {
+   "text": "देखो",
+   "start": 6.55,
+   "end": 7.07,
+   "type": "word"
+  },
+  {
+   "text": "बीस",
+   "start": 7.11,
+   "end": 7.51,
+   "type": "word"
+  },
+  {
+   "text": "दिसंबर",
+   "start": 7.51,
+   "end": 7.91,
+   "type": "word"
+  },
+  {
+   "text": "का",
+   "start": 7.91,
+   "end": 8.07,
+   "type": "word"
+  },
+  {
+   "text": "लो",
+   "start": 8.07,
+   "end": 8.39,
+   "type": "word"
+  },
+  {
+   "text": "छियालीस",
+   "start": 8.43,
+   "end": 8.95,
+   "type": "word"
+  },
+  {
+   "text": "हज़ार",
+   "start": 8.95,
+   "end": 9.63,
+   "type": "word"
+  },
+  {
+   "text": "सुबह",
+   "start": 9.67,
+   "end": 10.07,
+   "type": "word"
+  },
+  {
+   "text": "टूटा",
+   "start": 10.07,
+   "end": 10.59,
+   "type": "word"
+  },
+  {
+   "text": "फिर",
+   "start": 10.59,
+   "end": 10.87,
+   "type": "word"
+  },
+  {
+   "text": "प्राइस",
+   "start": 10.87,
+   "end": 11.19,
+   "type": "word"
+  },
+  {
+   "text": "वापस",
+   "start": 11.19,
+   "end": 11.55,
+   "type": "word"
+  },
+  {
+   "text": "वहीं",
+   "start": 11.55,
+   "end": 11.79,
+   "type": "word"
+  },
+  {
+   "text": "आया",
+   "start": 11.79,
+   "end": 12.35,
+   "type": "word"
+  },
+  {
+   "text": "दोपहर",
+   "start": 12.35,
+   "end": 12.87,
+   "type": "word"
+  },
+  {
+   "text": "एक",
+   "start": 12.87,
+   "end": 13.15,
+   "type": "word"
+  },
+  {
+   "text": "बजे",
+   "start": 13.15,
+   "end": 13.47,
+   "type": "word"
+  },
+  {
+   "text": "वीक",
+   "start": 13.47,
+   "end": 13.75,
+   "type": "word"
+  },
+  {
+   "text": "ऊपर",
+   "start": 13.75,
+   "end": 14.03,
+   "type": "word"
+  },
+  {
+   "text": "गई",
+   "start": 14.03,
+   "end": 14.35,
+   "type": "word"
+  },
+  {
+   "text": "क्लोज़",
+   "start": 14.43,
+   "end": 14.75,
+   "type": "word"
+  },
+  {
+   "text": "वापस",
+   "start": 14.75,
+   "end": 15.11,
+   "type": "word"
+  },
+  {
+   "text": "नीचे",
+   "start": 15.11,
+   "end": 15.59,
+   "type": "word"
+  },
+  {
+   "text": "यही",
+   "start": 15.67,
+   "end": 16.03,
+   "type": "word"
+  },
+  {
+   "text": "स्वीप",
+   "start": 16.03,
+   "end": 16.35,
+   "type": "word"
+  },
+  {
+   "text": "था",
+   "start": 16.35,
+   "end": 16.91,
+   "type": "word"
+  },
+  {
+   "text": "आधे",
+   "start": 16.95,
+   "end": 17.31,
+   "type": "word"
+  },
+  {
+   "text": "घंटे",
+   "start": 17.31,
+   "end": 17.63,
+   "type": "word"
+  },
+  {
+   "text": "में",
+   "start": 17.63,
+   "end": 17.79,
+   "type": "word"
+  },
+  {
+   "text": "पिछला",
+   "start": 17.79,
+   "end": 18.15,
+   "type": "word"
+  },
+  {
+   "text": "लो",
+   "start": 18.15,
+   "end": 18.35,
+   "type": "word"
+  },
+  {
+   "text": "टूटा",
+   "start": 18.35,
+   "end": 18.87,
+   "type": "word"
+  },
+  {
+   "text": "यानी",
+   "start": 18.87,
+   "end": 19.31,
+   "type": "word"
+  },
+  {
+   "text": "एमएसएस",
+   "start": 19.31,
+   "end": 20.19,
+   "type": "word"
+  },
+  {
+   "text": "प्लान",
+   "start": 20.19,
+   "end": 20.55,
+   "type": "word"
+  },
+  {
+   "text": "साफ",
+   "start": 20.55,
+   "end": 20.87,
+   "type": "word"
+  },
+  {
+   "text": "था",
+   "start": 20.87,
+   "end": 21.35,
+   "type": "word"
+  },
+  {
+   "text": "एफबीजी",
+   "start": 21.43,
+   "end": 21.91,
+   "type": "word"
+  },
+  {
+   "text": "बना",
+   "start": 21.91,
+   "end": 22.31,
+   "type": "word"
+  },
+  {
+   "text": "प्राइस",
+   "start": 22.31,
+   "end": 22.67,
+   "type": "word"
+  },
+  {
+   "text": "वापस",
+   "start": 22.67,
+   "end": 23.03,
+   "type": "word"
+  },
+  {
+   "text": "इस",
+   "start": 23.03,
+   "end": 23.15,
+   "type": "word"
+  },
+  {
+   "text": "ज़ोन",
+   "start": 23.15,
+   "end": 23.39,
+   "type": "word"
+  },
+  {
+   "text": "में",
+   "start": 23.39,
+   "end": 23.51,
+   "type": "word"
+  },
+  {
+   "text": "आए",
+   "start": 23.51,
+   "end": 23.75,
+   "type": "word"
+  },
+  {
+   "text": "तब",
+   "start": 23.79,
+   "end": 23.99,
+   "type": "word"
+  },
+  {
+   "text": "एंट्री",
+   "start": 23.99,
+   "end": 24.27,
+   "type": "word"
+  },
+  {
+   "text": "लेकिन",
+   "start": 24.75,
+   "end": 25.11,
+   "type": "word"
+  },
+  {
+   "text": "दो",
+   "start": 25.11,
+   "end": 25.27,
+   "type": "word"
+  },
+  {
+   "text": "बजे",
+   "start": 25.27,
+   "end": 25.55,
+   "type": "word"
+  },
+  {
+   "text": "प्राइस",
+   "start": 25.55,
+   "end": 25.91,
+   "type": "word"
+  },
+  {
+   "text": "ज़ोन",
+   "start": 25.91,
+   "end": 26.15,
+   "type": "word"
+  },
+  {
+   "text": "से",
+   "start": 26.15,
+   "end": 26.31,
+   "type": "word"
+  },
+  {
+   "text": "सिर्फ",
+   "start": 26.31,
+   "end": 26.63,
+   "type": "word"
+  },
+  {
+   "text": "उनतालीस",
+   "start": 26.63,
+   "end": 27.15,
+   "type": "word"
+  },
+  {
+   "text": "डॉलर",
+   "start": 27.15,
+   "end": 27.47,
+   "type": "word"
+  },
+  {
+   "text": "दूर",
+   "start": 27.47,
+   "end": 27.71,
+   "type": "word"
+  },
+  {
+   "text": "रुका",
+   "start": 27.71,
+   "end": 28.19,
+   "type": "word"
+  },
+  {
+   "text": "और",
+   "start": 28.19,
+   "end": 28.35,
+   "type": "word"
+  },
+  {
+   "text": "मुड़",
+   "start": 28.35,
+   "end": 28.59,
+   "type": "word"
+  },
+  {
+   "text": "गया",
+   "start": 28.59,
+   "end": 29.15,
+   "type": "word"
+  },
+  {
+   "text": "उसके",
+   "start": 29.19,
+   "end": 29.51,
+   "type": "word"
+  },
+  {
+   "text": "बाद",
+   "start": 29.51,
+   "end": 29.75,
+   "type": "word"
+  },
+  {
+   "text": "बिटकॉइन",
+   "start": 29.75,
+   "end": 30.23,
+   "type": "word"
+  },
+  {
+   "text": "वन",
+   "start": 30.23,
+   "end": 30.39,
+   "type": "word"
+  },
+  {
+   "text": "इज़",
+   "start": 30.39,
+   "end": 30.51,
+   "type": "word"
+  },
+  {
+   "text": "टू",
+   "start": 30.51,
+   "end": 30.67,
+   "type": "word"
+  },
+  {
+   "text": "वन",
+   "start": 30.67,
+   "end": 31.03,
+   "type": "word"
+  },
+  {
+   "text": "वन",
+   "start": 31.03,
+   "end": 31.23,
+   "type": "word"
+  },
+  {
+   "text": "इज़",
+   "start": 31.23,
+   "end": 31.35,
+   "type": "word"
+  },
+  {
+   "text": "टू",
+   "start": 31.35,
+   "end": 31.51,
+   "type": "word"
+  },
+  {
+   "text": "टू",
+   "start": 31.51,
+   "end": 31.83,
+   "type": "word"
+  },
+  {
+   "text": "वन",
+   "start": 31.83,
+   "end": 32.07,
+   "type": "word"
+  },
+  {
+   "text": "इज़",
+   "start": 32.07,
+   "end": 32.19,
+   "type": "word"
+  },
+  {
+   "text": "टू",
+   "start": 32.19,
+   "end": 32.31,
+   "type": "word"
+  },
+  {
+   "text": "थ्री",
+   "start": 32.31,
+   "end": 32.55,
+   "type": "word"
+  },
+  {
+   "text": "तक",
+   "start": 32.55,
+   "end": 32.75,
+   "type": "word"
+  },
+  {
+   "text": "गिरा",
+   "start": 32.75,
+   "end": 33.19,
+   "type": "word"
+  },
+  {
+   "text": "हमारी",
+   "start": 33.19,
+   "end": 33.71,
+   "type": "word"
+  },
+  {
+   "text": "एंट्री",
+   "start": 33.71,
+   "end": 34.03,
+   "type": "word"
+  },
+  {
+   "text": "के",
+   "start": 34.03,
+   "end": 34.15,
+   "type": "word"
+  },
+  {
+   "text": "बिना",
+   "start": 34.15,
+   "end": 34.67,
+   "type": "word"
+  },
+  {
+   "text": "सबक",
+   "start": 34.71,
+   "end": 35.39,
+   "type": "word"
+  },
+  {
+   "text": "एंट्री",
+   "start": 35.43,
+   "end": 35.83,
+   "type": "word"
+  },
+  {
+   "text": "नहीं",
+   "start": 35.83,
+   "end": 36.03,
+   "type": "word"
+  },
+  {
+   "text": "मिली",
+   "start": 36.03,
+   "end": 36.35,
+   "type": "word"
+  },
+  {
+   "text": "तो",
+   "start": 36.35,
+   "end": 36.51,
+   "type": "word"
+  },
+  {
+   "text": "लॉस",
+   "start": 36.51,
+   "end": 36.79,
+   "type": "word"
+  },
+  {
+   "text": "भी",
+   "start": 36.79,
+   "end": 36.91,
+   "type": "word"
+  },
+  {
+   "text": "नहीं",
+   "start": 36.91,
+   "end": 37.31,
+   "type": "word"
+  },
+  {
+   "text": "मिस्ड",
+   "start": 37.35,
+   "end": 37.71,
+   "type": "word"
+  },
+  {
+   "text": "मूव",
+   "start": 37.71,
+   "end": 37.91,
+   "type": "word"
+  },
+  {
+   "text": "के",
+   "start": 37.91,
+   "end": 38.03,
+   "type": "word"
+  },
+  {
+   "text": "पीछे",
+   "start": 38.03,
+   "end": 38.31,
+   "type": "word"
+  },
+  {
+   "text": "मत",
+   "start": 38.31,
+   "end": 38.55,
+   "type": "word"
+  },
+  {
+   "text": "भागो",
+   "start": 38.55,
+   "end": 39.23,
+   "type": "word"
+  },
+  {
+   "text": "तुम",
+   "start": 39.31,
+   "end": 39.59,
+   "type": "word"
+  },
+  {
+   "text": "वेट",
+   "start": 39.59,
+   "end": 39.79,
+   "type": "word"
+  },
+  {
+   "text": "करते",
+   "start": 39.79,
+   "end": 40.19,
+   "type": "word"
+  },
+  {
+   "text": "या",
+   "start": 40.23,
+   "end": 40.43,
+   "type": "word"
+  },
+  {
+   "text": "चलती",
+   "start": 40.43,
+   "end": 40.75,
+   "type": "word"
+  },
+  {
+   "text": "कैंटिल",
+   "start": 40.75,
+   "end": 41.07,
+   "type": "word"
+  },
+  {
+   "text": "पे",
+   "start": 41.07,
+   "end": 41.15,
+   "type": "word"
+  },
+  {
+   "text": "कूद",
+   "start": 41.15,
+   "end": 41.31,
+   "type": "word"
+  },
+  {
+   "text": "जाते",
+   "start": 41.31,
+   "end": 41.79,
+   "type": "word"
+  },
+  {
+   "text": "कमेंट",
+   "start": 41.83,
+   "end": 42.23,
+   "type": "word"
+  },
+  {
+   "text": "करो",
+   "start": 42.23,
+   "end": 42.75,
+   "type": "word"
+  },
+  {
+   "text": "ऐसे",
+   "start": 42.99,
+   "end": 43.31,
+   "type": "word"
+  },
+  {
+   "text": "ही",
+   "start": 43.31,
+   "end": 43.55,
+   "type": "word"
+  },
+  {
+   "text": "एक",
+   "start": 43.55,
+   "end": 43.75,
+   "type": "word"
+  },
+  {
+   "text": "साल",
+   "start": 43.75,
+   "end": 44.03,
+   "type": "word"
+  },
+  {
+   "text": "के",
+   "start": 44.03,
+   "end": 44.15,
+   "type": "word"
+  },
+  {
+   "text": "एक",
+   "start": 44.15,
+   "end": 44.43,
+   "type": "word"
+  },
+  {
+   "text": "हज़ार",
+   "start": 44.43,
+   "end": 44.75,
+   "type": "word"
+  },
+  {
+   "text": "नौ",
+   "start": 44.75,
+   "end": 44.91,
+   "type": "word"
+  },
+  {
+   "text": "सौ",
+   "start": 44.91,
+   "end": 45.11,
+   "type": "word"
+  },
+  {
+   "text": "उन्यासी",
+   "start": 45.11,
+   "end": 45.55,
+   "type": "word"
+  },
+  {
+   "text": "बड़े",
+   "start": 45.55,
+   "end": 45.83,
+   "type": "word"
+  },
+  {
+   "text": "मूव्स",
+   "start": 45.83,
+   "end": 46.31,
+   "type": "word"
+  },
+  {
+   "text": "मैंने",
+   "start": 46.35,
+   "end": 46.63,
+   "type": "word"
+  },
+  {
+   "text": "एक",
+   "start": 46.63,
+   "end": 46.87,
+   "type": "word"
+  },
+  {
+   "text": "पीडीएफ",
+   "start": 46.87,
+   "end": 47.27,
+   "type": "word"
+  },
+  {
+   "text": "में",
+   "start": 47.27,
+   "end": 47.39,
+   "type": "word"
+  },
+  {
+   "text": "मार्क",
+   "start": 47.39,
+   "end": 47.67,
+   "type": "word"
+  },
+  {
+   "text": "रखे",
+   "start": 47.67,
+   "end": 47.91,
+   "type": "word"
+  },
+  {
+   "text": "हैं",
+   "start": 47.91,
+   "end": 48.27,
+   "type": "word"
+  },
+  {
+   "text": "हर",
+   "start": 48.27,
+   "end": 48.55,
+   "type": "word"
+  },
+  {
+   "text": "मूव",
+   "start": 48.55,
+   "end": 48.79,
+   "type": "word"
+  },
+  {
+   "text": "कहाँ",
+   "start": 48.79,
+   "end": 49.03,
+   "type": "word"
+  },
+  {
+   "text": "से",
+   "start": 49.03,
+   "end": 49.15,
+   "type": "word"
+  },
+  {
+   "text": "शुरू",
+   "start": 49.15,
+   "end": 49.39,
+   "type": "word"
+  },
+  {
+   "text": "हुआ",
+   "start": 49.39,
+   "end": 49.83,
+   "type": "word"
+  },
+  {
+   "text": "लिंक",
+   "start": 49.83,
+   "end": 50.19,
+   "type": "word"
+  },
+  {
+   "text": "बायो",
+   "start": 50.19,
+   "end": 50.47,
+   "type": "word"
+  },
+  {
+   "text": "में",
+   "start": 50.47,
+   "end": 50.67,
+   "type": "word"
+  },
+  {
+   "text": "सिर्फ",
+   "start": 50.71,
+   "end": 50.99,
+   "type": "word"
+  },
+  {
+   "text": "एक",
+   "start": 50.99,
+   "end": 51.19,
+   "type": "word"
+  },
+  {
+   "text": "सौ",
+   "start": 51.19,
+   "end": 51.31,
+   "type": "word"
+  },
+  {
+   "text": "निन्यानवें",
+   "start": 51.31,
+   "end": 51.71,
+   "type": "word"
+  },
+  {
+   "text": "रुपए",
+   "start": 51.71,
+   "end": 52.03,
+   "type": "word"
+  },
+  {
+   "text": "ये",
+   "start": 52.31,
+   "end": 52.51,
+   "type": "word"
+  },
+  {
+   "text": "सिग्नल",
+   "start": 52.51,
+   "end": 52.83,
+   "type": "word"
+  },
+  {
+   "text": "नहीं",
+   "start": 52.83,
+   "end": 53.19,
+   "type": "word"
+  },
+  {
+   "text": "सीखने",
+   "start": 53.19,
+   "end": 53.59,
+   "type": "word"
+  },
+  {
+   "text": "का",
+   "start": 53.59,
+   "end": 53.75,
+   "type": "word"
+  },
+  {
+   "text": "टूल",
+   "start": 53.75,
+   "end": 53.91,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 53.91,
+   "end": 54.19,
+   "type": "word"
+  },
+  {
+   "text": "ये",
+   "start": 54.27,
+   "end": 54.47,
+   "type": "word"
+  },
+  {
+   "text": "सिर्फ",
+   "start": 54.47,
+   "end": 54.71,
+   "type": "word"
+  },
+  {
+   "text": "एजुकेशन",
+   "start": 54.71,
+   "end": 55.19,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 55.19,
+   "end": 55.35,
+   "type": "word"
+  }
+ ]
+}
