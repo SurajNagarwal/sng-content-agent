@@ -120,6 +120,7 @@ VIEW = {}
 def view_target(nvis, marks):
     ps = [b["l"] for b in bars[:nvis]] + [b["h"] for b in bars[:nvis]]
     if "liq" in marks: ps.append(S["liq_price"])
+    if "fvg" in marks: ps += [S["fvg_lo"], S["fvg_hi"]]   # keep the FVG box inside the panel while its candles build up
     if "rr" in marks:
         risk = abs(S["stop"] - S["entry"])
         ps += [S["stop"], S["entry"] + DIRN * risk * S["rr_max"]]
