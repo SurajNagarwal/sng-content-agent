@@ -1,0 +1,192 @@
+{
+ "episode": "EP49",
+ "format": "v2 Missed Move (give-back)",
+ "title": "+1:3... PHIR SAB !WAPAS!",
+ "subtitle": "WATCH TILL THE END",
+ "tempo": 1.25,
+ "tail": 1.2,
+ "chart": {
+  "window": [
+   "2026-12-22T00:00",
+   "2026-12-22T11:45"
+  ],
+  "label": "22 Dec 2026 · BTC/USDT · 15m · Hypothetical study, not a signal",
+  "symbol": "BTC/USDT · 15m · 22 Dec 2026",
+  "tf_tag": "15 MIN TF",
+  "liq_label": "RAAT KA LOW"
+ },
+ "setup": {
+  "side": "bull",
+  "liq_t": "2026-12-22T00:45",
+  "liq_price": 44700.0,
+  "liq_tol": 0.0002,
+  "sweep_t": "2026-12-22T01:45",
+  "mss_from_t": "2026-12-22T01:15",
+  "mss_price": 44890.3,
+  "mss_t": "2026-12-22T02:30",
+  "fvg_t": "2026-12-22T02:30",
+  "fvg_lo": 44813.0,
+  "fvg_hi": 44828.1,
+  "entry": 44828.1,
+  "entry_t": "2026-12-22T03:00",
+  "stop": 44523.0,
+  "rr_max": 3
+ },
+ "scenes": [
+  {
+   "say": "बाईस December को Bitcoin पे setup ने one is to three दिया... और फिर सारा profit वापस!",
+   "caption": [
+    "22 Dec: *BTC* pe +1:3+",
+    "Phir sab !WAPAS!"
+   ],
+   "sfx": "boom"
+  },
+  {
+   "say": "रात पौने एक बजे एक low बना, चौवालीस हज़ार सात सौ। इसके नीचे stops जमा थे।",
+   "anchor": {
+    "any": [
+     "रात"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Raat 12:45: low *44,700*",
+    "Neeche *STOPS* jama"
+   ],
+   "marks": [
+    "liq"
+   ]
+  },
+  {
+   "say": "ठीक एक घंटे बाद wick नीचे गई, चौवालीस हज़ार पाँच सौ तक, और आधे घंटे में price वापस ऊपर। यही sweep था।",
+   "anchor": {
+    "any": [
+     "ठीक"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Wick *44,523* tak...",
+    "phir +WAPAS UPAR+",
+    "= *SWEEP*"
+   ],
+   "marks": [
+    "sweep"
+   ],
+   "reveal_to": "2026-12-22T02:15"
+  },
+  {
+   "say": "ढाई बजे पिछला high टूटा, यानी MSS.",
+   "anchor": {
+    "any": [
+     "ढाई"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "2:30: pichhla high +TOOTA+",
+    "= *MSS*"
+   ],
+   "marks": [
+    "mss"
+   ],
+   "reveal_to": "2026-12-22T02:30"
+  },
+  {
+   "say": "तीन बजे price FVG में वापस आया: entry. Stop, sweep के नीचे।",
+   "anchor": {
+    "any": [
+     "तीन"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "3:00: price *FVG* mein = *ENTRY*",
+    "Stop *sweep ke neeche*"
+   ],
+   "marks": [
+    "fvg"
+   ],
+   "reveal_to": "2026-12-22T03:00"
+  },
+  {
+   "say": "सुबह साढ़े आठ बजे तक one is to one, one is to two, one is to three!",
+   "anchor": {
+    "any": [
+     "सुबह"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1:1... 1:2...",
+    "Subah 8:30: +1:3!+"
+   ],
+   "marks": [
+    "rr"
+   ],
+   "reveal_to": "2026-12-22T08:30",
+   "reveal_frac": 0.9
+  },
+  {
+   "say": "लेकिन जिसने target लिखा ही नहीं था, वो रुका रहा... और ग्यारह बजे price entry के भी नीचे।",
+   "anchor": {
+    "any": [
+     "लेकिन"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Target *likha hi nahi*...",
+    "11 baje: !ENTRY KE NEECHE!"
+   ],
+   "reveal_to": "2026-12-22T11:15",
+   "reveal_frac": 0.6
+  },
+  {
+   "say": "सबक: target entry से पहले लिखो, और वहाँ पहुँचो तो plan follow करो।",
+   "anchor": {
+    "any": [
+     "सबक"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Sabak: *TARGET* entry se pehle likho",
+    "Pahuncho toh *PLAN* follow karo"
+   ]
+  },
+  {
+   "say": "तुम one is to three पे निकलते, या और रुकते? Comment करो।",
+   "anchor": {
+    "any": [
+     "तुम"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Tum *1:3* pe nikalte...",
+    "ya !RUKTE!?",
+    "Comment karo!"
+   ]
+  },
+  {
+   "say": "ऐसे ही एक साल के एक हज़ार नौ सौ उन्यासी बड़े moves, मैंने एक PDF में marked रखे हैं: हर move कहाँ से शुरू हुआ। Link bio में, सिर्फ़ एक सौ निन्यानवे रुपये। ये signal नहीं, सीखने का tool है। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "ऐसे",
+     "aise",
+     "ऐसी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1 saal ke *1,979* bade moves",
+    "Ek PDF mein *marked*",
+    "*₹199* · Link in bio",
+    "Signal nahi, *seekhne ka tool*",
+    "Yeh sirf *education* hai"
+   ],
+   "product": true
+  }
+ ]
+}

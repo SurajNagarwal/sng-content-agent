@@ -1,0 +1,177 @@
+{
+ "episode": "EP50",
+ "format": "v2 Missed Move (session timing)",
+ "title": "GOLD: LONDON KA *STOP HUNT*",
+ "subtitle": "WATCH TILL THE END",
+ "tempo": 1.25,
+ "tail": 1.2,
+ "chart": {
+  "window": [
+   "2026-12-22T11:30",
+   "2026-12-22T18:45"
+  ],
+  "label": "22 Dec 2026 · Gold (futures) · 15m · Hypothetical study, not a signal",
+  "symbol": "GOLD · 15m · 22 Dec 2026",
+  "tf_tag": "15 MIN TF",
+  "liq_label": "4 BAAR SAME HIGH"
+ },
+ "setup": {
+  "side": "bear",
+  "liq_t": "2026-12-22T13:00",
+  "liq_price": 3619.0,
+  "liq_tol": 0.0002,
+  "sweep_t": "2026-12-22T14:30",
+  "mss_from_t": "2026-12-22T14:15",
+  "mss_price": 3608.7,
+  "mss_t": "2026-12-22T14:45",
+  "fvg_t": "2026-12-22T14:45",
+  "fvg_lo": 3609.6,
+  "fvg_hi": 3610.3,
+  "entry": 3609.6,
+  "entry_t": "2026-12-22T16:45",
+  "stop": 3620.8,
+  "rr_max": 2
+ },
+ "scenes": [
+  {
+   "say": "बाईस December: Gold पे London session का stop hunt... और फिर one is to two!",
+   "caption": [
+    "22 Dec: *GOLD*",
+    "London ka !STOP HUNT!",
+    "phir +1:2+"
+   ],
+   "sfx": "boom"
+  },
+  {
+   "say": "पहले chart देखो: छत्तीस सौ उन्नीस पे चार बार same high। ऊपर stops जमा।",
+   "anchor": {
+    "any": [
+     "पहले"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "4 baar same high: *3,619*",
+    "Upar *STOPS* jama"
+   ],
+   "marks": [
+    "liq"
+   ]
+  },
+  {
+   "say": "दोपहर ढाई बजे, London खुलने के एक घंटे बाद, wick ऊपर गई और close वापस नीचे। यही sweep था।",
+   "anchor": {
+    "any": [
+     "दोपहर"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "2:30 PM: London khula...",
+    "Wick upar, close !NEECHE!",
+    "= *SWEEP*"
+   ],
+   "marks": [
+    "sweep"
+   ],
+   "reveal_to": "2026-12-22T14:30"
+  },
+  {
+   "say": "पंद्रह मिनट में पिछला low टूटा, यानी MSS, और नीचे FVG बना।",
+   "anchor": {
+    "any": [
+     "पंद्रह"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "15 min mein low !TOOTA! = *MSS*",
+    "Neeche *FVG* bana"
+   ],
+   "marks": [
+    "mss",
+    "fvg"
+   ],
+   "reveal_to": "2026-12-22T15:00"
+  },
+  {
+   "say": "पौने पाँच बजे price FVG में वापस आया: entry. Stop, sweep के ऊपर।",
+   "anchor": {
+    "any": [
+     "पौने"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "4:45 PM: price *FVG* mein = *ENTRY*",
+    "Stop *sweep ke upar*"
+   ],
+   "reveal_to": "2026-12-22T16:45"
+  },
+  {
+   "say": "शाम छह बजे one is to one, और साढ़े छह बजे one is to two!",
+   "anchor": {
+    "any": [
+     "शाम"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "6:00 PM: +1:1+",
+    "6:30 PM: +1:2!+"
+   ],
+   "marks": [
+    "rr"
+   ],
+   "reveal_to": "2026-12-22T18:30",
+   "reveal_frac": 0.9
+  },
+  {
+   "say": "सबक: London खुलने के बाद, highs और lows के पास सबसे ज़्यादा stops उठते हैं। Breakout पे कूदने से पहले, time देखो।",
+   "anchor": {
+    "any": [
+     "सबक"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Sabak: *LONDON OPEN* ke baad",
+    "Highs-lows pe *STOPS* uthte hain",
+    "Breakout se pehle *TIME* dekho"
+   ]
+  },
+  {
+   "say": "तुम्हें London session का India time पता था? Comment करो।",
+   "anchor": {
+    "any": [
+     "तुम"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "London session ka *India time*",
+    "pata tha?",
+    "Comment karo!"
+   ]
+  },
+  {
+   "say": "ऐसे ही एक साल के एक हज़ार नौ सौ उन्यासी बड़े moves, मैंने एक PDF में marked रखे हैं: हर move कहाँ से शुरू हुआ। Link bio में, सिर्फ़ एक सौ निन्यानवे रुपये। ये signal नहीं, सीखने का tool है। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "ऐसे",
+     "aise",
+     "ऐसी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1 saal ke *1,979* bade moves",
+    "Ek PDF mein *marked*",
+    "*₹199* · Link in bio",
+    "Signal nahi, *seekhne ka tool*",
+    "Yeh sirf *education* hai"
+   ],
+   "product": true
+  }
+ ]
+}

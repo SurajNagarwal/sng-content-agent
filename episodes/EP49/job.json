@@ -1,0 +1,16 @@
+{
+ "type": "reel",
+ "renderer": "v3",
+ "spec": "spec.json",
+ "bars": "bars_btcusdt_15m.csv",
+ "scenes": "spec.json",
+ "tempo": 1.25,
+ "tts": {
+  "provider": "gemini",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "lang": "hi-IN",
+  "style": "an energetic young Indian trading creator on Instagram Reels, speaking Hinglish to a friend: curious and excited at the hook, quiet suspense at 'रात', a happy lift at 'one is to three', a let-down sigh at 'लेकिन', calm and wise at 'सबक', clear emphasis on trading words like sweep, MSS, FVG, target, plan"
+ },
+ "note": "Format v2 Missed Move, look v3: BTC/USDT 15m, 22 Dec 2026 IST. Night low 44,700 (00:45); 01:30-01:45 wicks under it to 44,523, price back above by 02:15; MSS 02:30 (close 44,914.8 over the 01:15 high 44,890.3); bullish FVG 44,813.0-44,828.1, entry 03:00, stop 44,523 (305.1 risk); 1:1 04:00, 1:2 08:00, 1:3 08:30 (best 3.45R 09:30); 10:45-11:00 drop under the entry (low 44,796), 11:30 low 44,600 (stop not hit). Angle: give-back, write the target before the entry. Setup found by code from Tauric 15m bars. For 24 Dec 09:00 IST."
+}

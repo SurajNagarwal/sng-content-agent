@@ -1,0 +1,16 @@
+{
+ "type": "reel",
+ "renderer": "v3",
+ "spec": "spec.json",
+ "bars": "bars_gold_15m.csv",
+ "scenes": "spec.json",
+ "tempo": 1.25,
+ "tts": {
+  "provider": "gemini",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "lang": "hi-IN",
+  "style": "an energetic young Indian trading creator on Instagram Reels, speaking Hinglish to a friend: curious at the hook, a sharp 'gotcha' at 'stop hunt', a happy lift at 'one is to two', calm and wise at 'सबक', clear emphasis on trading words like London, sweep, MSS, FVG, time"
+ },
+ "note": "Format v2 Missed Move, look v3: Gold futures (continuous, GCG27) 15m, 22 Dec 2026 IST. Equal highs ~3,619, 4 touches (12:00 3,619.0, 12:45 3,618.8, 13:00 3,619.0, 14:15 3,618.3); 14:30 IST (London open +1 h) wick 3,620.8, close 3,612.2 (sweep); MSS 14:45 (close 3,608.5 under the 14:15 low 3,608.7); bearish FVG 3,609.6-3,610.3; entry 16:45, stop 3,620.8 (11.2 risk); 1:1 18:00, 1:2 18:30 (best 2.29R); later price rose and took the stop at 20:00 (not shown, window ends 18:45). Angle: session timing (London open stop hunt). Setup found by code from Tauric 15m bars. For 24 Dec 19:30 IST."
+}
