@@ -1,0 +1,187 @@
+{
+ "episode": "EP53",
+ "format": "v2 Missed Move (myth-buster: double bottom)",
+ "title": "DOUBLE BOTTOM !MYTH!",
+ "subtitle": "WATCH TILL THE END",
+ "tempo": 1.25,
+ "tail": 1.2,
+ "chart": {
+  "window": [
+   "2026-12-23T17:30",
+   "2026-12-23T23:30"
+  ],
+  "label": "23 Dec 2026 · Gold (futures) · 15m · Hypothetical study, not a signal",
+  "symbol": "GOLD · 15m · 23 Dec 2026",
+  "tf_tag": "15 MIN TF",
+  "liq_label": "DOUBLE BOTTOM"
+ },
+ "setup": {
+  "side": "bull",
+  "liq_t": "2026-12-23T19:30",
+  "liq_price": 3588.3,
+  "liq_tol": 0.0001,
+  "sweep_t": "2026-12-23T20:45",
+  "mss_from_t": "2026-12-23T20:00",
+  "mss_price": 3606.4,
+  "mss_t": "2026-12-23T22:30",
+  "fvg_t": "2026-12-23T22:30",
+  "fvg_lo": 3605.8,
+  "fvg_hi": 3613.0,
+  "entry": 3613.0,
+  "entry_t": "2026-12-23T22:45",
+  "stop": 3581.6,
+  "rr_max": 1
+ },
+ "scenes": [
+  {
+   "say": "तेईस December, Gold: शाम सात बजे आधे घंटे में तैंतीस dollar गिरा। फिर double bottom बना... और beginner ने buy किया।",
+   "caption": [
+    "23 Dec: *GOLD* 30 min mein !-33$!",
+    "Phir *DOUBLE BOTTOM*... BUY?"
+   ],
+   "sfx": "boom"
+  },
+  {
+   "say": "साढ़े सात बजे और साढ़े आठ बजे, दो बार same low: छत्तीस सौ अठासी।",
+   "anchor": {
+    "any": [
+     "साढ़े"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "7:30 + 8:30: *2 baar same low*",
+    "*3,588* = double bottom"
+   ],
+   "marks": [
+    "liq"
+   ]
+  },
+  {
+   "say": "Myth: double bottom मतलब strong support. तो buy करो, और stop ठीक नीचे।",
+   "anchor": {
+    "any": [
+     "myth",
+     "मिथ"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "MYTH: double bottom = !STRONG SUPPORT!",
+    "Buy + stop *theek neeche*"
+   ]
+  },
+  {
+   "say": "पौने नौ बजे wick नीचे गई, छत्तीस सौ इक्यासी तक: वो सारे stops hit. और candle वापस ऊपर बंद।",
+   "anchor": {
+    "any": [
+     "पौने"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "8:45: wick *3,581* tak",
+    "Sabke !STOPS HIT!",
+    "Close +WAPAS UPAR+"
+   ],
+   "marks": [
+    "sweep"
+   ],
+   "reveal_to": "2026-12-23T20:45"
+  },
+  {
+   "say": "रात साढ़े दस बजे पिछला high टूटा: MSS.",
+   "anchor": {
+    "any": [
+     "रात"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "10:30: pichhla high +TOOTA+",
+    "= *MSS*"
+   ],
+   "marks": [
+    "mss"
+   ],
+   "reveal_to": "2026-12-23T22:30"
+  },
+  {
+   "say": "सवा ग्यारह बजे तक gold छत्तीस सौ सत्ताईस पे: sweep के low से पैंतालीस dollar ऊपर।",
+   "anchor": {
+    "any": [
+     "सवा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "11:15 tak *3,627*",
+    "Sweep low se +45$ UPAR+"
+   ],
+   "reveal_to": "2026-12-23T23:15",
+   "reveal_frac": 0.8
+  },
+  {
+   "say": "Fact: double bottom के नीचे stops का ढेर होता है। वो liquidity है, guarantee वाला support नहीं।",
+   "anchor": {
+    "any": [
+     "fact",
+     "फैक्ट"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "FACT: neeche *STOPS* ka dher",
+    "= *LIQUIDITY*",
+    "Guarantee wala support !NAHI!"
+   ]
+  },
+  {
+   "say": "सबक: सबसे साफ़ दिखने वाला level, सबसे भीड़ वाला level होता है। पहले sweep देखो, फिर MSS.",
+   "anchor": {
+    "any": [
+     "सबक"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Sabak: sabse *SAAF* level =",
+    "sabse *BHEED* wala level",
+    "Pehle +SWEEP+, phir +MSS+"
+   ]
+  },
+  {
+   "say": "तुमने कभी double bottom पे stop hit खाया है? Comment करो।",
+   "anchor": {
+    "any": [
+     "तुमने"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Kabhi *double bottom* pe",
+    "!STOP HIT! khaya hai?",
+    "Comment karo!"
+   ]
+  },
+  {
+   "say": "ऐसे ही एक साल के एक हज़ार नौ सौ उन्यासी बड़े moves, मैंने एक PDF में marked रखे हैं: हर move कहाँ से शुरू हुआ। Link bio में, सिर्फ़ एक सौ निन्यानवे रुपये। ये signal नहीं, सीखने का tool है। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "ऐसे",
+     "aise",
+     "ऐसी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1 saal ke *1,979* bade moves",
+    "Ek PDF mein *marked*",
+    "*₹199* · Link in bio",
+    "Signal nahi, *seekhne ka tool*",
+    "Yeh sirf *education* hai"
+   ],
+   "product": true
+  }
+ ]
+}

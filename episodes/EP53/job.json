@@ -1,0 +1,16 @@
+{
+ "type": "reel",
+ "renderer": "v3",
+ "spec": "spec.json",
+ "bars": "bars_gold_15m.csv",
+ "scenes": "spec.json",
+ "tempo": 1.25,
+ "tts": {
+  "provider": "gemini",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "lang": "hi-IN",
+  "style": "An energetic young Indian trading creator on Instagram Reels, speaking Hinglish to a friend: dramatic at the hook, playful myth-busting at 'Myth', a sharp 'gotcha' at 'stops hit', a happy lift at 'पैंतालीस dollar ऊपर', calm and wise at 'सबक', clear emphasis on trading words like double bottom, sweep, MSS, liquidity"
+ },
+ "note": "Format v2 Missed Move, look v3: Gold futures (continuous, GCG27) 15m, 23 Dec 2026 IST. 19:00-19:15 drop from 3,622.4 to 3,589.5 (33 in 30 min); equal lows 19:30 3,588.3 / 20:30 3,588.5 (double bottom); 20:45 wick 3,581.6, close 3,590.8 (sweep); MSS 22:30 (close 3,612.6 over the 20:00 high 3,606.4); 23:15 high 3,626.9 (+45.3 from the sweep low). No position box (the 22:30 FVG 3,605.8-3,613.0 never filled by 09:30 IST 24 Dec, so no entry is claimed). Angle: myth-buster, double bottom = liquidity, not guaranteed support. The cause of the 19:00 drop is not claimed. Setup found by code from Tauric 15m bars. For 26 Dec 09:00 IST."
+}

@@ -1,0 +1,206 @@
+{
+ "episode": "EP51",
+ "format": "v2 Missed Move (beginner vs chart)",
+ "title": "+1:5+ MOVE... BEGINNER !TOP! PE",
+ "subtitle": "WATCH TILL THE END",
+ "tempo": 1.25,
+ "tail": 1.2,
+ "chart": {
+  "window": [
+   "2026-12-22T23:00",
+   "2026-12-23T08:00"
+  ],
+  "label": "23 Dec 2026 · BTC/USDT · 15m · Hypothetical study, not a signal",
+  "symbol": "BTC/USDT · 15m · 23 Dec 2026",
+  "tf_tag": "15 MIN TF",
+  "liq_label": "45,000 KE LOWS"
+ },
+ "setup": {
+  "side": "bull",
+  "liq_t": "2026-12-22T23:00",
+  "liq_price": 45000.0,
+  "liq_tol": 0.0011,
+  "sweep_t": "2026-12-23T00:30",
+  "mss_from_t": "2026-12-23T00:15",
+  "mss_price": 45302.6,
+  "mss_t": "2026-12-23T01:15",
+  "fvg_t": "2026-12-23T01:15",
+  "fvg_lo": 45283.5,
+  "fvg_hi": 45358.3,
+  "entry": 45358.3,
+  "entry_t": "2026-12-23T01:45",
+  "stop": 44714.9,
+  "rr_max": 5
+ },
+ "scenes": [
+  {
+   "say": "तेईस December को Bitcoin तीन घंटे में लगभग दस percent ऊपर गया। Beginner कहाँ घुसा? बिल्कुल top पे!",
+   "caption": [
+    "23 Dec: *BTC* ~10% upar, 3 ghante mein",
+    "Beginner ghusa... !TOP! pe"
+   ],
+   "sfx": "boom"
+  },
+  {
+   "say": "रात ग्यारह से बारह बजे तक, चार बार पैंतालीस हज़ार के पास low बना। नीचे stops जमा थे।",
+   "anchor": {
+    "any": [
+     "रात"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Raat 11-12: 4 baar *45,000* ke paas low",
+    "Neeche *STOPS* jama"
+   ],
+   "marks": [
+    "liq"
+   ]
+  },
+  {
+   "say": "साढ़े बारह बजे wick नीचे गई, चौवालीस हज़ार सात सौ तक, और price वापस ऊपर: sweep.",
+   "anchor": {
+    "any": [
+     "साढ़े"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "12:30: wick *44,715* tak...",
+    "close +WAPAS UPAR+",
+    "= *SWEEP*"
+   ],
+   "marks": [
+    "sweep"
+   ],
+   "reveal_to": "2026-12-23T00:45"
+  },
+  {
+   "say": "सवा एक बजे पिछला high टूटा, यानी MSS.",
+   "anchor": {
+    "any": [
+     "सवा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1:15: pichhla high +TOOTA+",
+    "= *MSS*"
+   ],
+   "marks": [
+    "mss"
+   ],
+   "reveal_to": "2026-12-23T01:15"
+  },
+  {
+   "say": "पौने दो बजे price FVG में आया: entry. Stop, sweep के नीचे।",
+   "anchor": {
+    "any": [
+     "पौने"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1:45: price *FVG* mein = *ENTRY*",
+    "Stop *sweep ke neeche*"
+   ],
+   "marks": [
+    "fvg"
+   ],
+   "reveal_to": "2026-12-23T01:45"
+  },
+  {
+   "say": "उसके बाद one is to one, two, three, four... और पौने चार बजे one is to five!",
+   "anchor": {
+    "any": [
+     "उसके"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1:1... 1:2... 1:3... 1:4...",
+    "3:45 tak +1:5!+"
+   ],
+   "marks": [
+    "rr"
+   ],
+   "reveal_to": "2026-12-23T03:45",
+   "reveal_frac": 0.9
+  },
+  {
+   "say": "अब beginner की कहानी: उसने सबसे बड़ी green candle देखी, और उनचास हज़ार के पास buy किया।",
+   "anchor": {
+    "any": [
+     "अब"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Beginner: sabse badi *green candle* dekhi",
+    "*49,000* ke paas !BUY!"
+   ]
+  },
+  {
+   "say": "सुबह आठ बजे तक price छियालीस हज़ार छह सौ पे। Beginner पाँच percent नीचे, setup अब भी one is to two ऊपर।",
+   "anchor": {
+    "any": [
+     "सुबह"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Subah 8: *46,640*",
+    "Beginner !-5%!",
+    "Setup abhi bhi +1:2 upar+"
+   ],
+   "reveal_to": "2026-12-23T08:00",
+   "reveal_frac": 0.7
+  },
+  {
+   "say": "सबक: move liquidity से शुरू होता है, बड़ी candle से नहीं। Late entry, किसी और का exit है।",
+   "anchor": {
+    "any": [
+     "सबक"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Sabak: move *LIQUIDITY* se shuru hota hai",
+    "Badi candle se !NAHI!"
+   ]
+  },
+  {
+   "say": "तुम कहाँ घुसते: sweep पे, या बड़ी candle पे? Comment करो।",
+   "anchor": {
+    "any": [
+     "तुम"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Tum kahan ghuste:",
+    "*SWEEP* pe ya !BADI CANDLE! pe?",
+    "Comment karo!"
+   ]
+  },
+  {
+   "say": "ऐसे ही एक साल के एक हज़ार नौ सौ उन्यासी बड़े moves, मैंने एक PDF में marked रखे हैं: हर move कहाँ से शुरू हुआ। Link bio में, सिर्फ़ एक सौ निन्यानवे रुपये। ये signal नहीं, सीखने का tool है। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "ऐसे",
+     "aise",
+     "ऐसी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1 saal ke *1,979* bade moves",
+    "Ek PDF mein *marked*",
+    "*₹199* · Link in bio",
+    "Signal nahi, *seekhne ka tool*",
+    "Yeh sirf *education* hai"
+   ],
+   "product": true
+  }
+ ]
+}

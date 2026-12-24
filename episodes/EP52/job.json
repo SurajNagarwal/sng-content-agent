@@ -1,0 +1,16 @@
+{
+ "type": "reel",
+ "renderer": "v3",
+ "spec": "spec.json",
+ "bars": "bars_ethusdt_15m.csv",
+ "scenes": "spec.json",
+ "tempo": 1.25,
+ "tts": {
+  "provider": "gemini",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "lang": "hi-IN",
+  "style": "An energetic young Indian trading creator on Instagram Reels, speaking Hinglish to a friend: puzzled and curious at the hook, a 'wait, what?' surprise at 'सिर्फ़ सोलह cent', a let-down sigh at 'stop hit', calm and wise at 'सबक', clear emphasis on trading words like sweep, MSS, FVG, journal, risk"
+ },
+ "note": "Format v2 Missed Move, look v3: ETH/USDT 15m, 23 Dec 2026 IST. Equal lows 08:45 1,514.91 / 09:00 1,515.40; 09:45 wick 1,514.75 (only 0.16 under), close 1,523.52 (sweep); MSS 10:00 (close 1,527.18 over the 08:45 high 1,525.20); bullish FVG 1,519.82-1,522.94; entry 10:30 (low 1,520.01), stop 1,514.75 (8.19 risk); best 0.79R (12:45 high 1,529.38), 1:1 (1,531.13) never reached; stop hit 15:30 (low 1,512.61). Honest miss. Angle: a shallow (16-cent) sweep, rules checklist is not enough, judge sweep quality and keep risk small. Setup found by code from Tauric 15m bars. For 25 Dec 19:30 IST."
+}

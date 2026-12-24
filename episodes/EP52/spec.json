@@ -1,0 +1,192 @@
+{
+ "episode": "EP52",
+ "format": "v2 Missed Move (honest miss: shallow sweep)",
+ "title": "SIRF 16 CENT KA *SWEEP*... !STOP!",
+ "subtitle": "WATCH TILL THE END",
+ "tempo": 1.25,
+ "tail": 1.2,
+ "chart": {
+  "window": [
+   "2026-12-23T07:30",
+   "2026-12-23T16:00"
+  ],
+  "label": "23 Dec 2026 · ETH/USDT · 15m · Hypothetical study, not a signal",
+  "symbol": "ETH/USDT · 15m · 23 Dec 2026",
+  "tf_tag": "15 MIN TF",
+  "liq_label": "2 BAAR SAME LOW"
+ },
+ "setup": {
+  "side": "bull",
+  "liq_t": "2026-12-23T08:45",
+  "liq_price": 1514.91,
+  "liq_tol": 0.0004,
+  "sweep_t": "2026-12-23T09:45",
+  "mss_from_t": "2026-12-23T08:45",
+  "mss_price": 1525.2,
+  "mss_t": "2026-12-23T10:00",
+  "fvg_t": "2026-12-23T09:45",
+  "fvg_lo": 1519.82,
+  "fvg_hi": 1522.94,
+  "entry": 1522.94,
+  "entry_t": "2026-12-23T10:30",
+  "stop": 1514.75,
+  "rr_max": 1,
+  "stop_hit_t": "2026-12-23T15:30"
+ },
+ "scenes": [
+  {
+   "say": "तेईस December को Ethereum पे setup के सारे rules check... फिर भी stop hit. गलती कहाँ थी?",
+   "caption": [
+    "23 Dec: *ETH* pe sab rules +CHECK+",
+    "Phir bhi !STOP HIT!"
+   ],
+   "sfx": "boom"
+  },
+  {
+   "say": "सुबह पौने नौ और नौ बजे, दो बार same low, पंद्रह सौ पंद्रह के पास।",
+   "anchor": {
+    "any": [
+     "सुबह"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Subah 8:45 + 9:00: *2 baar same low*",
+    "*1,515* ke paas"
+   ],
+   "marks": [
+    "liq"
+   ]
+  },
+  {
+   "say": "ठीक पौने दस बजे wick नीचे गई... पर सिर्फ़ सोलह cent!",
+   "anchor": {
+    "any": [
+     "ठीक"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "9:45: wick neeche = *SWEEP*?",
+    "Sirf !16 CENT!"
+   ],
+   "marks": [
+    "sweep"
+   ],
+   "reveal_to": "2026-12-23T09:45"
+  },
+  {
+   "say": "इसके बाद दस बजे पिछला high टूटा: MSS.",
+   "anchor": {
+    "any": [
+     "इसके"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "10:00: pichhla high +TOOTA+",
+    "= *MSS*"
+   ],
+   "marks": [
+    "mss"
+   ],
+   "reveal_to": "2026-12-23T10:00"
+  },
+  {
+   "say": "साढ़े दस बजे price FVG में आया: entry. Stop, sweep के नीचे।",
+   "anchor": {
+    "any": [
+     "साढ़े"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "10:30: price *FVG* mein = *ENTRY*",
+    "Stop *sweep ke neeche*"
+   ],
+   "marks": [
+    "fvg"
+   ],
+   "reveal_to": "2026-12-23T10:30"
+  },
+  {
+   "say": "पाँच घंटे price ऊपर नीचे होता रहा, one is to one तक भी नहीं पहुँचा... और साढ़े तीन बजे stop hit.",
+   "anchor": {
+    "any": [
+     "पाँच"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "5 ghante: *1:1* bhi nahi...",
+    "3:30: !STOP HIT!"
+   ],
+   "marks": [
+    "rr"
+   ],
+   "reveal_to": "2026-12-23T15:30",
+   "reveal_frac": 0.85
+  },
+  {
+   "say": "Warning sign: sweep सिर्फ़ सोलह cent का था। गहरा sweep नहीं, बस low को छुआ।",
+   "anchor": {
+    "any": [
+     "warning",
+     "वार्निंग"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Warning: sweep sirf *16 cent* ka",
+    "Gehra nahi, bas !CHHUA!"
+   ]
+  },
+  {
+   "say": "सबक: rules की list काफ़ी नहीं। Sweep कितना साफ़ है, ये भी journal में लिखो, और risk हमेशा छोटा रखो।",
+   "anchor": {
+    "any": [
+     "सबक"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Sabak: sirf *rules ki list* kaafi nahi",
+    "Sweep kitna *SAAF* hai, journal mein likho",
+    "Risk hamesha +CHHOTA+"
+   ]
+  },
+  {
+   "say": "तुम्हारे हिसाब से, सोलह cent वाला sweep, sweep है या नहीं? Comment करो।",
+   "anchor": {
+    "any": [
+     "तुम्हारे"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "16 cent wala sweep...",
+    "*SWEEP* hai ya !NAHI!?",
+    "Comment karo!"
+   ]
+  },
+  {
+   "say": "ऐसे ही एक साल के एक हज़ार नौ सौ उन्यासी बड़े moves, मैंने एक PDF में marked रखे हैं: हर move कहाँ से शुरू हुआ। Link bio में, सिर्फ़ एक सौ निन्यानवे रुपये। ये signal नहीं, सीखने का tool है। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "ऐसे",
+     "aise",
+     "ऐसी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1 saal ke *1,979* bade moves",
+    "Ek PDF mein *marked*",
+    "*₹199* · Link in bio",
+    "Signal nahi, *seekhne ka tool*",
+    "Yeh sirf *education* hai"
+   ],
+   "product": true
+  }
+ ]
+}
