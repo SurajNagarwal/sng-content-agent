@@ -113,9 +113,9 @@
    "say": "उसके बाद one is to one, two, three, four... और पौने चार बजे one is to five!",
    "anchor": {
     "any": [
-     "उसके"
+     "टू"
     ],
-    "nth": 1
+    "nth": 2
    },
    "caption": [
     "1:1... 1:2... 1:3... 1:4...",
@@ -131,7 +131,7 @@
    "say": "अब beginner की कहानी: उसने सबसे बड़ी green candle देखी, और उनचास हज़ार के पास buy किया।",
    "anchor": {
     "any": [
-     "अब"
+     "कहानी"
     ],
     "nth": 1
    },

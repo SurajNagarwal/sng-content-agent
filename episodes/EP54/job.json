@@ -12,5 +12,6 @@
   "lang": "hi-IN",
   "style": "An energetic young Indian trading creator on Instagram Reels, speaking Hinglish to a friend: intriguing at the hook, steady at 'सुबह', a surprised 'just one dollar?' at 'सिर्फ़ एक dollar', a let-down sigh at 'stop hit', calm and wise at 'सबक', clear emphasis on trading words like sweep, MSS, FVG, confirmation"
  },
- "note": "Format v2 Missed Move, look v3: BTC/USDT 15m, 23 Dec 2026 IST. Morning low 08:00 46,640.6; 15:00 wick 46,490.0, close 46,998.4 (sweep); MSS 17:45 (close 47,360.6 over the 14:30 high 47,359.5, by 1.1 only); bullish FVG 47,171.3-47,287.4; entry 18:00 (low 47,276.2), stop 46,490 (797.4 risk); best 0.14R (18:15 high 47,400.1); stop hit 20:00 (low 46,244.5). Honest miss. Angle: weak MSS ($1 close-through) = weak confirmation. Setup found by code from Tauric 15m bars. For 26 Dec 19:30 IST."
+ "note": "Format v2 Missed Move, look v3: BTC/USDT 15m, 23 Dec 2026 IST. Morning low 08:00 46,640.6; 15:00 wick 46,490.0, close 46,998.4 (sweep); MSS 17:45 (close 47,360.6 over the 14:30 high 47,359.5, by 1.1 only); bullish FVG 47,171.3-47,287.4; entry 18:00 (low 47,276.2), stop 46,490 (797.4 risk); best 0.14R (18:15 high 47,400.1); stop hit 20:00 (low 46,244.5). Honest miss. Angle: weak MSS ($1 close-through) = weak confirmation. Setup found by code from Tauric 15m bars. For 26 Dec 19:30 IST.",
+ "force": true
 }
