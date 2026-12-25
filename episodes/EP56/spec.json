@@ -1,0 +1,160 @@
+{
+ "episode": "EP56",
+ "format": "v2 Missed Move (timeframe comparison: 15m breakout = 1h sweep)",
+ "title": "15M *BREAKOUT* = 1H !SWEEP!",
+ "subtitle": "WATCH TILL THE END",
+ "tempo": 1.25,
+ "tail": 1.2,
+ "chart": {
+  "window": [
+   "2026-12-23T00:30",
+   "2026-12-25T02:30"
+  ],
+  "label": "24 Dec 2026 · ETH/USDT · 1h · Hypothetical study, not a signal",
+  "symbol": "ETH/USDT · 1h · 23-25 Dec 2026",
+  "tf_tag": "1 HOUR TF",
+  "liq_label": "23 DEC HIGH"
+ },
+ "setup": {
+  "side": "bear",
+  "liq_t": "2026-12-23T03:30",
+  "liq_price": 1581.7,
+  "liq_tol": 0.0003,
+  "sweep_t": "2026-12-24T20:30",
+  "mss_from_t": "2026-12-24T16:30",
+  "mss_price": 1557.33,
+  "mss_t": "2026-12-24T23:30",
+  "fvg_t": "2026-12-24T23:30",
+  "fvg_lo": 1543.06,
+  "fvg_hi": 1564.08,
+  "entry": 1543.06,
+  "entry_t": "2026-12-25T01:30",
+  "stop": 1595.22,
+  "rr_max": 1
+ },
+ "scenes": [
+  {
+   "say": "चौबीस December, रात साढ़े आठ बजे: Ethereum ने तेईस December का high तोड़ा, और fifteen minute candle ने ऊपर close किया। Breakout? One hour chart कुछ और बोल रहा था।",
+   "caption": [
+    "24 Dec: *ETH* ne 23 Dec ka high toda",
+    "15m close upar = +BREAKOUT?+",
+    "1h chart: !KUCH AUR!"
+   ],
+   "sfx": "boom"
+  },
+  {
+   "say": "पिछले दिन का high: पंद्रह सौ इक्यासी। ऊपर stops.",
+   "anchor": {
+    "any": [
+     "पिछले"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "23 Dec ka high: *1,581.7*",
+    "Upar *STOPS*"
+   ],
+   "marks": [
+    "liq"
+   ]
+  },
+  {
+   "say": "लेकिन one hour candle देखो: wick पंद्रह सौ पंचानवे तक, और close वापस नीचे, पंद्रह सौ अठहत्तर। ये breakout नहीं, sweep था।",
+   "anchor": {
+    "any": [
+     "लेकिन"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1h candle: wick *1,595* tak",
+    "close !WAPAS NEECHE! 1,577.9",
+    "Breakout nahi, *SWEEP*"
+   ],
+   "marks": [
+    "sweep"
+   ],
+   "reveal_to": "2026-12-24T20:30"
+  },
+  {
+   "say": "फिर साढ़े ग्यारह बजे वाली candle ने नीचे के lows तोड़े, पंद्रह सौ सत्तावन। MSS.",
+   "anchor": {
+    "any": [
+     "फिर"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "11:30 candle: lows *1,557* toote",
+    "= *MSS*"
+   ],
+   "marks": [
+    "mss"
+   ],
+   "reveal_to": "2026-12-24T23:30"
+  },
+  {
+   "say": "नतीजा: पच्चीस December रात डेढ़ बजे तक, Ethereum पंद्रह सौ सत्ताईस पे। Top से अड़सठ dollar नीचे।",
+   "anchor": {
+    "any": [
+     "नतीजा",
+     "नतीज"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "25 Dec 1:30: *1,527* tak",
+    "Top se !68 DOLLAR! neeche"
+   ],
+   "reveal_to": "2026-12-25T01:30",
+   "reveal_frac": 0.8
+  },
+  {
+   "say": "सबक: breakout को बड़े timeframe के close से check करो। Wick नहीं, close देखो।",
+   "anchor": {
+    "any": [
+     "सबक"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Sabak: breakout ko *BADE TF*",
+    "ke close se check karo",
+    "Wick nahi, +CLOSE+ dekho"
+   ]
+  },
+  {
+   "say": "तुम breakout पे कौन सा timeframe देखते हो? Comment करो।",
+   "anchor": {
+    "any": [
+     "तुम"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Tum breakout pe",
+    "*kaunsa TF* dekhte ho?",
+    "Comment karo!"
+   ]
+  },
+  {
+   "say": "ऐसे ही एक साल के एक हज़ार नौ सौ उन्यासी बड़े moves, मैंने एक PDF में marked रखे हैं: हर move कहाँ से शुरू हुआ। Link bio में, सिर्फ़ एक सौ निन्यानवे रुपये। ये signal नहीं, सीखने का tool है। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "ऐसे",
+     "aise",
+     "ऐसी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1 saal ke *1,979* bade moves",
+    "Ek PDF mein *marked*",
+    "*₹199* · Link in bio",
+    "Signal nahi, *seekhne ka tool*",
+    "Yeh sirf *education* hai"
+   ],
+   "product": true
+  }
+ ]
+}

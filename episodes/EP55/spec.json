@@ -1,0 +1,177 @@
+{
+ "episode": "EP55",
+ "format": "v2 Missed Move (rule kept me out: late MSS)",
+ "title": "RULE BOLA !NO TRADE!",
+ "subtitle": "WATCH TILL THE END",
+ "tempo": 1.25,
+ "tail": 1.2,
+ "chart": {
+  "window": [
+   "2026-12-23T23:00",
+   "2026-12-24T21:00"
+  ],
+  "label": "24 Dec 2026 · BTC/USDT · 15m · Hypothetical study, not a signal",
+  "symbol": "BTC/USDT · 15m · 24 Dec 2026",
+  "tf_tag": "15 MIN TF",
+  "liq_label": "RAAT KA LOW"
+ },
+ "setup": {
+  "side": "bull",
+  "liq_t": "2026-12-24T00:45",
+  "liq_price": 46683.5,
+  "liq_tol": 0.0002,
+  "sweep_t": "2026-12-24T03:00",
+  "mss_from_t": "2026-12-24T02:15",
+  "mss_price": 47243.4,
+  "mss_t": "2026-12-24T10:45",
+  "fvg_t": "2026-12-24T10:45",
+  "fvg_lo": 47213.1,
+  "fvg_hi": 47326.1,
+  "entry": 47326.1,
+  "entry_t": "2026-12-24T11:00",
+  "stop": 46658.2,
+  "rr_max": 1
+ },
+ "scenes": [
+  {
+   "say": "चौबीस December, Bitcoin पे sweep हुआ... पर मेरे rule ने कहा: trade नहीं। फिर Bitcoin तीन हज़ार dollar ऊपर गया।",
+   "caption": [
+    "24 Dec: *BTC* pe sweep mila...",
+    "Rule bola: !NO TRADE!",
+    "Phir +3,000 DOLLAR+ upar"
+   ],
+   "sfx": "boom"
+  },
+  {
+   "say": "रात पौने एक बजे का low: छियालीस हज़ार छह सौ चौरासी। नीचे stops.",
+   "anchor": {
+    "any": [
+     "रात"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Raat 12:45 ka low: *46,684*",
+    "Neeche *STOPS*"
+   ],
+   "marks": [
+    "liq"
+   ]
+  },
+  {
+   "say": "सुबह तीन बजे wick नीचे गई, छियालीस हज़ार छह सौ अट्ठावन तक, close वापस ऊपर। Sweep.",
+   "anchor": {
+    "any": [
+     "सुबह"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "3:00: wick *46,658* tak",
+    "close +WAPAS UPAR+ = *SWEEP*"
+   ],
+   "marks": [
+    "sweep"
+   ],
+   "reveal_to": "2026-12-24T03:00"
+  },
+  {
+   "say": "बारह candles का rule: पिछला high, सैंतालीस हज़ार दो सौ तैंतालीस, टूटना चाहिए। छह बजे तक? नहीं टूटा।",
+   "anchor": {
+    "any": [
+     "बारह"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Rule: *12 candles* ke andar",
+    "high *47,243* toote",
+    "6 baje tak? !NAHI TOOTA!"
+   ],
+   "reveal_to": "2026-12-24T06:00"
+  },
+  {
+   "say": "आख़िर पौने ग्यारह बजे high टूटा: आठ घंटे बाद, इकतीस candles में। Rule के हिसाब से, ये setup नहीं।",
+   "anchor": {
+    "any": [
+     "आख़िर",
+     "आखिर",
+     "आख़ि",
+     "आखि"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "10:45: high toota... *8 GHANTE* baad",
+    "31 candles = !SETUP NAHI!"
+   ],
+   "marks": [
+    "mss"
+   ],
+   "reveal_to": "2026-12-24T10:45"
+  },
+  {
+   "say": "नतीजा? रात पौने नौ बजे Bitcoin उनचास हज़ार आठ सौ पच्चीस पे। Sweep से तीन हज़ार dollar ऊपर।",
+   "anchor": {
+    "any": [
+     "नतीजा",
+     "नतीज"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Raat 8:45: *49,825* tak",
+    "Sweep se +3,000 DOLLAR+ upar"
+   ],
+   "reveal_to": "2026-12-24T20:45",
+   "reveal_frac": 0.8
+  },
+  {
+   "say": "सबक: rule ने ये move miss कराया, और ये ठीक है। एक move देखकर rule मत बदलो।",
+   "anchor": {
+    "any": [
+     "सबक"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Sabak: rule ne move *MISS* karaya",
+    "Aur yeh +THEEK HAI+",
+    "Ek move dekh ke !RULE MAT BADLO!"
+   ]
+  },
+  {
+   "say": "तुम आठ घंटे बाद वाले MSS पे entry लेते? Comment करो।",
+   "anchor": {
+    "any": [
+     "तुम"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Tum *8 ghante* baad wale",
+    "MSS pe entry lete?",
+    "Comment karo!"
+   ]
+  },
+  {
+   "say": "ऐसे ही एक साल के एक हज़ार नौ सौ उन्यासी बड़े moves, मैंने एक PDF में marked रखे हैं: हर move कहाँ से शुरू हुआ। Link bio में, सिर्फ़ एक सौ निन्यानवे रुपये। ये signal नहीं, सीखने का tool है। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "ऐसे",
+     "aise",
+     "ऐसी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1 saal ke *1,979* bade moves",
+    "Ek PDF mein *marked*",
+    "*₹199* · Link in bio",
+    "Signal nahi, *seekhne ka tool*",
+    "Yeh sirf *education* hai"
+   ],
+   "product": true
+  }
+ ]
+}

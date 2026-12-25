@@ -1,0 +1,16 @@
+{
+ "type": "reel",
+ "renderer": "v3",
+ "spec": "spec.json",
+ "bars": "bars_ethusdt_1h.csv",
+ "scenes": "spec.json",
+ "tempo": 1.25,
+ "tts": {
+  "provider": "gemini",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "lang": "hi-IN",
+  "style": "An energetic young Indian trading creator on Instagram Reels, speaking Hinglish to a friend: excited at the hook 'breakout?', mysterious at 'कुछ और', a reveal at 'लेकिन', firm at 'MSS', surprised at 'नतीजा', calm and wise at 'सबक', clear emphasis on trading words like breakout, sweep, timeframe, close"
+ },
+ "note": "Format v2 Missed Move, look v3, timeframe comparison: ETH/USDT, 24 Dec 2026 IST. 23 Dec high 1,581.70 (1h bar 03:30 IST). 24 Dec 20:30 IST 15m candle high 1,595.22, close 1,594.82 (above: looked like a breakout); the 1h candle 20:30-21:30 high 1,595.22, close 1,577.93 (back below = sweep). Lows 16:30-19:30 at 1,557.33 / 1,557.83 / 1,558.60; the 23:30 1h candle closed 1,542.71 below them (MSS). Low 1,527.00 on 25 Dec 01:30 IST (68.22 under the top). No entry or R claim in this video. Tauric 1h + 15m bars. For 27 Dec 19:30 IST."
+}

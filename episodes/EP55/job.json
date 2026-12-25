@@ -1,0 +1,16 @@
+{
+ "type": "reel",
+ "renderer": "v3",
+ "spec": "spec.json",
+ "bars": "bars_btcusdt_15m.csv",
+ "scenes": "spec.json",
+ "tempo": 1.25,
+ "tts": {
+  "provider": "gemini",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "lang": "hi-IN",
+  "style": "An energetic young Indian trading creator on Instagram Reels, speaking Hinglish to a friend: intriguing at the hook, steady at 'रात', counting at 'बारह candles', a disappointed 'nahi toota', surprised at 'नतीजा', calm and wise at 'सबक', clear emphasis on trading words like sweep, MSS, rule"
+ },
+ "note": "Format v2 Missed Move, look v3: BTC/USDT 15m, 24 Dec 2026 IST. Night low 00:45 46,683.5; 03:00 wick 46,658.2, close 46,803.8 (sweep); last swing high 02:15 47,243.4; 12-candle MSS window to 06:00: max high 47,193 (no MSS); first close above 47,243.4 at 10:45 (47,379.2), 31 candles after the sweep = setup not valid under the rule; no low under the sweep after it; high 49,825 at 20:45 (+3,167 from the sweep low). Angle: the rule kept me out of a big move, and that is fine (rule vs one move). Setup checked by code from Tauric 15m bars. For 27 Dec 09:00 IST."
+}
