@@ -1,0 +1,16 @@
+{
+ "type": "reel",
+ "renderer": "v4",
+ "spec": "spec.json",
+ "bars": "bars_btcusdt_15m.csv",
+ "scenes": "spec.json",
+ "tempo": 1.2,
+ "tts": {
+  "provider": "gemini",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "lang": "hi-IN",
+  "speakers": {"M": {"name": "Mentor", "voice": "Puck"}, "S": {"name": "Student", "voice": "Leda"}}
+ },
+ "note": "Look v4 TEST (owner's reference Reel, 26 Dec 2026): Trading Class mentor + student dialogue, cream editorial card, real chart, 4-check checklist. Same chart and facts as EP57 (BTC/USDT 15m, 25 Dec 2026 IST: 24 Dec high 49,850 swept 13:15 to 50,060, no close under 49,400 in 12 candles, beginner short stopped 15:00 at 50,200, high 50,600 at 16:00). Test only: not scheduled."
+}

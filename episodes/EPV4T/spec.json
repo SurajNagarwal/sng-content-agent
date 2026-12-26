@@ -1,0 +1,320 @@
+{
+ "episode": "EPV4T",
+ "format": "look v4 Trading Class test (mentor + student), from EP57 chart",
+ "title": "Sell se pehle",
+ "title_accent": "4 check",
+ "kicker": "BTC · 15 MIN",
+ "tempo": 1.2,
+ "tail": 1.6,
+ "chart": {
+  "window": [
+   "2026-12-25T07:30",
+   "2026-12-25T17:30"
+  ],
+  "label": "25 Dec 2026 · BTC/USDT · 15m · Hypothetical study, not a signal",
+  "liq_label": "24 Dec high"
+ },
+ "setup": {
+  "side": "bear",
+  "liq_t": "2026-12-24T22:15",
+  "liq_price": 49850.0,
+  "liq_tol": 0.0002,
+  "sweep_t": "2026-12-25T13:15",
+  "mss_from_t": "2026-12-25T12:45",
+  "mss_price": 49400.0,
+  "fvg_t": "2026-12-25T13:30",
+  "fvg_lo": 49789.0,
+  "fvg_hi": 49800.0,
+  "entry": 49789.4,
+  "entry_t": "2026-12-25T13:30",
+  "stop": 50060.0,
+  "rr_max": 1,
+  "stop_hit_t": "2026-12-25T15:00",
+  "mss_ok": false,
+  "mss_window": 12
+ },
+ "checks": [
+  {
+   "name": "Liquidity",
+   "sub": "stops kahan hain",
+   "icon": "liq"
+  },
+  {
+   "name": "Sweep",
+   "sub": "wick upar, close andar",
+   "icon": "sweep"
+  },
+  {
+   "name": "MSS",
+   "sub": "12 candle mein low toote",
+   "icon": "mss"
+  },
+  {
+   "name": "Entry",
+   "sub": "FVG pe, stop wick ke upar",
+   "icon": "rr"
+  }
+ ],
+ "verdict": {
+  "text": "MSS nahi = trade nahi",
+  "tone": "red"
+ },
+ "summary_title": "Aapki checklist",
+ "product": {
+  "kicker": "LINK IN BIO",
+  "name": "MOVE FINDER",
+  "line1": "1 saal ki Gold research",
+  "line2": "Research, not a signal",
+  "price": "₹199"
+ },
+ "scenes": [
+  {
+   "who": "S",
+   "say": "पच्चीस December को Bitcoin पचास हज़ार के ऊपर गया। मैं तो वहाँ sell करने वाला था!",
+   "caption": [
+    "25 Dec: BTC *50,000* ke upar",
+    "main toh *sell* karne wala tha!"
+   ],
+   "step": 0,
+   "card": "Kya hua tha?",
+   "ask": "ye kya?",
+   "ask_at": [
+    640,
+    600
+   ],
+   "sfx": "pop"
+  },
+  {
+   "who": "M",
+   "say": "Sell से पहले चार check. पहला: liquidity. चौबीस December का high, उनचास हज़ार आठ सौ पचास। ऊपर stops हैं।",
+   "anchor": {
+    "any": [
+     "Sell",
+     "सेल"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "sell se pehle *4 check*",
+    "pehla: *liquidity*",
+    "24 Dec high *49,850*, upar stops"
+   ],
+   "step": 0,
+   "card": "Liquidity",
+   "marks": [
+    "liq"
+   ],
+   "check": [
+    0,
+    "ok",
+    2.5
+   ]
+  },
+  {
+   "who": "S",
+   "say": "और फिर wick ऊपर गई, पचास हज़ार साठ तक!",
+   "anchor": {
+    "any": [
+     "और",
+     "aur"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "phir wick *50,060* tak!"
+   ],
+   "step": 1,
+   "card": "Sweep",
+   "marks": [
+    "sweep"
+   ],
+   "reveal_to": "2026-12-25T13:15"
+  },
+  {
+   "who": "M",
+   "say": "हाँ, और close वापस नीचे। यही sweep है। दूसरा check भी हो गया।",
+   "anchor": {
+    "any": [
+     "हाँ",
+     "हां",
+     "haan"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "close *wapas neeche*",
+    "yahi *sweep* hai"
+   ],
+   "check": [
+    1,
+    "ok",
+    1.2
+   ]
+  },
+  {
+   "who": "S",
+   "say": "तो अब sell?",
+   "anchor": {
+    "any": [
+     "तो",
+     "to"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "toh ab *sell?*"
+   ],
+   "note": "Abhi sell?",
+   "note_at": [
+    330,
+    650
+   ]
+  },
+  {
+   "who": "M",
+   "say": "अभी नहीं! तीसरा check: MSS. बारह candles में पिछला low, उनचास हज़ार चार सौ, टूटना चाहिए।",
+   "anchor": {
+    "any": [
+     "अभी",
+     "abhi"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "*abhi nahi!*",
+    "teesra: *MSS*",
+    "12 candle mein low *49,400* toote"
+   ],
+   "step": 2,
+   "card": "MSS",
+   "marks": [
+    "mss"
+   ],
+   "stamp": "ABHI NAHI",
+   "stamp_at": [
+    350,
+    690
+   ],
+   "sfx": "stamp"
+  },
+  {
+   "who": "S",
+   "say": "पर मैंने sell ले लिया। Stop, wick के ऊपर।",
+   "anchor": {
+    "any": [
+     "पर",
+     "par"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "par maine *sell* le liya",
+    "stop *wick ke upar*"
+   ],
+   "step": 3,
+   "card": "Beginner ka sell",
+   "marks": [
+    "rr"
+   ]
+  },
+  {
+   "who": "M",
+   "say": "तीन बजे price पचास हज़ार दो सौ: stop hit.",
+   "anchor": {
+    "any": [
+     "तीन"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "3 baje *50,200*",
+    "*stop hit*"
+   ],
+   "reveal_to": "2026-12-25T15:00",
+   "check": [
+    3,
+    "fail",
+    1.4
+   ]
+  },
+  {
+   "who": "M",
+   "say": "और low? नहीं टूटा। चार बजे Bitcoin पचास हज़ार छह सौ पे। Sweep नहीं, breakout था।",
+   "anchor": {
+    "any": [
+     "low",
+     "लो"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "low? *nahi toota*",
+    "4 baje *50,600*",
+    "sweep nahi, *breakout* tha"
+   ],
+   "step": 2,
+   "card": "MSS",
+   "reveal_to": "2026-12-25T16:15",
+   "reveal_frac": 0.7,
+   "marks": [
+    "mss_fail"
+   ],
+   "check": [
+    2,
+    "fail",
+    1.0
+   ]
+  },
+  {
+   "who": "S",
+   "say": "मतलब sweep अकेला काफ़ी नहीं?",
+   "anchor": {
+    "any": [
+     "मतलब"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "matlab *sweep akela* kaafi nahi?"
+   ]
+  },
+  {
+   "who": "M",
+   "say": "बिल्कुल। Sweep और MSS, दोनों चाहिए। ये checklist save करो। तुम MSS का wait करते हो? Comment करो।",
+   "anchor": {
+    "any": [
+     "बिल्कुल",
+     "बिलकुल"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "*sweep + MSS*, dono chahiye",
+    "checklist *save* karo",
+    "tum MSS ka *wait* karte ho?",
+    "*comment* karo"
+   ],
+   "summary": true
+  },
+  {
+   "who": "M",
+   "say": "ऐसे ही एक साल के एक हज़ार नौ सौ उन्यासी बड़े moves, मैंने एक PDF में marked रखे हैं: हर move कहाँ से शुरू हुआ। Link bio में, सिर्फ़ एक सौ निन्यानवे रुपये। ये signal नहीं, सीखने का tool है। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "ऐसे",
+     "aise",
+     "ऐसी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1 saal ke *1,979* bade moves",
+    "ek PDF mein *marked*",
+    "*₹199* · link in bio",
+    "signal nahi, *seekhne ka tool*",
+    "yeh sirf *education* hai"
+   ],
+   "product": true
+  }
+ ]
+}

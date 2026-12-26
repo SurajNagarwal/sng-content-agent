@@ -17,6 +17,7 @@ The agent reads this file first, every run. It decides what to make, for whom, i
 - **Goal:** trust and education, measured by saves, shares and follows. No selling.
 
 ## 1a. CURRENT FORMAT (owner, 20 Dec 2026): read business/format-v2.md top notes FIRST; they override everything older here
+- **From 26 Dec 2026: look v4 "Trading Class"** (`renderer: "v4"`, mentor + student checklist lesson on a cream editorial card, real chart; spec in `format-v2.md` top note). Every new video uses it; v3 below is history.
 - Every day: **2 Missed Move videos** (09:00 and 19:30 IST) in **look v3** (`renderer: "v3"`, the owner's 9 reference Reels). **No emoji anywhere.** Voice Gemini Puck.
 - Old basics topics in the Publishing Calendar are NOT produced (rows are marked "Replaced"); carousels stopped; the ElevenLabs/Azure notes below are history.
 - Failed approved posts are retried at 12:00 and 14:00 IST (scheduled task "SNG failed-post retry").

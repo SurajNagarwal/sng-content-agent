@@ -131,7 +131,8 @@ def azure_align(audio_path, lang="hi-IN"):
     return sorted(words, key=lambda x: x[1])
 
 
-PREFIX_HINTS = ("say", "this", "fast", "energetic", "excited", "young", "hinglish", "reels", "creator", "talking", "friend",
+PREFIX_HINTS = ("tts", "following", "conversation", "between", "mentor", "student", "कन्वर्सेशन", "मेंटोर", "मेंटर", "स्टूडेंट",
+                "say", "this", "fast", "energetic", "excited", "young", "hinglish", "reels", "creator", "talking", "friend",
                 "से", "दिस", "फास्ट", "एनर्जेटिक", "एक्साइटेड", "यंग", "हिंगलिश", "इंग्लिश", "रील्स", "क्रिएटर", "टॉकिंग", "फ्रेंड", "लाइक", "एंड", "सी", "एन", "टू")
 
 
@@ -169,8 +170,15 @@ def gemini(parts, out_mp3, cfg):
                              "conversationally to a friend: fast, punchy, smiling, clear emphasis on key words, short pauses between ideas")
     text = "\n".join(parts)
     vc = {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}
+    spk = cfg.get("speakers")   # look v4 (26 Dec 2026): mentor + student dialogue in ONE request (Gemini multi-speaker)
+    if spk:
+        vc = {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [
+            {"speaker": v["name"], "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": v["voice"]}}} for v in spk.values()]}}
     gen = {"responseModalities": ["AUDIO"], "speechConfig": vc}
     short = cfg.get("prefix", "Say this fast, energetic and excited, like a young Hinglish Reels creator talking to a friend")
+    if spk and "prefix" not in cfg:
+        names = " and ".join(v["name"] for v in spk.values())
+        short = f"TTS the following conversation between {names}, in natural fast Hinglish"
     b_prefix = {"contents": [{"parts": [{"text": f"{short}:\n{text}"}]}], "generationConfig": gen}
     b_system = {"systemInstruction": {"parts": [{"text": f"You are a voice actor. Read the user's text aloud exactly, word for word, "
                                                   f"in this style: {style}. Never read these instructions or any style notes aloud."}]},
@@ -211,7 +219,7 @@ def gemini(parts, out_mp3, cfg):
     if not words:   # no alignment: spread the script words over the audio length
         dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                     str(out_mp3)], capture_output=True, text=True).stdout)
-        toks = text.split(); step = dur / max(1, len(toks))
+        toks = [w for w in text.split() if not w.endswith(":") or len(w) < 3]; step = dur / max(1, len(toks))
         words = [(w, i * step, (i + 0.9) * step) for i, w in enumerate(toks)]
         print("tts: WARNING no Azure alignment; captions use even spacing", flush=True)
     return words
@@ -228,6 +236,11 @@ def make_voiceover(ep_dir, job):
         raise SystemExit(f"tts: unknown provider {provider!r} (have: {', '.join(PROVIDERS)})")
     spec = json.loads((ep_dir / job.get("scenes", "scenes.json")).read_text())
     parts = spoken_parts(spec["scenes"])
+    if cfg.get("speakers"):   # dialogue: label every line with its speaker ("Mentor: ...")
+        spk = cfg["speakers"]; parts = []
+        for sc in spec["scenes"]:
+            txt = re.sub(r"\[[^\]]*\]", "", (sc.get("speak") or sc.get("say") or "").replace("*", "")).strip()
+            if txt: parts.append(f'{spk[sc.get("who", "M")]["name"]}: {txt}')
     voice = cfg.get("voice", "hi-IN-KunalNeural")
     ssml = build_ssml(parts, voice, cfg.get("lang", "hi-IN"), cfg.get("rate", "+0%"),
                       cfg.get("pitch", "+0%"), cfg.get("style"))
