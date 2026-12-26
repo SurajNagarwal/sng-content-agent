@@ -1,0 +1,22 @@
+{
+ "_rule": "Owner, 27 Dec 2026: never duplicate content. Every video (posted, scheduled or awaiting approval) is listed here. tools/dup_check.py blocks a new episode that reuses a pair + chart date, overlaps another chart window on the same pair, repeats a lesson key from the last 15 videos, or opens with the same hook words. Add a row for every new episode BEFORE rendering.",
+ "videos": [
+  {"ep": "EP41", "pair": "BTC/USDT", "chart_date": "2026-12-18", "window": ["2026-12-18T00:00", "2026-12-18T23:45"], "lesson": "perfect-setup-still-loses-risk-small", "hook": "Kal Bitcoin pe PERFECT setup", "status": "posted"},
+  {"ep": "EP43", "pair": "ETH/USDT", "chart_date": "2026-12-20", "window": ["2026-12-20T00:00", "2026-12-20T23:45"], "lesson": "patience-after-entry-one-candle-move", "hook": "Aaj Ethereum pe sirf EK candle", "status": "posted"},
+  {"ep": "EP45", "pair": "BTC/USDT", "chart_date": "2026-12-20", "window": ["2026-12-20T00:45", "2026-12-20T09:00"], "lesson": "equal-highs-breakout-or-trap", "hook": "20 Dec ki subah Bitcoin", "status": "posted"},
+  {"ep": "EP46", "pair": "ETH/USDT", "chart_date": "2026-12-20", "window": ["2026-12-20T01:30", "2026-12-20T09:00"], "lesson": "perfect-setup-still-loses-risk-small", "hook": "20 Dec ki subah Ethereum", "status": "posted (duplicate lesson of EP41, found 27 Dec)"},
+  {"ep": "EP47", "pair": "BTC/USDT", "chart_date": "2026-12-21", "window": ["2026-12-21T10:00", "2026-12-21T20:15"], "lesson": "no-fill-dont-chase", "hook": "21 Dec ko Bitcoin pe setup", "status": "posted"},
+  {"ep": "EP48", "pair": "Gold", "chart_date": "2026-12-21", "window": ["2026-12-21T04:30", "2026-12-21T20:00"], "lesson": "wide-stop-smaller-size", "hook": "21 Dec ko Gold pe setup", "status": "posted"},
+  {"ep": "EP49", "pair": "BTC/USDT", "chart_date": "2026-12-22", "window": ["2026-12-22T00:00", "2026-12-22T11:45"], "lesson": "profit-give-back-plan-exit", "hook": "22 Dec ko Bitcoin pe setup", "status": "posted"},
+  {"ep": "EP50", "pair": "Gold", "chart_date": "2026-12-22", "window": ["2026-12-22T11:30", "2026-12-22T18:45"], "lesson": "session-open-stop-hunt", "hook": "22 Dec: Gold pe London", "status": "posted"},
+  {"ep": "EP51", "pair": "BTC/USDT", "chart_date": "2026-12-23", "window": ["2026-12-22T23:00", "2026-12-23T08:00"], "lesson": "late-entry-at-top-chasing", "hook": "23 Dec ko Bitcoin 3 ghante", "status": "posted (window starts 22 Dec night)"},
+  {"ep": "EP52", "pair": "ETH/USDT", "chart_date": "2026-12-23", "window": ["2026-12-23T07:30", "2026-12-23T16:00"], "lesson": "sweep-quality-shallow-wick", "hook": "23 Dec ko Ethereum pe setup", "status": "posted"},
+  {"ep": "EP53", "pair": "Gold", "chart_date": "2026-12-23", "window": ["2026-12-23T17:30", "2026-12-23T23:30"], "lesson": "double-bottom-is-liquidity-myth", "hook": "Double bottom = strong support", "status": "posted"},
+  {"ep": "EP54", "pair": "BTC/USDT", "chart_date": "2026-12-23", "window": ["2026-12-23T07:30", "2026-12-23T20:15"], "lesson": "weak-mss-1-dollar-break", "hook": "23 Dec ko Bitcoin pe sweep", "status": "posted (second BTC 23 Dec video, overlaps EP51; found 27 Dec)"},
+  {"ep": "EP55", "pair": "BTC/USDT", "chart_date": "2026-12-24", "window": ["2026-12-23T23:00", "2026-12-24T21:00"], "lesson": "no-mss-in-window-no-trade", "hook": "24 Dec ko Bitcoin pe sweep", "status": "withdrawn 27 Dec (same lesson as EPV4T); Buffer drafts"},
+  {"ep": "EP56", "pair": "ETH/USDT", "chart_date": "2026-12-24", "window": ["2026-12-23T00:30", "2026-12-25T02:30"], "lesson": "higher-timeframe-close-breakout-vs-sweep", "hook": "15 minute pe breakout dikha", "status": "scheduled 27 Dec 19:30"},
+  {"ep": "EPV4T", "pair": "BTC/USDT", "chart_date": "2026-12-25", "window": ["2026-12-24T21:00", "2026-12-25T17:30"], "lesson": "no-mss-in-window-no-trade", "hook": "Christmas pe Bitcoin ne 50,000", "status": "posted 26 Dec (look v4); YouTube 27 Dec 19:45"},
+  {"ep": "EP57", "pair": "BTC/USDT", "chart_date": "2026-12-25", "window": ["2026-12-24T21:00", "2026-12-25T17:30"], "lesson": "no-mss-in-window-no-trade", "hook": "Christmas pe Bitcoin ne 50,000", "status": "never posted (replaced by EPV4T)"},
+  {"ep": "EP58", "pair": "ETH/USDT", "chart_date": "2026-12-25", "window": ["2026-12-24T23:00", "2026-12-25T16:30"], "lesson": "no-fill-dont-chase", "hook": "Ethereum pe perfect setup bana", "status": "on hold 27 Dec (same lesson as EP47)"}
+ ]
+}

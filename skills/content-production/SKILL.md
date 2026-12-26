@@ -8,6 +8,7 @@ description: Produce SNG Chart Labs Instagram/Facebook content end to end - rese
 SNG Chart Labs is a founder learning journal ("main seekh raha hoon, aap bhi seekho") teaching Indian beginners to learn Forex safely and legally. Read `business/brand-guide.md` before making anything; it is locked.
 
 ## Output per day
+- **No duplicates (owner, 27 Dec 2026):** add the `dup` block to spec.json and a row to `business/content-history.json`, then run `python3 tools/dup_check.py episodes/EPxx` (also `--also EPyy` for the same day's sibling) before pushing; the cloud render refuses a duplicate. Rules: `business/format-v2.md` top note.
 - **Current (owner, 26 Dec 2026): look v4 "Trading Class"**, renderer `scripts/reel_v4.py` (job `"renderer": "v4"`): mentor + student dialogue, checklist tabs, real chart in a cream card, two Gemini voices in one request (`tts.speakers`). Spec: `business/format-v2.md` top note; example `episodes/EPV4T/`. Fonts: Playfair Display (OFL) + Plus Jakarta Sans.
 - **New Reels use the viral format** (`references/viral-format.md`, renderer `scripts/reel_viral.py`, job `"renderer": "viral"`): 30-40 s. Older episodes keep `reel_render.py`.
 - **2 motion Reels:** 45-60 s (classic format), 1080x1920, 30 fps, H.264 High 4.1, AAC 48 kHz stereo, faststart. One file works for Instagram Reels, Facebook Reels and YouTube Shorts.

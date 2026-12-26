@@ -49,6 +49,11 @@ def render(job_path):
         return False
     files = []
     if job["type"] == "reel":
+        if job.get("renderer") == "v4" and not job.get("force"):   # owner 27 Dec 2026: never duplicate content (checked before any TTS request)
+            r = subprocess.run([sys.executable, ROOT / "tools" / "dup_check.py", job_path.parent], capture_output=True, text=True)
+            print(r.stdout, r.stderr, flush=True)
+            if r.returncode != 0:
+                raise SystemExit(f"{ep}: blocked by dup_check (see above); fix the topic, do not force")
         voice = job_path.parent / job.get("voice", "voice.mp3")
         if job.get("tts") and not voice.exists():
             tts.make_voiceover(job_path.parent, job)

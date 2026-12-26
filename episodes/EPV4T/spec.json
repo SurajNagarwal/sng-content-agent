@@ -316,5 +316,11 @@
    ],
    "product": true
   }
- ]
+ ],
+ "dup": {
+  "pair": "BTC/USDT",
+  "chart_date": "2026-12-25",
+  "lesson": "no-mss-in-window-no-trade",
+  "hook": "Christmas pe Bitcoin ne 50,000"
+ }
 }
