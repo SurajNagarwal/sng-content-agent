@@ -1,0 +1,188 @@
+{
+ "episode": "EP57",
+ "format": "v2 Missed Move (PDH sweep with no MSS = breakout, beginner short stopped)",
+ "title": "SIRF SWEEP = !TRAP!",
+ "subtitle": "WATCH TILL THE END",
+ "tempo": 1.25,
+ "tail": 1.2,
+ "chart": {
+  "window": [
+   "2026-12-24T21:00",
+   "2026-12-25T17:30"
+  ],
+  "label": "25 Dec 2026 · BTC/USDT · 15m · Hypothetical study, not a signal",
+  "symbol": "BTC/USDT · 15m · 24-25 Dec 2026",
+  "tf_tag": "15 MIN TF",
+  "liq_label": "24 DEC HIGH"
+ },
+ "setup": {
+  "side": "bear",
+  "liq_t": "2026-12-24T22:15",
+  "liq_price": 49850.0,
+  "liq_tol": 0.0002,
+  "sweep_t": "2026-12-25T13:15",
+  "mss_from_t": "2026-12-25T12:45",
+  "mss_price": 49400.0,
+  "mss_t": "2026-12-25T16:15",
+  "fvg_t": "2026-12-25T13:30",
+  "fvg_lo": 49789.0,
+  "fvg_hi": 49800.0,
+  "entry": 49789.4,
+  "entry_t": "2026-12-25T13:30",
+  "stop": 50060.0,
+  "rr_max": 1,
+  "stop_hit_t": "2026-12-25T15:00"
+ },
+ "scenes": [
+  {
+   "say": "पच्चीस December, Christmas पे Bitcoin ने पचास हज़ार cross किया। पर उससे पहले, एक trap था।",
+   "caption": [
+    "25 Dec: *BTC* ne +50,000+ cross kiya",
+    "Usse pehle ek !TRAP!"
+   ],
+   "sfx": "boom"
+  },
+  {
+   "say": "चौबीस December का high: उनचास हज़ार आठ सौ पचास। ऊपर stops.",
+   "anchor": {
+    "any": [
+     "चौबीस"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "24 Dec ka high: *49,850*",
+    "Upar *STOPS*"
+   ],
+   "marks": [
+    "liq"
+   ]
+  },
+  {
+   "say": "दोपहर सवा एक बजे wick ऊपर गई, पचास हज़ार साठ तक, और close वापस नीचे। Sweep.",
+   "anchor": {
+    "any": [
+     "दोपहर"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1:15: wick *50,060* tak",
+    "close !WAPAS NEECHE! = *SWEEP*"
+   ],
+   "marks": [
+    "sweep"
+   ],
+   "reveal_to": "2026-12-25T13:15"
+  },
+  {
+   "say": "Beginner ने सोचा: sweep हो गया, अब sell. Stop, wick के ऊपर।",
+   "anchor": {
+    "any": [
+     "Beginner",
+     "beginner",
+     "बिगिनर"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Beginner: sweep = *SELL*",
+    "Stop *wick ke upar*"
+   ],
+   "marks": [
+    "rr"
+   ]
+  },
+  {
+   "say": "तीन बजे price पचास हज़ार दो सौ पे: stop hit.",
+   "anchor": {
+    "any": [
+     "तीन"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "3:00: price *50,200*",
+    "!STOP HIT!"
+   ],
+   "reveal_to": "2026-12-25T15:00"
+  },
+  {
+   "say": "चार बजे Bitcoin पचास हज़ार छह सौ पे। ये sweep नहीं था, breakout था।",
+   "anchor": {
+    "any": [
+     "चार"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "4:00: *50,600* tak",
+    "Sweep nahi, +BREAKOUT+ tha"
+   ],
+   "reveal_to": "2026-12-25T16:00",
+   "reveal_frac": 0.8
+  },
+  {
+   "say": "Rule क्या कहता? बारह candles में पिछला low, उनचास हज़ार चार सौ, टूटना चाहिए। नहीं टूटा। मतलब, trade नहीं।",
+   "anchor": {
+    "any": [
+     "बारह"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Rule: *12 candles* mein",
+    "low *49,400* toote = *MSS*",
+    "Nahi toota = !NO TRADE!"
+   ],
+   "reveal_to": "2026-12-25T17:30"
+  },
+  {
+   "say": "सबक: sweep अकेला signal नहीं। Sweep और MSS, दोनों चाहिए। सिर्फ़ wick देखकर entry, guess है।",
+   "anchor": {
+    "any": [
+     "सबक"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Sabak: sirf *SWEEP* = !SIGNAL NAHI!",
+    "+SWEEP+ aur +MSS+, dono chahiye",
+    "Sirf wick = *GUESS*"
+   ]
+  },
+  {
+   "say": "तुम wick देखकर entry लेते हो, या MSS का wait करते हो? Comment करो।",
+   "anchor": {
+    "any": [
+     "तुम"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Tum *wick* pe entry lete ho",
+    "ya *MSS* ka wait?",
+    "Comment karo!"
+   ]
+  },
+  {
+   "say": "ऐसे ही एक साल के एक हज़ार नौ सौ उन्यासी बड़े moves, मैंने एक PDF में marked रखे हैं: हर move कहाँ से शुरू हुआ। Link bio में, सिर्फ़ एक सौ निन्यानवे रुपये। ये signal नहीं, सीखने का tool है। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "ऐसे",
+     "aise",
+     "ऐसी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1 saal ke *1,979* bade moves",
+    "Ek PDF mein *marked*",
+    "*₹199* · Link in bio",
+    "Signal nahi, *seekhne ka tool*",
+    "Yeh sirf *education* hai"
+   ],
+   "product": true
+  }
+ ]
+}

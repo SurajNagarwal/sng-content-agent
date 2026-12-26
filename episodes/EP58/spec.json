@@ -1,0 +1,195 @@
+{
+ "episode": "EP58",
+ "format": "v2 Missed Move (FVG entry never filled; entry types trade-off)",
+ "title": "PERFECT SETUP... !ENTRY NAHI!",
+ "subtitle": "WATCH TILL THE END",
+ "tempo": 1.25,
+ "tail": 1.2,
+ "chart": {
+  "window": [
+   "2026-12-24T23:00",
+   "2026-12-25T16:30"
+  ],
+  "label": "25 Dec 2026 · ETH/USDT · 15m · Hypothetical study, not a signal",
+  "symbol": "ETH/USDT · 15m · 25 Dec 2026",
+  "tf_tag": "15 MIN TF",
+  "liq_label": "2 LOWS 1,530"
+ },
+ "setup": {
+  "side": "bull",
+  "liq_t": "2026-12-25T00:00",
+  "liq_price": 1530.0,
+  "liq_tol": 0.0012,
+  "sweep_t": "2026-12-25T01:30",
+  "mss_from_t": "2026-12-25T01:00",
+  "mss_price": 1538.5,
+  "mss_t": "2026-12-25T02:00",
+  "fvg_t": "2026-12-25T01:45",
+  "fvg_lo": 1533.6,
+  "fvg_hi": 1537.6,
+  "entry": 1537.6,
+  "entry_t": "2026-12-25T02:15",
+  "stop": 1527.0,
+  "rr_max": 5,
+  "no_fill": true,
+  "no_fill_label": "NO ENTRY"
+ },
+ "scenes": [
+  {
+   "say": "पच्चीस December, Ethereum पे perfect setup बना... और मेरी entry कभी आई ही नहीं।",
+   "caption": [
+    "25 Dec: *ETH* pe +PERFECT+ setup",
+    "Aur entry? !KABHI NAHI AAYI!"
+   ],
+   "sfx": "boom"
+  },
+  {
+   "say": "रात बारह और एक बजे, पंद्रह सौ तीस के पास दो lows. नीचे stops.",
+   "anchor": {
+    "any": [
+     "रात"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "12:00 + 1:00: *2 lows*",
+    "*1,530* ke paas, neeche *STOPS*"
+   ],
+   "marks": [
+    "liq"
+   ]
+  },
+  {
+   "say": "डेढ़ बजे wick पंद्रह सौ सत्ताईस तक गई, और close वापस ऊपर। Sweep.",
+   "anchor": {
+    "any": [
+     "डेढ़",
+     "डेढ"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1:30: wick *1,527* tak",
+    "close +WAPAS UPAR+ = *SWEEP*"
+   ],
+   "marks": [
+    "sweep"
+   ],
+   "reveal_to": "2026-12-25T01:30"
+  },
+  {
+   "say": "ठीक आधे घंटे बाद पिछला high, पंद्रह सौ साढ़े अड़तीस, टूटा। MSS.",
+   "anchor": {
+    "any": [
+     "ठीक"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "2:00: high *1,538.5* +TOOTA+",
+    "= *MSS*"
+   ],
+   "marks": [
+    "mss"
+   ],
+   "reveal_to": "2026-12-25T02:00"
+  },
+  {
+   "say": "अब FVG बना, पंद्रह सौ सैंतीस के पास। Plan: price वापस आए, तब entry.",
+   "anchor": {
+    "any": [
+     "अब"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "*FVG*: 1,533.6 - 1,537.6",
+    "Plan: price wapas aaye = *ENTRY*"
+   ],
+   "marks": [
+    "fvg"
+   ],
+   "reveal_to": "2026-12-25T02:45"
+  },
+  {
+   "say": "Price वापस आया ही नहीं। शाम चार बजे सोलह सौ बाईस पे: one is to five से भी ज़्यादा।",
+   "anchor": {
+    "any": [
+     "शाम"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Price !WAPAS NAHI AAYA!",
+    "4:00 tak *1,622*",
+    "Setup: *1:5* se bhi zyada"
+   ],
+   "marks": [
+    "rr"
+   ],
+   "reveal_to": "2026-12-25T16:00",
+   "reveal_frac": 0.8
+  },
+  {
+   "say": "दूसरा रास्ता: MSS के close पे entry, पंद्रह सौ तैंतालीस। Fill पक्का, पर stop डेढ़ गुना बड़ा।",
+   "anchor": {
+    "any": [
+     "दूसरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Doosri entry: *MSS close* 1,543",
+    "Fill +PAKKA+",
+    "Par stop !1.5x BADA!"
+   ]
+  },
+  {
+   "say": "सबक: हर entry की एक कीमत है। Trade से पहले लिखो कौनसी entry, और fill ना मिले तो पीछे मत भागो।",
+   "anchor": {
+    "any": [
+     "सबक"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Sabak: har entry ki *KEEMAT* hai",
+    "Pehle likho: *kaunsi entry*",
+    "Fill nahi = !CHASE MAT KARO!"
+   ]
+  },
+  {
+   "say": "तुम कौनसी entry लेते: FVG या MSS close? Comment करो।",
+   "anchor": {
+    "any": [
+     "तुम"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "Tum kaunsi entry lete:",
+    "*FVG* ya *MSS close*?",
+    "Comment karo!"
+   ]
+  },
+  {
+   "say": "ऐसे ही एक साल के एक हज़ार नौ सौ उन्यासी बड़े moves, मैंने एक PDF में marked रखे हैं: हर move कहाँ से शुरू हुआ। Link bio में, सिर्फ़ एक सौ निन्यानवे रुपये। ये signal नहीं, सीखने का tool है। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "ऐसे",
+     "aise",
+     "ऐसी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1 saal ke *1,979* bade moves",
+    "Ek PDF mein *marked*",
+    "*₹199* · Link in bio",
+    "Signal nahi, *seekhne ka tool*",
+    "Yeh sirf *education* hai"
+   ],
+   "product": true
+  }
+ ]
+}
