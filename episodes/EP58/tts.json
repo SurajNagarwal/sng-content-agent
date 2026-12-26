@@ -2,6 +2,7 @@
  "provider": "gemini",
  "voice": "Puck",
  "characters": 865,
- "words": 193,
- "duration_s": 56.79
+ "words": 177,
+ "duration_s": 52.23,
+ "note": "Style prefix read aloud (4.56 s) trimmed by hand in the 26 Dec run; no new TTS request"
 }

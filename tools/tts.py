@@ -132,7 +132,7 @@ def azure_align(audio_path, lang="hi-IN"):
 
 
 PREFIX_HINTS = ("say", "this", "fast", "energetic", "excited", "young", "hinglish", "reels", "creator", "talking", "friend",
-                "से", "दिस", "फास्ट", "एनर्जेटिक", "एक्साइटेड", "यंग", "हिंगलिश", "इंग्लिश", "रील्स", "क्रिएटर", "टॉकिंग", "फ्रेंड", "लाइक", "एंड")
+                "से", "दिस", "फास्ट", "एनर्जेटिक", "एक्साइटेड", "यंग", "हिंगलिश", "इंग्लिश", "रील्स", "क्रिएटर", "टॉकिंग", "फ्रेंड", "लाइक", "एंड", "सी", "एन", "टू")
 
 
 def trim_read_prefix(mp3, words):
@@ -143,7 +143,7 @@ def trim_read_prefix(mp3, words):
     for k in range(1, min(len(words), 30)):
         gap0, gap1 = words[k - 1][2], words[k][1]
         if gap1 > 12: break
-        if gap1 - gap0 >= (0.25 if k >= 8 else 0.45):   # 24 Dec: EP51/EP54 prefix ended with only a 0.3 s gap
+        if gap1 - gap0 >= (0.2 if k >= 8 else 0.45):   # 24 Dec: EP51/EP54 prefix ended with only a 0.3 s gap; 26 Dec: EP58 only 0.24 s
             head = [w[0].lower().strip(".,:!?") for w in words[:k]]
             if sum(h in PREFIX_HINTS for h in head) >= 3:
                 cut = max(0.0, gap1 - 0.15)
