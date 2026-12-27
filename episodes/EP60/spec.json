@@ -1,0 +1,269 @@
+{
+ "episode": "EP60",
+ "format": "look v4 Trading Class (mentor + student), Missed Move",
+ "title": "Reversal se pehle",
+ "title_accent": "3 check",
+ "kicker": "ETH · 15 MIN",
+ "tempo": 1.2,
+ "tail": 1.6,
+ "chart": {
+  "window": [
+   "2026-12-21T05:15",
+   "2026-12-21T15:45"
+  ],
+  "label": "21 Dec 2026 · ETH/USDT · 15m · Hypothetical study, not a signal",
+  "liq_label": "2 baar same high"
+ },
+ "setup": {
+  "side": "bear",
+  "liq_t": "2026-12-21T07:30",
+  "liq_price": 1521.16,
+  "liq_tol": 0.0002,
+  "sweep_t": "2026-12-21T12:00",
+  "mss_from_t": "2026-12-21T11:30",
+  "mss_price": 1510.81,
+  "mss_t": "2026-12-21T13:45",
+  "mss_ok": true
+ },
+ "checks": [
+  {
+   "name": "Trend",
+   "sub": "higher high bana?",
+   "icon": "liq"
+  },
+  {
+   "name": "Sweep",
+   "sub": "kiske stops gaye?",
+   "icon": "sweep"
+  },
+  {
+   "name": "Structure",
+   "sub": "pichhla low bacha?",
+   "icon": "mss"
+  }
+ ],
+ "verdict": {
+  "text": "Bounce = reversal nahi",
+  "tone": "red"
+ },
+ "summary_title": "Aapki checklist",
+ "product": {
+  "kicker": "LINK IN BIO",
+  "name": "MOVE FINDER",
+  "line1": "1 saal ki Gold research",
+  "line2": "Research, not a signal",
+  "price": "₹199"
+ },
+ "scenes": [
+  {
+   "who": "S",
+   "say": "ETH बत्तीस dollar ऊपर आ गया! Trend बदल गया ना? अब buy?",
+   "caption": [
+    "ETH *32 dollar* upar aa gaya!",
+    "trend badal gaya na? ab *buy?*"
+   ],
+   "step": 0,
+   "card": "Kya hua tha?",
+   "ask": "reversal?",
+   "ask_at": [
+    640,
+    600
+   ],
+   "sfx": "pop",
+   "reveal_to": "2026-12-21T12:00"
+  },
+  {
+   "who": "M",
+   "say": "Reversal से पहले तीन check. पहला: trend. सुबह साढ़े पाँच बजे का high पंद्रह सौ इकतालीस था। ये bounce उसके नीचे रुका। Higher high नहीं बना।",
+   "anchor": {
+    "any": [
+     "Reversal",
+     "रिवर्सल"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "reversal se pehle *3 check*",
+    "pehla: *trend*",
+    "5:30 ka high *1,541*",
+    "bounce usse *neeche* ruka"
+   ],
+   "step": 0,
+   "card": "Trend",
+   "check": [
+    0,
+    "fail",
+    4.0
+   ],
+   "note": "lower high",
+   "note_at": [
+    330,
+    650
+   ]
+  },
+  {
+   "who": "S",
+   "say": "पर पंद्रह सौ इक्कीस का high तो तोड़ दिया!",
+   "anchor": {
+    "any": [
+     "पर",
+     "par"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "par *1,521* ka high",
+    "toh tod diya!"
+   ],
+   "step": 1,
+   "card": "Sweep",
+   "marks": [
+    "liq"
+   ]
+  },
+  {
+   "who": "M",
+   "say": "तोड़ा नहीं, उठाया। Wick ऊपर गई, close वापस नीचे। ये upar बैठे sellers के stops थे।",
+   "anchor": {
+    "any": [
+     "तोड़ा",
+     "तोडा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "toda nahi, *uthaya*",
+    "wick upar, close *wapas neeche*",
+    "upar ke *stops* the"
+   ],
+   "marks": [
+    "sweep"
+   ],
+   "check": [
+    1,
+    "fail",
+    1.6
+   ],
+   "stamp": "TRAP",
+   "stamp_at": [
+    350,
+    690
+   ],
+   "sfx": "stamp"
+  },
+  {
+   "who": "S",
+   "say": "पर मैंने सवा एक बजे buy ले लिया, पंद्रह सौ चौबीस पे।",
+   "anchor": {
+    "any": [
+     "पर",
+     "par"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "par maine 1:15 baje",
+    "*buy* le liya, *1,524* pe"
+   ],
+   "reveal_to": "2026-12-21T13:15"
+  },
+  {
+   "who": "M",
+   "say": "तीसरा check: structure. पौने दो बजे पिछला low, पंद्रह सौ दस, टूट गया।",
+   "anchor": {
+    "any": [
+     "तीसरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "teesra: *structure*",
+    "1:45 baje low *1,510* toota"
+   ],
+   "step": 2,
+   "card": "Structure",
+   "marks": [
+    "mss"
+   ],
+   "reveal_to": "2026-12-21T13:45",
+   "check": [
+    2,
+    "fail",
+    2.4
+   ]
+  },
+  {
+   "who": "M",
+   "say": "सवा दो बजे ETH चौदह सौ सत्तासी पे। और रात आठ बजे, चौदह सौ पैंसठ।",
+   "anchor": {
+    "any": [
+     "सवा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "2:15 baje *1,487*",
+    "raat 8 baje *1,465*"
+   ],
+   "reveal_to": "2026-12-21T15:45",
+   "reveal_frac": 0.7
+  },
+  {
+   "who": "S",
+   "say": "मतलब बड़ा bounce, reversal नहीं होता?",
+   "anchor": {
+    "any": [
+     "मतलब"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "matlab bada bounce",
+    "*reversal* nahi hota?"
+   ]
+  },
+  {
+   "who": "M",
+   "say": "हर बार नहीं। Higher high, किसके stops गए, और structure: तीनों देखो। ये checklist save करो। तुमने कभी bounce पे buy किया है? Comment करो।",
+   "anchor": {
+    "any": [
+     "हर"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "*har baar nahi*",
+    "higher high, stops, structure",
+    "checklist *save* karo",
+    "bounce pe *buy* kiya hai? *comment* karo"
+   ],
+   "summary": true
+  },
+  {
+   "who": "M",
+   "say": "ऐसे ही एक साल के एक हज़ार नौ सौ उन्यासी बड़े moves, मैंने एक PDF में marked रखे हैं: हर move कहाँ से शुरू हुआ। Link bio में, सिर्फ़ एक सौ निन्यानवे रुपये। ये signal नहीं, सीखने का tool है। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "ऐसे",
+     "aise",
+     "ऐसी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1 saal ke *1,979* bade moves",
+    "ek PDF mein *marked*",
+    "*₹199* · link in bio",
+    "signal nahi, *seekhne ka tool*",
+    "yeh sirf *education* hai"
+   ],
+   "product": true
+  }
+ ],
+ "dup": {
+  "pair": "ETH/USDT",
+  "chart_date": "2026-12-21",
+  "lesson": "bounce-in-downtrend-not-reversal",
+  "hook": "ETH 32 dollar upar aa gaya"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "renderer": "v4",
+ "spec": "spec.json",
+ "bars": "bars_btcusdt_15m.csv",
+ "scenes": "spec.json",
+ "tempo": 1.2,
+ "tts": {
+  "provider": "gemini",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "lang": "hi-IN",
+  "speakers": {
+   "M": {
+    "name": "Mentor",
+    "voice": "Puck"
+   },
+   "S": {
+    "name": "Student",
+    "voice": "Leda"
+   }
+  }
+ },
+ "note": "Look v4. BTC/USDT 15m, 26 Dec 2026 IST (Tauric bars): 09:45 low 48,684.5 swept 15:30 (wick 48,657.4, close 48,899.9), MSS 16:15 close 49,371 above the 14:30 high 49,172.9, FVG 49,097.3-49,305.7 (16:15), touched 16:45. Stop 48,650 (risk ~656), next liquidity 09:00-09:15 highs ~49,500 (0.3R). 19:30 high 49,498.3, day high after entry 49,700.1 (0.6R). Lesson: R:R check fails = skip."
+}

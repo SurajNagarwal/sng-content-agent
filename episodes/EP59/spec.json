@@ -1,0 +1,321 @@
+{
+ "episode": "EP59",
+ "format": "look v4 Trading Class (mentor + student), Missed Move",
+ "title": "Buy se pehle",
+ "title_accent": "4 check",
+ "kicker": "BTC · 15 MIN",
+ "tempo": 1.2,
+ "tail": 1.6,
+ "chart": {
+  "window": [
+   "2026-12-26T09:00",
+   "2026-12-26T19:45"
+  ],
+  "label": "26 Dec 2026 · BTC/USDT · 15m · Hypothetical study, not a signal",
+  "liq_label": "subah ka low"
+ },
+ "setup": {
+  "side": "bull",
+  "liq_t": "2026-12-26T09:45",
+  "liq_price": 48684.5,
+  "liq_tol": 0.0002,
+  "sweep_t": "2026-12-26T15:30",
+  "mss_from_t": "2026-12-26T14:30",
+  "mss_price": 49172.9,
+  "mss_t": "2026-12-26T16:15",
+  "fvg_t": "2026-12-26T16:15",
+  "fvg_lo": 49097.3,
+  "fvg_hi": 49305.7,
+  "entry": 49305.7,
+  "entry_t": "2026-12-26T16:45",
+  "stop": 48650.0,
+  "rr_max": 1,
+  "mss_ok": true
+ },
+ "checks": [
+  {
+   "name": "Liquidity",
+   "sub": "stops kahan hain",
+   "icon": "liq"
+  },
+  {
+   "name": "Sweep",
+   "sub": "wick neeche, close upar",
+   "icon": "sweep"
+  },
+  {
+   "name": "MSS",
+   "sub": "pichhla high toote",
+   "icon": "mss"
+  },
+  {
+   "name": "R:R",
+   "sub": "target stop se bada?",
+   "icon": "rr"
+  }
+ ],
+ "verdict": {
+  "text": "Target chhota = trade nahi",
+  "tone": "red"
+ },
+ "summary_title": "Aapki checklist",
+ "product": {
+  "kicker": "LINK IN BIO",
+  "name": "MOVE FINDER",
+  "line1": "1 saal ki Gold research",
+  "line2": "Research, not a signal",
+  "price": "₹199"
+ },
+ "scenes": [
+  {
+   "who": "S",
+   "say": "Sweep, MSS, FVG, तीनों मिल गए! अब तो buy पक्का?",
+   "caption": [
+    "sweep, MSS, FVG *teeno* mil gaye!",
+    "ab toh *buy pakka?*"
+   ],
+   "step": 0,
+   "card": "Kya hua tha?",
+   "ask": "buy?",
+   "ask_at": [
+    640,
+    600
+   ],
+   "sfx": "pop"
+  },
+  {
+   "who": "M",
+   "say": "Buy से पहले चार check. पहला: liquidity. छब्बीस December, सुबह पौने दस बजे का low, अड़तालीस हज़ार छह सौ चौरासी। नीचे stops हैं।",
+   "anchor": {
+    "any": [
+     "Buy",
+     "बाय"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "buy se pehle *4 check*",
+    "pehla: *liquidity*",
+    "26 Dec subah ka low *48,684*, neeche stops"
+   ],
+   "step": 0,
+   "card": "Liquidity",
+   "marks": [
+    "liq"
+   ],
+   "check": [
+    0,
+    "ok",
+    2.5
+   ]
+  },
+  {
+   "who": "S",
+   "say": "और साढ़े तीन बजे wick उसके नीचे गई!",
+   "anchor": {
+    "any": [
+     "और",
+     "aur"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "3:30 baje wick *48,657* tak!"
+   ],
+   "step": 1,
+   "card": "Sweep",
+   "marks": [
+    "sweep"
+   ],
+   "reveal_to": "2026-12-26T15:30"
+  },
+  {
+   "who": "M",
+   "say": "हाँ, और close वापस ऊपर। यही sweep है।",
+   "anchor": {
+    "any": [
+     "हाँ",
+     "हां",
+     "haan"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "close *wapas upar*",
+    "yahi *sweep* hai"
+   ],
+   "check": [
+    1,
+    "ok",
+    1.2
+   ]
+  },
+  {
+   "who": "M",
+   "say": "तीसरा check: MSS. सवा चार बजे पिछला high, उनचास हज़ार एक सौ तिहत्तर, टूट गया।",
+   "anchor": {
+    "any": [
+     "तीसरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "teesra: *MSS*",
+    "4:15 baje high *49,173* toota"
+   ],
+   "step": 2,
+   "card": "MSS",
+   "marks": [
+    "mss"
+   ],
+   "reveal_to": "2026-12-26T16:15",
+   "check": [
+    2,
+    "ok",
+    2.2
+   ]
+  },
+  {
+   "who": "S",
+   "say": "और FVG भी बना! Entry उनचास हज़ार तीन सौ पाँच, stop wick के नीचे।",
+   "anchor": {
+    "any": [
+     "और",
+     "aur"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "*FVG* bhi bana!",
+    "entry *49,305*, stop *wick ke neeche*"
+   ],
+   "step": 3,
+   "card": "R:R",
+   "marks": [
+    "fvg",
+    "rr"
+   ],
+   "reveal_to": "2026-12-26T16:45"
+  },
+  {
+   "who": "M",
+   "say": "रुको। चौथा check: R:R. Stop छह सौ पचास dollar दूर है। और ऊपर अगला liquidity? उनचास हज़ार पाँच सौ। सिर्फ़ दो सौ dollar।",
+   "anchor": {
+    "any": [
+     "रुको"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "*ruko!* chautha: *R:R*",
+    "stop *650* door",
+    "upar liquidity *49,500*: sirf *200*"
+   ],
+   "stamp": "1 : 0.3",
+   "stamp_at": [
+    350,
+    690
+   ],
+   "sfx": "stamp",
+   "check": [
+    3,
+    "fail",
+    3.2
+   ]
+  },
+  {
+   "who": "S",
+   "say": "तो फिर क्या हुआ?",
+   "anchor": {
+    "any": [
+     "तो",
+     "to"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "toh phir *kya hua?*"
+   ],
+   "note": "Phir?",
+   "note_at": [
+    330,
+    650
+   ]
+  },
+  {
+   "who": "M",
+   "say": "शाम साढ़े सात बजे price उनचास हज़ार चार सौ अट्ठानवे, ठीक उसी liquidity तक, और वापस। एक-एक तक भी नहीं पहुँचा।",
+   "anchor": {
+    "any": [
+     "शाम"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "7:30 baje *49,498*",
+    "theek usi liquidity tak, aur *wapas*",
+    "*1:1 tak bhi nahi*"
+   ],
+   "reveal_to": "2026-12-26T19:45",
+   "reveal_frac": 0.7
+  },
+  {
+   "who": "S",
+   "say": "मतलब setup सही था, पर trade नहीं?",
+   "anchor": {
+    "any": [
+     "मतलब"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "matlab setup sahi tha,",
+    "par *trade nahi?*"
+   ]
+  },
+  {
+   "who": "M",
+   "say": "बिल्कुल। Target, stop से छोटा हो, तो skip. ये checklist save करो। तुम entry से पहले R:R देखते हो? Comment करो।",
+   "anchor": {
+    "any": [
+     "बिल्कुल",
+     "बिलकुल"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "target stop se *chhota*? *skip*",
+    "checklist *save* karo",
+    "entry se pehle *R:R* dekhte ho?",
+    "*comment* karo"
+   ],
+   "summary": true
+  },
+  {
+   "who": "M",
+   "say": "ऐसे ही एक साल के एक हज़ार नौ सौ उन्यासी बड़े moves, मैंने एक PDF में marked रखे हैं: हर move कहाँ से शुरू हुआ। Link bio में, सिर्फ़ एक सौ निन्यानवे रुपये। ये signal नहीं, सीखने का tool है। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "ऐसे",
+     "aise",
+     "ऐसी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1 saal ke *1,979* bade moves",
+    "ek PDF mein *marked*",
+    "*₹199* · link in bio",
+    "signal nahi, *seekhne ka tool*",
+    "yeh sirf *education* hai"
+   ],
+   "product": true
+  }
+ ],
+ "dup": {
+  "pair": "BTC/USDT",
+  "chart_date": "2026-12-26",
+  "lesson": "rr-check-target-too-close",
+  "hook": "Sweep, MSS, FVG teeno mil gaye"
+ }
+}

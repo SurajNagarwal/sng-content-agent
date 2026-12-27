@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "renderer": "v4",
+ "spec": "spec.json",
+ "bars": "bars_ethusdt_15m.csv",
+ "scenes": "spec.json",
+ "tempo": 1.2,
+ "tts": {
+  "provider": "gemini",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "lang": "hi-IN",
+  "speakers": {
+   "M": {
+    "name": "Mentor",
+    "voice": "Puck"
+   },
+   "S": {
+    "name": "Student",
+    "voice": "Leda"
+   }
+  }
+ },
+ "note": "Look v4. ETH/USDT 15m, 21 Dec 2026 IST (Tauric bars): downtrend (01:30 high 1,557.81, 05:30 high 1,541.69), equal highs 1,521.15/1,521.16 (07:30/07:45) swept 12:00 (wick 1,525.15, close 1,519.65), lower high 1,524.23 at 13:15, 11:30 low 1,510.81 broken at 13:45 (close 1,506.19), 14:15 low 1,486.93, 20:00 low 1,465.16. Lesson: a bounce in a downtrend is not a reversal."
+}
