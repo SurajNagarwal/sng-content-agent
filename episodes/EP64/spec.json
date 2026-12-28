@@ -1,0 +1,267 @@
+{
+ "episode": "EP64",
+ "format": "look v4 Trading Class (mentor + student), Missed Move",
+ "title": "Direction se pehle",
+ "title_accent": "3 check",
+ "kicker": "ETH · 15 MIN",
+ "tempo": 1.2,
+ "tail": 1.6,
+ "summary_title": "Aapki checklist",
+ "product": {
+  "kicker": "LINK IN BIO",
+  "name": "MOVE FINDER",
+  "line1": "1 saal ki Gold research",
+  "line2": "Research, not a signal",
+  "price": "₹199"
+ },
+ "chart": {
+  "window": [
+   "2026-12-22T01:45",
+   "2026-12-22T09:30"
+  ],
+  "label": "22 Dec 2026 · ETH/USDT · 15m · Hypothetical study, not a signal",
+  "liq_label": "5 baje ka low"
+ },
+ "setup": {
+  "side": "bull",
+  "liq_t": "2026-12-22T05:00",
+  "liq_price": 1479.16,
+  "liq_tol": 0.0002,
+  "sweep_t": "2026-12-22T07:00",
+  "mss_from_t": "2026-12-22T06:00",
+  "mss_price": 1490.09,
+  "mss_t": "2026-12-22T07:45",
+  "mss_ok": true
+ },
+ "checks": [
+  {
+   "name": "Upar",
+   "sub": "upar ke stops gaye?",
+   "icon": "liq"
+  },
+  {
+   "name": "Neeche",
+   "sub": "neeche ke stops gaye?",
+   "icon": "sweep"
+  },
+  {
+   "name": "Aakhri MSS",
+   "sub": "kis taraf toota?",
+   "icon": "mss"
+  }
+ ],
+ "verdict": {
+  "text": "Aakhri MSS = direction",
+  "tone": "green"
+ },
+ "scenes": [
+  {
+   "who": "S",
+   "say": "छह बजे ऊपर का sweep हुआ, मैंने sell किया। फिर price ऊपर क्यों भागा?",
+   "caption": [
+    "6 baje *upar ka sweep*, maine sell kiya",
+    "phir price *upar kyun* bhaaga?"
+   ],
+   "step": 0,
+   "card": "Kya hua tha?",
+   "ask": "sell?",
+   "ask_at": [
+    640,
+    600
+   ],
+   "sfx": "pop"
+  },
+  {
+   "who": "M",
+   "say": "Direction से पहले तीन check. पहला: ऊपर क्या हुआ? बाईस December, सुबह सवा पाँच और पौने छह बजे के high, चौदह सौ अठासी। छह बजे wick चौदह सौ नब्बे तक, close वापस नीचे।",
+   "anchor": {
+    "any": [
+     "Direction",
+     "डायरेक्शन"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "direction se pehle *3 check*",
+    "pehla: *upar* kya hua?",
+    "22 Dec: 5:15 aur 5:45 ke high *1,488*",
+    "6 baje wick *1,490*, close wapas neeche"
+   ],
+   "step": 0,
+   "card": "Upar",
+   "check": [
+    0,
+    "ok",
+    4.6
+   ],
+   "note": "upar ka sweep",
+   "note_at": [
+    330,
+    650
+   ]
+  },
+  {
+   "who": "S",
+   "say": "हाँ, इसलिए तो sell!",
+   "anchor": {
+    "any": [
+     "हाँ",
+     "हां",
+     "haan"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "haan, isliye toh *sell!*"
+   ]
+  },
+  {
+   "who": "M",
+   "say": "दूसरा: नीचे क्या हुआ? पाँच बजे का low, चौदह सौ उन्यासी। सात बजे wick चौदह सौ सतहत्तर तक, close वापस ऊपर।",
+   "anchor": {
+    "any": [
+     "दूसरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "doosra: *neeche* kya hua?",
+    "5 baje ka low *1,479*",
+    "7 baje wick *1,477*, close *wapas upar*"
+   ],
+   "step": 1,
+   "card": "Neeche",
+   "marks": [
+    "liq",
+    "sweep"
+   ],
+   "reveal_to": "2026-12-22T07:00",
+   "check": [
+    1,
+    "ok",
+    3.0
+   ],
+   "stamp": "DONO TARAF",
+   "stamp_at": [
+    350,
+    690
+   ],
+   "sfx": "stamp"
+  },
+  {
+   "who": "S",
+   "say": "दोनों तरफ़ के stops! तो अब किस तरफ़?",
+   "anchor": {
+    "any": [
+     "दोनों"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "*dono taraf* ke stops!",
+    "toh ab *kis taraf?*"
+   ]
+  },
+  {
+   "who": "M",
+   "say": "तीसरा: आखिरी MSS किस तरफ़? पौने आठ बजे close चौदह सौ पंचानवे, छह बजे का high टूटा। ऊपर।",
+   "anchor": {
+    "any": [
+     "तीसरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "teesra: *aakhri MSS* kis taraf?",
+    "7:45 baje close *1,495*",
+    "6 baje ka high toota: *upar*"
+   ],
+   "step": 2,
+   "card": "Aakhri MSS",
+   "marks": [
+    "mss"
+   ],
+   "reveal_to": "2026-12-22T07:45",
+   "check": [
+    2,
+    "ok",
+    2.6
+   ]
+  },
+  {
+   "who": "M",
+   "say": "और साढ़े आठ बजे ETH पंद्रह सौ तेरह पे।",
+   "anchor": {
+    "any": [
+     "और",
+     "aur"
+    ],
+    "nth": 2
+   },
+   "caption": [
+    "8:30 baje",
+    "ETH *1,513* pe"
+   ],
+   "reveal_to": "2026-12-22T09:30",
+   "reveal_frac": 0.7
+  },
+  {
+   "who": "S",
+   "say": "मतलब पहला sweep देख के trade नहीं?",
+   "anchor": {
+    "any": [
+     "मतलब"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "matlab *pehla sweep* dekh ke",
+    "trade nahi?"
+   ]
+  },
+  {
+   "who": "M",
+   "say": "Range में दोनों तरफ़ stops होते हैं। दोनों sweep देखो, फिर आखिरी MSS. ये checklist save करो। तुमने कभी एक sweep देख के जल्दी trade लिया? Comment करो।",
+   "anchor": {
+    "any": [
+     "Range",
+     "रेंज"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "range mein *dono taraf* stops",
+    "dono sweep dekho, phir *aakhri MSS*",
+    "checklist *save* karo",
+    "jaldi trade liya kabhi? *comment* karo"
+   ],
+   "summary": true
+  },
+  {
+   "who": "M",
+   "say": "ऐसे ही एक साल के एक हज़ार नौ सौ उन्यासी बड़े moves, मैंने एक PDF में marked रखे हैं: हर move कहाँ से शुरू हुआ। Link bio में, सिर्फ़ एक सौ निन्यानवे रुपये। ये signal नहीं, सीखने का tool है। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "ऐसे",
+     "aise",
+     "ऐसी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1 saal ke *1,979* bade moves",
+    "ek PDF mein *marked*",
+    "*₹199* · link in bio",
+    "signal nahi, *seekhne ka tool*",
+    "yeh sirf *education* hai"
+   ],
+   "product": true
+  }
+ ],
+ "dup": {
+  "pair": "ETH/USDT",
+  "chart_date": "2026-12-22",
+  "lesson": "both-sides-swept-last-mss-decides",
+  "hook": "6 baje upar ka sweep hua"
+ }
+}

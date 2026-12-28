@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "renderer": "v4",
+ "spec": "spec.json",
+ "bars": "bars_ethusdt_15m.csv",
+ "scenes": "spec.json",
+ "tempo": 1.2,
+ "tts": {
+  "provider": "gemini",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "lang": "hi-IN",
+  "speakers": {
+   "M": {
+    "name": "Mentor",
+    "voice": "Puck"
+   },
+   "S": {
+    "name": "Student",
+    "voice": "Leda"
+   }
+  }
+ },
+ "note": "Look v4. ETH/USDT 15m, 22 Dec 2026 IST (Tauric bars): highs 1,488.55 (05:15) / 1,487.80 (05:45) swept 06:00 (wick 1,490.09, close 1,487.34); 06:30 close 1,480.99 below the 05:45 low 1,483.04 (first MSS, down). Low 1,479.16 (05:00) swept 07:00 (wick 1,477.42, close 1,479.68). 07:45 close 1,495.10 above the 06:00 high 1,490.09 (last MSS, up). 08:30 high 1,513.22. Lesson: in a range both sides get swept; the last MSS shows the direction."
+}

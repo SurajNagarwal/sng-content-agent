@@ -1,0 +1,310 @@
+{
+ "episode": "EP63",
+ "format": "look v4 Trading Class (mentor + student), Missed Move",
+ "title": "Entry se pehle",
+ "title_accent": "3 check",
+ "kicker": "BTC · 15 MIN",
+ "tempo": 1.2,
+ "tail": 1.6,
+ "summary_title": "Aapki checklist",
+ "product": {
+  "kicker": "LINK IN BIO",
+  "name": "MOVE FINDER",
+  "line1": "1 saal ki Gold research",
+  "line2": "Research, not a signal",
+  "price": "₹199"
+ },
+ "chart": {
+  "window": [
+   "2026-12-27T23:30",
+   "2026-12-28T08:30"
+  ],
+  "label": "28 Dec 2026 · BTC/USDT · 15m · Hypothetical study, not a signal",
+  "liq_label": "2 baar same high"
+ },
+ "setup": {
+  "side": "bear",
+  "liq_t": "2026-12-28T00:45",
+  "liq_price": 50288.6,
+  "liq_tol": 0.0003,
+  "sweep_t": "2026-12-28T02:00",
+  "mss_from_t": "2026-12-28T00:45",
+  "mss_price": 50141.0,
+  "mss_t": "2026-12-28T02:00",
+  "fvg_t": "2026-12-28T02:15",
+  "fvg_lo": 49871.2,
+  "fvg_hi": 49945.6,
+  "entry": 49871.2,
+  "entry_t": "2026-12-28T03:45",
+  "stop": 50300.0,
+  "rr_max": 3,
+  "mss_ok": true
+ },
+ "checks": [
+  {
+   "name": "Liquidity",
+   "sub": "stops kahan hain",
+   "icon": "liq"
+  },
+  {
+   "name": "Sweep + MSS",
+   "sub": "wick upar, low toota",
+   "icon": "sweep"
+  },
+  {
+   "name": "Entry",
+   "sub": "agla FVG, chase nahi",
+   "icon": "fvg"
+  }
+ ],
+ "verdict": {
+  "text": "Pehla FVG miss = setup khatam nahi",
+  "tone": "green"
+ },
+ "scenes": [
+  {
+   "who": "S",
+   "say": "FVG में entry नहीं मिली, price नीचे भाग गया! अब पीछे भागूँ?",
+   "caption": [
+    "FVG mein *entry nahi mili*",
+    "price neeche bhaag gaya! ab *peeche bhaagun?*"
+   ],
+   "step": 0,
+   "card": "Kya hua tha?",
+   "ask": "ab?",
+   "ask_at": [
+    640,
+    600
+   ],
+   "sfx": "pop"
+  },
+  {
+   "who": "M",
+   "say": "Entry से पहले तीन check. पहला: liquidity. अट्ठाईस December, रात पौने एक और पौने दो बजे, दो बार same high, पचास हज़ार दो सौ अस्सी के पास।",
+   "anchor": {
+    "any": [
+     "Entry",
+     "एंट्री"
+    ],
+    "nth": 2
+   },
+   "caption": [
+    "entry se pehle *3 check*",
+    "pehla: *liquidity*",
+    "28 Dec: raat 12:45 aur 1:45",
+    "2 baar same high *50,280*"
+   ],
+   "step": 0,
+   "card": "Liquidity",
+   "marks": [
+    "liq"
+   ],
+   "check": [
+    0,
+    "ok",
+    3.4
+   ]
+  },
+  {
+   "who": "S",
+   "say": "और दो बजे wick पचास हज़ार दो सौ निन्यानवे तक गई!",
+   "anchor": {
+    "any": [
+     "और",
+     "aur"
+    ],
+    "nth": 2
+   },
+   "caption": [
+    "2 baje wick *50,299* tak!"
+   ],
+   "step": 1,
+   "card": "Sweep + MSS",
+   "marks": [
+    "sweep"
+   ],
+   "reveal_to": "2026-12-28T02:00"
+  },
+  {
+   "who": "M",
+   "say": "हाँ, और close उनचास हज़ार नौ सौ पचपन पे, वापस नीचे। उसी candle ने पिछला low, पचास हज़ार एक सौ इकतालीस, भी तोड़ दिया।",
+   "anchor": {
+    "any": [
+     "हाँ",
+     "हां",
+     "haan"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "close *49,955*, wapas neeche",
+    "usi candle ne low *50,141* toda"
+   ],
+   "marks": [
+    "mss"
+   ],
+   "check": [
+    1,
+    "ok",
+    2.6
+   ]
+  },
+  {
+   "who": "S",
+   "say": "पर पहले FVG में price वापस आया ही नहीं!",
+   "anchor": {
+    "any": [
+     "पर",
+     "par"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "par pehle FVG mein",
+    "price *wapas aaya hi nahi!*"
+   ],
+   "reveal_to": "2026-12-28T03:30",
+   "note": "FVG 1: no fill",
+   "note_at": [
+    330,
+    650
+   ]
+  },
+  {
+   "who": "M",
+   "say": "इसलिए तीसरा check: entry. पीछे मत भागो, अगला FVG देखो। सवा दो बजे दूसरा FVG बना, उनचास हज़ार आठ सौ इकहत्तर से उनचास हज़ार नौ सौ छियालीस।",
+   "anchor": {
+    "any": [
+     "इसलिए"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "teesra: *entry*",
+    "peeche mat bhaago, *agla FVG* dekho",
+    "FVG 2: *49,871 - 49,946*"
+   ],
+   "step": 2,
+   "card": "Entry",
+   "marks": [
+    "fvg"
+   ],
+   "stamp": "CHASE MAT KARO",
+   "stamp_at": [
+    350,
+    690
+   ],
+   "sfx": "stamp"
+  },
+  {
+   "who": "M",
+   "say": "पौने चार बजे price वापस आया। Entry उनचास हज़ार आठ सौ इकहत्तर, stop wick के ऊपर, पचास हज़ार तीन सौ।",
+   "anchor": {
+    "any": [
+     "पौने"
+    ],
+    "nth": 3
+   },
+   "caption": [
+    "3:45 baje price *wapas aaya*",
+    "entry *49,871*, stop *50,300*"
+   ],
+   "marks": [
+    "rr"
+   ],
+   "reveal_to": "2026-12-28T03:45",
+   "check": [
+    2,
+    "ok",
+    2.2
+   ]
+  },
+  {
+   "who": "S",
+   "say": "फिर क्या हुआ?",
+   "anchor": {
+    "any": [
+     "फिर"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "phir *kya hua?*"
+   ]
+  },
+  {
+   "who": "M",
+   "say": "चार बजे एक-एक। पाँच बजे एक-दो। और सुबह सवा आठ बजे तक एक-तीन, अड़तालीस हज़ार पाँच सौ।",
+   "anchor": {
+    "any": [
+     "चार"
+    ],
+    "nth": 2
+   },
+   "caption": [
+    "4 baje *1:1*, 5 baje *1:2*",
+    "subah 8:15 tak *1:3*, *48,500*"
+   ],
+   "reveal_to": "2026-12-28T08:30",
+   "reveal_frac": 0.8
+  },
+  {
+   "who": "S",
+   "say": "मतलब पहला FVG miss हुआ, तो setup खत्म नहीं?",
+   "anchor": {
+    "any": [
+     "मतलब"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "matlab pehla FVG miss,",
+    "toh setup *khatam nahi?*"
+   ]
+  },
+  {
+   "who": "M",
+   "say": "ज़रूरी नहीं। पीछे मत भागो, अगले zone का wait करो। ये checklist save करो। Entry miss होने पे तुम क्या करते हो? Comment करो।",
+   "anchor": {
+    "any": [
+     "ज़रूरी",
+     "जरूरी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "*zaroori nahi*",
+    "agle zone ka *wait* karo",
+    "checklist *save* karo",
+    "entry miss pe kya karte ho? *comment* karo"
+   ],
+   "summary": true
+  },
+  {
+   "who": "M",
+   "say": "ऐसे ही एक साल के एक हज़ार नौ सौ उन्यासी बड़े moves, मैंने एक PDF में marked रखे हैं: हर move कहाँ से शुरू हुआ। Link bio में, सिर्फ़ एक सौ निन्यानवे रुपये। ये signal नहीं, सीखने का tool है। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "ऐसे",
+     "aise",
+     "ऐसी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1 saal ke *1,979* bade moves",
+    "ek PDF mein *marked*",
+    "*₹199* · link in bio",
+    "signal nahi, *seekhne ka tool*",
+    "yeh sirf *education* hai"
+   ],
+   "product": true
+  }
+ ],
+ "dup": {
+  "pair": "BTC/USDT",
+  "chart_date": "2026-12-28",
+  "lesson": "second-fvg-entry-after-first-miss",
+  "hook": "FVG mein entry nahi mili"
+ }
+}
