@@ -1,0 +1,295 @@
+{
+ "episode": "EP61",
+ "format": "look v4 Trading Class (mentor + student), Missed Move",
+ "title": "Stop lagane se pehle",
+ "title_accent": "3 check",
+ "kicker": "ETH · 15 MIN",
+ "tempo": 1.2,
+ "tail": 1.6,
+ "summary_title": "Aapki checklist",
+ "product": {
+  "kicker": "LINK IN BIO",
+  "name": "MOVE FINDER",
+  "line1": "1 saal ki Gold research",
+  "line2": "Research, not a signal",
+  "price": "₹199"
+ },
+ "chart": {
+  "window": [
+   "2026-12-27T13:00",
+   "2026-12-27T23:30"
+  ],
+  "label": "27 Dec 2026 · ETH/USDT · 15m · Hypothetical study, not a signal",
+  "liq_label": "subah ka low"
+ },
+ "setup": {
+  "side": "bull",
+  "liq_t": "2026-12-27T10:15",
+  "liq_price": 1575.8,
+  "liq_tol": 0.0002,
+  "sweep_t": "2026-12-27T19:00",
+  "mss_from_t": "2026-12-27T18:45",
+  "mss_price": 1595.87,
+  "mss_t": "2026-12-27T20:45",
+  "entry": 1592.4,
+  "entry_t": "2026-12-27T18:15",
+  "stop": 1587.5,
+  "rr_max": 2,
+  "stop_hit_t": "2026-12-27T19:00",
+  "mss_ok": true
+ },
+ "checks": [
+  {
+   "name": "Stops",
+   "sub": "sabka stop kahan?",
+   "icon": "liq"
+  },
+  {
+   "name": "Liquidity",
+   "sub": "badi liquidity kahan?",
+   "icon": "sweep"
+  },
+  {
+   "name": "Structure",
+   "sub": "sweep ke baad MSS",
+   "icon": "mss"
+  }
+ ],
+ "verdict": {
+  "text": "Obvious stop = liquidity",
+  "tone": "red"
+ },
+ "scenes": [
+  {
+   "who": "S",
+   "say": "मेरा stop सिर्फ़ पाँच dollar दूर था। एक candle आई, और stop hit!",
+   "caption": [
+    "mera stop sirf *5 dollar* door tha",
+    "ek candle aayi, *stop hit!*"
+   ],
+   "step": 0,
+   "card": "Kya hua tha?",
+   "ask": "stop?",
+   "ask_at": [
+    640,
+    600
+   ],
+   "sfx": "pop"
+  },
+  {
+   "who": "M",
+   "say": "Stop लगाने से पहले तीन check. पहला: यहाँ किसके stops हैं? सत्ताईस December, साढ़े तीन, पाँच और छह बजे, तीन बार same low, पंद्रह सौ अठासी।",
+   "anchor": {
+    "any": [
+     "Stop",
+     "स्टॉप"
+    ],
+    "nth": 3
+   },
+   "caption": [
+    "stop lagane se pehle *3 check*",
+    "pehla: *kiske stops?*",
+    "27 Dec: 3:30, 5 aur 6 baje",
+    "teen baar same low *1,588*"
+   ],
+   "step": 0,
+   "card": "Stops",
+   "note": "3 baar 1,588",
+   "note_at": [
+    330,
+    650
+   ]
+  },
+  {
+   "who": "S",
+   "say": "हाँ, मैंने सवा छह बजे पंद्रह सौ बानवे पे buy किया, stop पंद्रह सौ सत्तासी पे।",
+   "anchor": {
+    "any": [
+     "हाँ",
+     "हां",
+     "haan"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "haan, maine 6:15 baje *1,592* pe buy kiya",
+    "stop *1,587* pe"
+   ],
+   "marks": [
+    "rr"
+   ]
+  },
+  {
+   "who": "M",
+   "say": "वही गलती। तीन बार same low, मतलब सबका stop वहीं। तुम्हारा stop भी उन्हीं के साथ।",
+   "anchor": {
+    "any": [
+     "वही",
+     "वहीं"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "*wahi galti*",
+    "teen baar same low = *sabka stop* wahin",
+    "tumhara stop bhi *unke saath*"
+   ],
+   "check": [
+    0,
+    "fail",
+    2.5
+   ],
+   "stamp": "SABKA STOP",
+   "stamp_at": [
+    350,
+    690
+   ],
+   "sfx": "stamp"
+  },
+  {
+   "who": "M",
+   "say": "दूसरा: बड़ी liquidity कहाँ? सुबह का low, पंद्रह सौ छिहत्तर। शाम सात बजे wick पंद्रह सौ सड़सठ तक गई, और close वापस ऊपर।",
+   "anchor": {
+    "any": [
+     "दूसरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "doosra: *badi liquidity*",
+    "subah ka low *1,576*",
+    "shaam 7 baje wick *1,567* tak",
+    "close *wapas upar*"
+   ],
+   "step": 1,
+   "card": "Liquidity",
+   "marks": [
+    "liq",
+    "sweep"
+   ],
+   "reveal_to": "2026-12-27T19:00",
+   "check": [
+    1,
+    "ok",
+    3.2
+   ]
+  },
+  {
+   "who": "S",
+   "say": "मतलब मेरा stop ही liquidity था?",
+   "anchor": {
+    "any": [
+     "मतलब"
+    ],
+    "nth": 2
+   },
+   "caption": [
+    "matlab mera stop hi",
+    "*liquidity* tha?"
+   ]
+  },
+  {
+   "who": "M",
+   "say": "हाँ। तीसरा: structure. रात पौने नौ बजे पिछला high, पंद्रह सौ छियानवे, टूट गया।",
+   "anchor": {
+    "any": [
+     "हाँ",
+     "हां",
+     "haan"
+    ],
+    "nth": 2
+   },
+   "caption": [
+    "haan. teesra: *structure*",
+    "8:45 baje high *1,596* toota"
+   ],
+   "step": 2,
+   "card": "Structure",
+   "marks": [
+    "mss"
+   ],
+   "reveal_to": "2026-12-27T20:45",
+   "check": [
+    2,
+    "ok",
+    2.4
+   ]
+  },
+  {
+   "who": "M",
+   "say": "और रात सवा ग्यारह बजे, ETH सोलह सौ तेरह पे।",
+   "anchor": {
+    "any": [
+     "और",
+     "aur"
+    ],
+    "nth": 4
+   },
+   "caption": [
+    "raat 11:15 baje",
+    "ETH *1,613* pe"
+   ],
+   "reveal_to": "2026-12-27T23:30",
+   "reveal_frac": 0.7
+  },
+  {
+   "who": "S",
+   "say": "यानी price पहले stops लेने नीचे गया, फिर ऊपर?",
+   "anchor": {
+    "any": [
+     "यानी",
+     "यानि"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "yaani price pehle *stops* lene gaya,",
+    "phir *upar?*"
+   ]
+  },
+  {
+   "who": "M",
+   "say": "बिल्कुल। जहाँ सबके stops हैं, price वहीं जाता है। Obvious low के ठीक नीचे stop, मतलब liquidity. ये checklist save करो। तुम्हारा stop कभी एक wick से hit हुआ है? Comment करो।",
+   "anchor": {
+    "any": [
+     "बिल्कुल",
+     "बिलकुल"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "jahan *sabke stops*, price wahin",
+    "obvious low ke neeche stop = *liquidity*",
+    "checklist *save* karo",
+    "kabhi *wick* se stop hit hua? *comment* karo"
+   ],
+   "summary": true
+  },
+  {
+   "who": "M",
+   "say": "ऐसे ही एक साल के एक हज़ार नौ सौ उन्यासी बड़े moves, मैंने एक PDF में marked रखे हैं: हर move कहाँ से शुरू हुआ। Link bio में, सिर्फ़ एक सौ निन्यानवे रुपये। ये signal नहीं, सीखने का tool है। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "ऐसे",
+     "aise",
+     "ऐसी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1 saal ke *1,979* bade moves",
+    "ek PDF mein *marked*",
+    "*₹199* · link in bio",
+    "signal nahi, *seekhne ka tool*",
+    "yeh sirf *education* hai"
+   ],
+   "product": true
+  }
+ ],
+ "dup": {
+  "pair": "ETH/USDT",
+  "chart_date": "2026-12-27",
+  "lesson": "stop-under-obvious-low-is-liquidity",
+  "hook": "Mera stop sirf 5 dollar door tha"
+ }
+}

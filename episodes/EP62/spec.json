@@ -1,0 +1,307 @@
+{
+ "episode": "EP62",
+ "format": "look v4 Trading Class (mentor + student), Missed Move",
+ "title": "Exit se pehle",
+ "title_accent": "3 check",
+ "kicker": "BTC · 15 MIN",
+ "tempo": 1.2,
+ "tail": 1.6,
+ "summary_title": "Aapki checklist",
+ "product": {
+  "kicker": "LINK IN BIO",
+  "name": "MOVE FINDER",
+  "line1": "1 saal ki Gold research",
+  "line2": "Research, not a signal",
+  "price": "₹199"
+ },
+ "chart": {
+  "window": [
+   "2026-12-19T12:30",
+   "2026-12-19T23:15"
+  ],
+  "label": "19 Dec 2026 · BTC/USDT · 15m · Hypothetical study, not a signal",
+  "liq_label": "subah ka high"
+ },
+ "setup": {
+  "side": "bear",
+  "liq_t": "2026-12-19T07:00",
+  "liq_price": 47350.0,
+  "liq_tol": 0.0002,
+  "sweep_t": "2026-12-19T13:45",
+  "mss_from_t": "2026-12-19T12:45",
+  "mss_price": 47061.3,
+  "mss_t": "2026-12-19T14:15",
+  "fvg_t": "2026-12-19T14:00",
+  "fvg_lo": 47164.2,
+  "fvg_hi": 47249.0,
+  "entry": 47164.2,
+  "entry_t": "2026-12-19T16:15",
+  "stop": 47470.0,
+  "rr_max": 2,
+  "mss_ok": true
+ },
+ "checks": [
+  {
+   "name": "Stop",
+   "sub": "hit hua ya nahi?",
+   "icon": "rr"
+  },
+  {
+   "name": "Structure",
+   "sub": "sweep high ke upar close?",
+   "icon": "mss"
+  },
+  {
+   "name": "Target",
+   "sub": "neeche liquidity baaki?",
+   "icon": "liq"
+  }
+ ],
+ "verdict": {
+  "text": "Darr se exit = plan nahi",
+  "tone": "red"
+ },
+ "scenes": [
+  {
+   "who": "S",
+   "say": "Price मेरे stop से सिर्फ़ चौंतीस dollar दूर था! मैंने डर के trade बंद कर दिया।",
+   "caption": [
+    "price mere stop se sirf *34 dollar* door!",
+    "maine *darr* ke trade band kar diya"
+   ],
+   "step": 0,
+   "card": "Kya hua tha?",
+   "ask": "exit?",
+   "ask_at": [
+    640,
+    600
+   ],
+   "sfx": "pop"
+  },
+  {
+   "who": "M",
+   "say": "पहले setup देखो। उन्नीस December, सुबह सात बजे और दोपहर एक बजे, same high, सैंतालीस हज़ार तीन सौ पचास।",
+   "anchor": {
+    "any": [
+     "पहले"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "pehle *setup* dekho",
+    "19 Dec: subah 7 aur dopahar 1 baje",
+    "same high *47,350*"
+   ],
+   "step": 0,
+   "card": "Setup",
+   "marks": [
+    "liq"
+   ]
+  },
+  {
+   "who": "M",
+   "say": "पौने दो बजे wick सैंतालीस हज़ार चार सौ सड़सठ तक, close वापस नीचे। सवा दो बजे पिछला low टूटा।",
+   "anchor": {
+    "any": [
+     "पौने"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1:45 baje wick *47,467*, close *wapas neeche*",
+    "2:15 baje pichhla low *toota*"
+   ],
+   "marks": [
+    "sweep",
+    "mss"
+   ],
+   "reveal_to": "2026-12-19T14:15"
+  },
+  {
+   "who": "S",
+   "say": "और मैंने सवा चार बजे FVG पे sell लिया, सैंतालीस हज़ार एक सौ चौंसठ। Stop wick के ऊपर।",
+   "anchor": {
+    "any": [
+     "और",
+     "aur"
+    ],
+    "nth": 2
+   },
+   "caption": [
+    "maine 4:15 baje *FVG* pe sell liya",
+    "*47,164*, stop wick ke upar"
+   ],
+   "marks": [
+    "fvg",
+    "rr"
+   ],
+   "reveal_to": "2026-12-19T16:15"
+  },
+  {
+   "who": "S",
+   "say": "फिर रात नौ बजे price सैंतालीस हज़ार चार सौ छत्तीस! बस, मैं निकल गया।",
+   "anchor": {
+    "any": [
+     "फिर"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "phir raat 9 baje *47,436!*",
+    "bas, main *nikal gaya*"
+   ],
+   "reveal_to": "2026-12-19T21:00",
+   "note": "34 door",
+   "note_at": [
+    330,
+    650
+   ]
+  },
+  {
+   "who": "M",
+   "say": "Exit से पहले तीन check. पहला: stop hit हुआ? नहीं। चौंतीस dollar दूर, पर hit नहीं।",
+   "anchor": {
+    "any": [
+     "Exit",
+     "एग्जिट",
+     "एक्जिट"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "exit se pehle *3 check*",
+    "pehla: stop hit hua? *nahi*"
+   ],
+   "step": 0,
+   "card": "Stop",
+   "check": [
+    0,
+    "ok",
+    2.6
+   ]
+  },
+  {
+   "who": "M",
+   "say": "दूसरा: क्या कोई candle sweep high के ऊपर close हुई? नहीं। Setup अभी भी valid.",
+   "anchor": {
+    "any": [
+     "दूसरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "doosra: sweep high ke upar *close?*",
+    "*nahi*. setup abhi bhi *valid*"
+   ],
+   "step": 1,
+   "card": "Structure",
+   "check": [
+    1,
+    "ok",
+    2.4
+   ]
+  },
+  {
+   "who": "M",
+   "say": "तीसरा: target. नीचे दोपहर के दो same low, छियालीस हज़ार आठ सौ पचहत्तर, अभी बाकी थे।",
+   "anchor": {
+    "any": [
+     "तीसरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "teesra: *target*",
+    "neeche 2 same low *46,875*",
+    "abhi *baaki* the"
+   ],
+   "step": 2,
+   "card": "Target",
+   "check": [
+    2,
+    "ok",
+    2.4
+   ]
+  },
+  {
+   "who": "S",
+   "say": "तो फिर क्या हुआ?",
+   "anchor": {
+    "any": [
+     "तो",
+     "to"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "toh phir *kya hua?*"
+   ]
+  },
+  {
+   "who": "M",
+   "say": "पौने ग्यारह बजे एक-एक, और ग्यारह बजे price छियालीस हज़ार पाँच सौ तक। एक-दो।",
+   "anchor": {
+    "any": [
+     "पौने"
+    ],
+    "nth": 2
+   },
+   "caption": [
+    "10:45 baje *1:1*",
+    "11 baje *46,500* tak: *1:2*"
+   ],
+   "reveal_to": "2026-12-19T23:15",
+   "reveal_frac": 0.7,
+   "stamp": "1 : 2",
+   "stamp_at": [
+    350,
+    690
+   ],
+   "sfx": "stamp"
+  },
+  {
+   "who": "M",
+   "say": "Exit plan से होता है, डर से नहीं। ये checklist save करो। तुमने कभी डर के trade बंद किया है? Comment करो।",
+   "anchor": {
+    "any": [
+     "Exit",
+     "एग्जिट",
+     "एक्जिट"
+    ],
+    "nth": 2
+   },
+   "caption": [
+    "exit *plan* se, *darr* se nahi",
+    "checklist *save* karo",
+    "kabhi darr ke trade band kiya? *comment* karo"
+   ],
+   "summary": true
+  },
+  {
+   "who": "M",
+   "say": "ऐसे ही एक साल के एक हज़ार नौ सौ उन्यासी बड़े moves, मैंने एक PDF में marked रखे हैं: हर move कहाँ से शुरू हुआ। Link bio में, सिर्फ़ एक सौ निन्यानवे रुपये। ये signal नहीं, सीखने का tool है। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "ऐसे",
+     "aise",
+     "ऐसी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1 saal ke *1,979* bade moves",
+    "ek PDF mein *marked*",
+    "*₹199* · link in bio",
+    "signal nahi, *seekhne ka tool*",
+    "yeh sirf *education* hai"
+   ],
+   "product": true
+  }
+ ],
+ "dup": {
+  "pair": "BTC/USDT",
+  "chart_date": "2026-12-19",
+  "lesson": "dont-exit-early-on-fear-plan-decides",
+  "hook": "Price mere stop se sirf 34 dollar"
+ }
+}

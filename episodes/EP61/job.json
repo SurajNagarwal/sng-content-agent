@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "renderer": "v4",
+ "spec": "spec.json",
+ "bars": "bars_ethusdt_15m.csv",
+ "scenes": "spec.json",
+ "tempo": 1.2,
+ "tts": {
+  "provider": "gemini",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "lang": "hi-IN",
+  "speakers": {
+   "M": {
+    "name": "Mentor",
+    "voice": "Puck"
+   },
+   "S": {
+    "name": "Student",
+    "voice": "Leda"
+   }
+  }
+ },
+ "note": "Look v4. ETH/USDT 15m, 27 Dec 2026 IST (Tauric bars): 1,588 lows touched 15:30 (1,588.01), 17:00 (1,588.77), 18:00 (1,589.61). Student buy 18:15 ~1,592.4, stop 1,587.5 (hypothetical). 19:00 candle wick 1,567.14 (below morning lows 1,575.80 at 10:15 / 1,576.16 at 11:30), close 1,577.90 = sweep, student's stop hit. MSS 20:45 close 1,596.48 above 18:45 high 1,595.87. 19:30 high 1,599.00; 23:15 high 1,612.99. Lesson: a stop just under an obvious low is liquidity."
+}
