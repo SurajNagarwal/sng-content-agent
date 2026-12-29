@@ -1,0 +1,331 @@
+{
+ "episode": "EP65",
+ "format": "look v4 Trading Class (mentor + student), Missed Move",
+ "title": "Sell se pehle",
+ "title_accent": "4 check",
+ "kicker": "GOLD · 15 MIN",
+ "tempo": 1.2,
+ "tail": 1.6,
+ "summary_title": "Aapki checklist",
+ "product": {
+  "kicker": "LINK IN BIO",
+  "name": "MOVE FINDER",
+  "line1": "1 saal ki Gold research",
+  "line2": "Research, not a signal",
+  "price": "₹199"
+ },
+ "chart": {
+  "window": [
+   "2026-12-28T10:15",
+   "2026-12-28T19:15"
+  ],
+  "label": "28 Dec 2026 · Gold (futures) · 15m · Hypothetical study, not a signal",
+  "liq_label": "2 baar same high"
+ },
+ "setup": {
+  "side": "bear",
+  "liq_t": "2026-12-28T11:15",
+  "liq_price": 3622.0,
+  "liq_tol": 0.0003,
+  "sweep_t": "2026-12-28T12:00",
+  "mss_from_t": "2026-12-28T11:00",
+  "mss_price": 3609.8,
+  "mss_t": "2026-12-28T13:00",
+  "fvg_t": "2026-12-28T12:30",
+  "fvg_lo": 3615.5,
+  "fvg_hi": 3616.3,
+  "entry": 3615.5,
+  "entry_t": "2026-12-28T13:45",
+  "stop": 3624.0,
+  "rr_max": 2,
+  "mss_ok": true
+ },
+ "checks": [
+  {
+   "name": "Liquidity",
+   "sub": "stops kahan hain",
+   "icon": "liq"
+  },
+  {
+   "name": "Sweep",
+   "sub": "chhota bhi chalega",
+   "icon": "sweep"
+  },
+  {
+   "name": "MSS",
+   "sub": "close level ke paar",
+   "icon": "mss"
+  },
+  {
+   "name": "Entry",
+   "sub": "FVG pe wapas",
+   "icon": "fvg"
+  }
+ ],
+ "verdict": {
+  "text": "Sweep chhota, MSS saaf = setup valid",
+  "tone": "green"
+ },
+ "scenes": [
+  {
+   "who": "S",
+   "say": "Gold में wick सिर्फ़ एक dollar ऊपर गई... इसको भी sweep बोलते हैं?",
+   "caption": [
+    "wick sirf *1 dollar* upar gayi...",
+    "isko bhi *sweep* bolte hain?"
+   ],
+   "step": 0,
+   "card": "Kya hua tha?",
+   "ask": "sweep?",
+   "ask_at": [
+    640,
+    600
+   ],
+   "sfx": "pop"
+  },
+  {
+   "who": "M",
+   "say": "Sell से पहले चार check. पहला: liquidity. अट्ठाईस December, सुबह सवा ग्यारह और साढ़े ग्यारह बजे, दो बार same high, छत्तीस सौ बाईस।",
+   "anchor": {
+    "any": [
+     "Sell",
+     "सेल"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "sell se pehle *4 check*",
+    "pehla: *liquidity*",
+    "28 Dec: 11:15 aur 11:30",
+    "2 baar same high *3,622*"
+   ],
+   "step": 0,
+   "card": "Liquidity",
+   "marks": [
+    "liq"
+   ],
+   "check": [
+    0,
+    "ok",
+    3.4
+   ]
+  },
+  {
+   "who": "S",
+   "say": "और बारह बजे wick छत्तीस सौ तेईस तक गई, पर close वापस नीचे!",
+   "anchor": {
+    "any": [
+     "और",
+     "aur"
+    ],
+    "nth": 2
+   },
+   "caption": [
+    "12 baje wick *3,623.2* tak",
+    "par close *3,621.4*, *wapas neeche!*"
+   ],
+   "step": 1,
+   "card": "Sweep",
+   "marks": [
+    "sweep"
+   ],
+   "reveal_to": "2026-12-28T12:00"
+  },
+  {
+   "who": "M",
+   "say": "हाँ, sweep छोटा था, सिर्फ़ एक dollar बीस cents. इसलिए अकेला sweep काफ़ी नहीं, MSS चाहिए।",
+   "anchor": {
+    "any": [
+     "हाँ",
+     "हां",
+     "haan"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "haan, sweep *chhota* tha",
+    "sirf *1.2 dollar*",
+    "isliye akela sweep kaafi nahi, *MSS chahiye*"
+   ],
+   "check": [
+    1,
+    "ok",
+    1.6
+   ],
+   "note": "sirf 1.2 $",
+   "note_at": [
+    800,
+    660
+   ]
+  },
+  {
+   "who": "M",
+   "say": "तीसरा check: MSS. एक बजे close छत्तीस सौ पाँच पे हुआ। ग्यारह बजे का low, छत्तीस सौ नौ, साफ़ टूट गया।",
+   "anchor": {
+    "any": [
+     "तीसरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "teesra: *MSS*",
+    "1 baje close *3,605.8*",
+    "11 baje ka low *3,609.8* *saaf toota*"
+   ],
+   "step": 2,
+   "card": "MSS",
+   "marks": [
+    "mss"
+   ],
+   "reveal_to": "2026-12-28T13:00",
+   "check": [
+    2,
+    "ok",
+    3.2
+   ]
+  },
+  {
+   "who": "S",
+   "say": "तो entry कहाँ लेते?",
+   "anchor": {
+    "any": [
+     "तो",
+     "toh"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "toh *entry kahan* lete?"
+   ]
+  },
+  {
+   "who": "M",
+   "say": "चौथा check: entry. साढ़े बारह बजे एक छोटा FVG बना, छत्तीस सौ साढ़े पंद्रह पे।",
+   "anchor": {
+    "any": [
+     "चौथा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "chautha: *entry*",
+    "12:30 ka chhota *FVG*, *3,615.5*"
+   ],
+   "step": 3,
+   "card": "Entry",
+   "marks": [
+    "fvg"
+   ]
+  },
+  {
+   "who": "M",
+   "say": "पौने दो बजे price वापस आया। Entry छत्तीस सौ साढ़े पंद्रह, stop wick के ऊपर, छत्तीस सौ चौबीस।",
+   "anchor": {
+    "any": [
+     "पौने"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1:45 baje price *wapas aaya*",
+    "entry *3,615.5*, stop *3,624*"
+   ],
+   "marks": [
+    "rr"
+   ],
+   "reveal_to": "2026-12-28T13:45",
+   "check": [
+    3,
+    "ok",
+    2.4
+   ]
+  },
+  {
+   "who": "S",
+   "say": "फिर क्या हुआ?",
+   "anchor": {
+    "any": [
+     "फिर"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "phir *kya hua?*"
+   ]
+  },
+  {
+   "who": "M",
+   "say": "शाम साढ़े पाँच बजे एक-एक। और सात बजे एक-दो, low छत्तीस सौ चौरानवे।",
+   "anchor": {
+    "any": [
+     "शाम"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "5:30 baje *1:1*",
+    "7 baje *1:2*, low *3,594*"
+   ],
+   "reveal_to": "2026-12-28T19:15",
+   "reveal_frac": 0.8
+  },
+  {
+   "who": "S",
+   "say": "मतलब sweep का size नहीं, MSS असली बात बताता है?",
+   "anchor": {
+    "any": [
+     "मतलब"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "matlab sweep ka *size* nahi,",
+    "*MSS* asli baat batata hai?"
+   ]
+  },
+  {
+   "who": "M",
+   "say": "बिल्कुल। छोटा sweep चलेगा, अगर MSS साफ़ हो: close level के पार। ये checklist save करो। तुम sweep का size देखते हो या MSS? Comment करो।",
+   "anchor": {
+    "any": [
+     "बिल्कुल",
+     "बिलकुल"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "*bilkul*",
+    "chhota sweep chalega, agar *MSS saaf* ho",
+    "checklist *save* karo",
+    "size dekhte ho ya MSS? *comment* karo"
+   ],
+   "summary": true
+  },
+  {
+   "who": "M",
+   "say": "ऐसे ही एक साल के एक हज़ार नौ सौ उन्यासी बड़े moves, मैंने एक PDF में marked रखे हैं: हर move कहाँ से शुरू हुआ। Link bio में, सिर्फ़ एक सौ निन्यानवे रुपये। ये signal नहीं, सीखने का tool है। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "ऐसे",
+     "aise",
+     "ऐसी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1 saal ke *1,979* bade moves",
+    "ek PDF mein *marked*",
+    "*₹199* · link in bio",
+    "signal nahi, *seekhne ka tool*",
+    "yeh sirf *education* hai"
+   ],
+   "product": true
+  }
+ ],
+ "dup": {
+  "pair": "Gold",
+  "chart_date": "2026-12-28",
+  "lesson": "shallow-sweep-ok-if-mss-is-clean",
+  "hook": "Gold mein wick sirf 1 dollar"
+ }
+}

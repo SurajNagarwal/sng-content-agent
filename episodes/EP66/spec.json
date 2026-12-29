@@ -1,0 +1,312 @@
+{
+ "episode": "EP66",
+ "format": "look v4 Trading Class (mentor + student), Missed Move (honest miss)",
+ "title": "Loss ke baad",
+ "title_accent": "3 check",
+ "kicker": "BTC · 15 MIN",
+ "tempo": 1.2,
+ "tail": 1.6,
+ "summary_title": "Aapki checklist",
+ "product": {
+  "kicker": "LINK IN BIO",
+  "name": "MOVE FINDER",
+  "line1": "1 saal ki Gold research",
+  "line2": "Research, not a signal",
+  "price": "₹199"
+ },
+ "chart": {
+  "window": [
+   "2026-12-27T13:00",
+   "2026-12-27T23:15"
+  ],
+  "label": "27 Dec 2026 · BTC/USDT · 15m · Hypothetical study, not a signal",
+  "liq_label": "2 baar same low"
+ },
+ "setup": {
+  "side": "bull",
+  "liq_t": "2026-12-27T15:00",
+  "liq_price": 49664.6,
+  "liq_tol": 0.0003,
+  "sweep_t": "2026-12-27T15:30",
+  "mss_from_t": "2026-12-27T14:45",
+  "mss_price": 49900.0,
+  "mss_t": "2026-12-27T17:15",
+  "fvg_t": "2026-12-27T17:15",
+  "fvg_lo": 49822.9,
+  "fvg_hi": 49871.6,
+  "entry": 49871.6,
+  "entry_t": "2026-12-27T17:45",
+  "stop": 49570.0,
+  "rr_max": 2,
+  "stop_hit_t": "2026-12-27T19:00",
+  "mss_ok": true
+ },
+ "checks": [
+  {
+   "name": "Rules",
+   "sub": "sweep, MSS, FVG",
+   "icon": "sweep"
+  },
+  {
+   "name": "Stop",
+   "sub": "wick ke neeche",
+   "icon": "liq"
+  },
+  {
+   "name": "Risk",
+   "sub": "sirf 1R",
+   "icon": "rr"
+  }
+ ],
+ "verdict": {
+  "text": "Process sahi = acha trade, result alag",
+  "tone": "green"
+ },
+ "scenes": [
+  {
+   "who": "S",
+   "say": "Stop hit हुआ... और फिर Bitcoin पचास हज़ार चार सौ पहुँच गया! मेरा setup गलत था?",
+   "caption": [
+    "stop hit hua... aur phir *50,400!*",
+    "mera setup *galat tha?*"
+   ],
+   "step": 0,
+   "card": "Kya hua tha?",
+   "ask": "galat?",
+   "ask_at": [
+    640,
+    600
+   ],
+   "sfx": "pop"
+  },
+  {
+   "who": "M",
+   "say": "Loss के बाद तीन check. पहला: rules. सत्ताईस December, दोपहर तीन और सवा तीन बजे, दो बार same low, उनचास हज़ार छह सौ सत्तर के पास।",
+   "anchor": {
+    "any": [
+     "Loss",
+     "लॉस",
+     "लोस"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "loss ke baad *3 check*",
+    "pehla: *rules*",
+    "27 Dec: 3:00 aur 3:15",
+    "2 baar same low *49,670*"
+   ],
+   "step": 0,
+   "card": "Rules",
+   "marks": [
+    "liq"
+   ]
+  },
+  {
+   "who": "S",
+   "say": "और साढ़े तीन बजे wick उनचास हज़ार पाँच सौ सतहत्तर तक, close वापस ऊपर।",
+   "anchor": {
+    "any": [
+     "और",
+     "aur"
+    ],
+    "nth": 3
+   },
+   "caption": [
+    "3:30 baje wick *49,577* tak",
+    "close *wapas upar*"
+   ],
+   "marks": [
+    "sweep"
+   ],
+   "reveal_to": "2026-12-27T15:30"
+  },
+  {
+   "who": "M",
+   "say": "फिर सवा पाँच बजे close उनचास हज़ार नौ सौ नब्बे। पिछला high, उनचास हज़ार नौ सौ, टूट गया। ये MSS।",
+   "anchor": {
+    "any": [
+     "फिर",
+     "phir"
+    ],
+    "nth": 2
+   },
+   "caption": [
+    "5:15 baje close *49,990*",
+    "pichhla high *49,900* toota: *MSS*"
+   ],
+   "marks": [
+    "mss"
+   ],
+   "reveal_to": "2026-12-27T17:15"
+  },
+  {
+   "who": "M",
+   "say": "FVG उनचास हज़ार आठ सौ तेईस से आठ सौ बहत्तर। पौने छह बजे entry, उनचास हज़ार आठ सौ बहत्तर। Rules पूरे।",
+   "anchor": {
+    "any": [
+     "FVG",
+     "एफवीजी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "FVG *49,823 - 49,872*",
+    "5:45 baje entry *49,872*",
+    "rules *poore*"
+   ],
+   "marks": [
+    "fvg",
+    "rr"
+   ],
+   "reveal_to": "2026-12-27T17:45",
+   "check": [
+    0,
+    "ok",
+    4.6
+   ]
+  },
+  {
+   "who": "S",
+   "say": "तो stop कहाँ था?",
+   "anchor": {
+    "any": [
+     "तो",
+     "toh"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "toh *stop kahan* tha?"
+   ]
+  },
+  {
+   "who": "M",
+   "say": "दूसरा check: stop. Sweep की wick के नीचे, उनचास हज़ार पाँच सौ सत्तर। सही जगह।",
+   "anchor": {
+    "any": [
+     "दूसरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "doosra: *stop*",
+    "sweep wick ke neeche *49,570*",
+    "*sahi jagah*"
+   ],
+   "step": 1,
+   "card": "Stop",
+   "check": [
+    1,
+    "ok",
+    3.0
+   ]
+  },
+  {
+   "who": "M",
+   "say": "फिर शाम सात बजे, एक ही candle में पाँच सौ पंद्रह dollar नीचे। Stop hit।",
+   "anchor": {
+    "any": [
+     "फिर",
+     "phir"
+    ],
+    "nth": 3
+   },
+   "caption": [
+    "shaam 7 baje, *ek candle* mein",
+    "*515 dollar* neeche",
+    "*stop hit*"
+   ],
+   "reveal_to": "2026-12-27T19:00"
+  },
+  {
+   "who": "M",
+   "say": "तीसरा check: risk. Loss कितना हुआ? सिर्फ़ एक R, जो पहले से तय था।",
+   "anchor": {
+    "any": [
+     "तीसरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "teesra: *risk*",
+    "loss kitna? sirf *1R*",
+    "jo *pehle se tay* tha"
+   ],
+   "step": 2,
+   "card": "Risk",
+   "check": [
+    2,
+    "ok",
+    3.0
+   ],
+   "stamp": "SIRF -1R",
+   "stamp_at": [
+    350,
+    690
+   ],
+   "sfx": "stamp"
+  },
+  {
+   "who": "S",
+   "say": "पर बाद में price पचास हज़ार चार सौ गया!",
+   "anchor": {
+    "any": [
+     "पर",
+     "par"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "par baad mein price",
+    "*50,400* gaya!"
+   ],
+   "reveal_to": "2026-12-27T23:15",
+   "reveal_frac": 0.8
+  },
+  {
+   "who": "M",
+   "say": "होता है। Process सही, result खराब: ये फिर भी अच्छा trade है। साल के end पे journal में यही देखो। ये checklist save करो। Loss के बाद तुम क्या check करते हो? Comment करो।",
+   "anchor": {
+    "any": [
+     "होता"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "*hota hai*",
+    "process sahi, result kharab = *acha trade*",
+    "journal mein yahi dekho",
+    "checklist *save* karo",
+    "loss ke baad kya check karte ho? *comment* karo"
+   ],
+   "summary": true
+  },
+  {
+   "who": "M",
+   "say": "ऐसे ही एक साल के एक हज़ार नौ सौ उन्यासी बड़े moves, मैंने एक PDF में marked रखे हैं: हर move कहाँ से शुरू हुआ। Link bio में, सिर्फ़ एक सौ निन्यानवे रुपये। ये signal नहीं, सीखने का tool है। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "ऐसे",
+     "aise",
+     "ऐसी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "1 saal ke *1,979* bade moves",
+    "ek PDF mein *marked*",
+    "*₹199* · link in bio",
+    "signal nahi, *seekhne ka tool*",
+    "yeh sirf *education* hai"
+   ],
+   "product": true
+  }
+ ],
+ "dup": {
+  "pair": "BTC/USDT",
+  "chart_date": "2026-12-27",
+  "lesson": "loss-review-process-vs-result",
+  "hook": "Stop hit hua... aur phir"
+ }
+}
