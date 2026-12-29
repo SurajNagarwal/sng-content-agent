@@ -184,8 +184,10 @@
    "say": "ये checklist save करो। पूरी research link bio में। Follow करो: रोज़ एक trading सवाल, तीस second में। ये सिर्फ़ education है।",
    "anchor": {
     "any": [
-     "checklist",
-     "चेकलिस्ट"
+     "सेव",
+     "save",
+     "चेकलिस्ट",
+     "checklist"
     ],
     "nth": 1
    },
