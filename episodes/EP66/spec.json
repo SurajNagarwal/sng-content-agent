@@ -84,9 +84,8 @@
    "say": "Loss के बाद तीन check. पहला: rules. सत्ताईस December, दोपहर तीन और सवा तीन बजे, दो बार same low, उनचास हज़ार छह सौ सत्तर के पास।",
    "anchor": {
     "any": [
-     "Loss",
-     "लॉस",
-     "लोस"
+     "पहला",
+     "pehla"
     ],
     "nth": 1
    },
@@ -207,10 +206,9 @@
    "say": "फिर शाम सात बजे, एक ही candle में पाँच सौ पंद्रह dollar नीचे। Stop hit।",
    "anchor": {
     "any": [
-     "फिर",
-     "phir"
+     "में"
     ],
-    "nth": 3
+    "nth": 1
    },
    "caption": [
     "shaam 7 baje, *ek candle* mein",

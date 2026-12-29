@@ -1,0 +1,20 @@
+Stop hit hua... aur phir Bitcoin 50,400. Toh kya setup galat tha? Loss ke baad 3 check.
+
+27 Dec, BTC/USDT 15m:
+1. Rules: dopahar 3:00 aur 3:15 ke low ~49,670 (liquidity). 3:30 baje wick 49,577, close wapas upar (sweep). 5:15 baje close 49,990, pichhla high 49,900 toota (MSS). FVG pe 5:45 baje entry 49,872. Check.
+2. Stop: sweep wick ke neeche, 49,570. Sahi jagah. Check.
+3. Risk: shaam 7 baje ek hi candle mein 515 dollar neeche, stop hit. Loss sirf 1R, jo pehle se tay tha. Check.
+
+Baad mein price 50,400 tak gaya. Par woh is trade ka hissa nahi tha.
+
+Sabak (saal ka aakhri lesson): process sahi, result kharab = phir bhi acha trade. Journal mein result nahi, process grade karo. Yeh checklist save karo.
+
+Loss ke baad tum kya check karte ho? Comment karo.
+
+1 saal ki Gold research (1,979 bade moves, marked): Move Finder, Rs 199, link bio mein. Research hai, signal nahi.
+
+(Past chart ki hypothetical study hai, signal nahi. Koi prediction nahi.)
+
+Educational content only, not investment advice. SNG Chart Labs does not recommend any broker, app, exchange or platform. Crypto is high risk and unregulated in many ways; India taxes it; learn before you risk money. In India, forex trading is allowed only with RBI-authorised entities, on authorised ETPs or recognised exchanges (NSE, BSE, MSE), for permitted purposes under FEMA. Check the RBI Alert List before using any platform. Voiceover is AI-generated (Google Gemini TTS).
+
+#BTCUSDT #Bitcoin #TradingJournal #RiskManagement #TradingChecklist #PriceAction #TradingEducation #SNGChartLabs
