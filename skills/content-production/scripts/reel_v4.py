@@ -453,6 +453,10 @@ def icon(d, kind, x, y, a=1.0):
     elif kind == "rr":
         d.rectangle([x + 6, y + 2, x + 64, y + 22], fill=GRN + (60,)); d.rectangle([x + 6, y + 22, x + 64, y + 40], fill=RED + (60,))
         d.line([x + 6, y + 22, x + 64, y + 22], fill=c, width=2)
+    elif kind.startswith("txt:"):     # a short glyph, e.g. "txt:$" or "txt:₹" (search-led explainers)
+        g = kind[4:]; gf = font(40, "s"); gw = d.textlength(g, font=gf)
+        d.rounded_rectangle([x + 4, y - 2, x + 66, y + 46], radius=10, outline=c, width=2)
+        d.text((x + 35 - gw / 2, y - 2), g, font=gf, fill=c)
     elif kind == "fib":
         d.rectangle([x + 2, y + 20, x + 68, y + 32], fill=GOLD + (80,)); d.line([x + 6, y + 40, x + 34, y + 4, x + 64, y + 40], fill=c, width=2)
 
@@ -578,12 +582,28 @@ def background():
         BGIMG = Image.fromarray(np.clip(base, 0, 255).astype(np.uint8))
     return BGIMG.copy()
 
+def hook(im, d, t):
+    """spec["hook"] = {"lines": [big line, small line], "dur": 2.4}: a full-card panel with one giant line."""
+    hk = spec.get("hook")
+    if not hk or t >= float(hk.get("dur", 2.4)): return
+    a = 1.0 - ease((t - float(hk.get("dur", 2.4)) + 0.35) / 0.35)
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
+    ld.rounded_rectangle([CX0, CY0, CX1, CY1], radius=16, fill=PAPER + (int(250 * a),), outline=INK + (int(255 * a),), width=3)
+    lines = hk["lines"]; y = (CY0 + CY1) / 2 - 150
+    for i, ln in enumerate(lines):
+        sz = 118 if i == 0 else 58; f = font(sz, "s")
+        while ld.textlength(ln, font=f) > CX1 - CX0 - 80 and sz > 40: sz -= 4; f = font(sz, "s")
+        col = RED if i == 0 else INK; pop = 1 + 0.08 * (1 - ease(t / 0.3)) if i == 0 else 1
+        tw = ld.textlength(ln, font=f); ld.text(((W - tw) / 2, y), ln, font=f, fill=col + (int(255 * a),))
+        y += sz * 1.35 + (30 if i == 0 else 0)
+    im.paste(lay, (0, 0), lay)
+
 def frame(t):
     im = background(); d = SafeDraw(ImageDraw.Draw(im, "RGBA"))
     k = scene_at(t); sc = scenes[k]
     if t - sc["t0"] < 0.05 and k > 0: cue(f"s{k}", sc.get("sfx", "tick"), sc["t0"])
     if k == 0: cue("s0", sc.get("sfx", "pop"), 0.05)
-    header(d, t); card(im, d, t)
+    header(d, t); card(im, d, t); hook(im, d, t)
     who = sc.get("who", "M"); speaking = t < sc["te"] + 0.25
     avatar(d, 150, "M", who == "M" and speaking, t); avatar(d, 930, "S", who == "S" and speaking, t)
     caption(d, t)

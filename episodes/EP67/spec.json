@@ -1,0 +1,230 @@
+{
+ "episode": "EP67",
+ "format": "look v4 Trading Class, search-led 7-day test (explainer)",
+ "title": "Gold rate ke",
+ "title_accent": "3 reason",
+ "kicker": "GOLD · 15 MIN",
+ "tempo": 1.2,
+ "tail": 1.4,
+ "summary_title": "Gold rate checklist",
+ "first_card": "Kya hua tha?",
+ "hook": {
+  "lines": [
+   "Gold ₹1.25 lakh!",
+   "yeh rate roz kaun decide karta hai?"
+  ],
+  "dur": 2.4
+ },
+ "product": {
+  "kicker": "LINK IN BIO",
+  "name": "MOVE FINDER",
+  "line1": "1 saal ki Gold research",
+  "line2": "Research, not a signal",
+  "price": "₹199"
+ },
+ "chart": {
+  "window": [
+   "2026-12-29T09:00",
+   "2026-12-29T20:30"
+  ],
+  "label": "29 Dec 2026 · Gold (COMEX futures, $/oz) · 15m · Hypothetical study, not a signal"
+ },
+ "checks": [
+  {
+   "name": "Dollar bhav",
+   "sub": "duniya ka gold price",
+   "icon": "txt:$"
+  },
+  {
+   "name": "Rupee",
+   "sub": "USD-INR rate",
+   "icon": "txt:₹"
+  },
+  {
+   "name": "India demand",
+   "sub": "import, duty + GST",
+   "icon": "txt:IN"
+  }
+ ],
+ "verdict": {
+  "text": "Dollar bhav × rupee + duty = aapka rate",
+  "tone": "green"
+ },
+ "scenes": [
+  {
+   "who": "S",
+   "say": "Gold एक लाख पच्चीस हज़ार के पास! ये rate रोज़ कौन decide करता है?",
+   "caption": [
+    "Gold *₹1.25 lakh* ke paas!",
+    "yeh rate roz *kaun decide* karta hai?"
+   ],
+   "step": 0,
+   "reveal_to": "2026-12-29T11:00",
+   "sfx": "pop"
+  },
+  {
+   "who": "M",
+   "say": "कोई एक आदमी नहीं, तीन चीज़ें। पहली: दुनिया का dollar भाव। उनतीस December, दोपहर दो बजे, छत्तीस सौ सैंतीस dollar।",
+   "anchor": {
+    "any": [
+     "कोई"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "koi ek aadmi nahi, *3 cheezein*",
+    "pehli: duniya ka *dollar bhav*",
+    "29 Dec, 2 baje: *$3,637*"
+   ],
+   "step": 0,
+   "card": "Dollar bhav",
+   "reveal_to": "2026-12-29T14:00",
+   "reveal_frac": 0.8,
+   "check": [
+    0,
+    "ok",
+    3.0
+   ]
+  },
+  {
+   "who": "M",
+   "say": "और रात साढ़े आठ बजे छत्तीस सौ चौरासी। एक ही शाम में तिरेपन dollar नीचे।",
+   "anchor": {
+    "any": [
+     "और",
+     "aur"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "raat 8:30 baje *$3,584*",
+    "ek hi shaam mein *$53 neeche*"
+   ],
+   "reveal_to": "2026-12-29T20:30",
+   "reveal_frac": 0.7,
+   "note": "-$53",
+   "note_at": [
+    800,
+    980
+   ]
+  },
+  {
+   "who": "S",
+   "say": "पर हम तो rupee में खरीदते हैं?",
+   "anchor": {
+    "any": [
+     "पर",
+     "par"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "par hum toh *rupee* mein khareedte hain?"
+   ],
+   "step": 1,
+   "card": "Rupee",
+   "ask": "₹ ?",
+   "ask_at": [
+    760,
+    620
+   ]
+  },
+  {
+   "who": "M",
+   "say": "इसीलिए दूसरी चीज़: rupee। उनतीस December को एक dollar, तिरानवे रुपये सत्तावन पैसे। Rupee कमज़ोर, तो gold महँगा।",
+   "anchor": {
+    "any": [
+     "इसीलिए",
+     "इसलिए"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "doosri cheez: *rupee*",
+    "29 Dec: $1 = *₹93.57*",
+    "rupee kamzor = gold *mehenga*"
+   ],
+   "check": [
+    1,
+    "ok",
+    3.2
+   ],
+   "stamp": "$1 = ₹93.57",
+   "stamp_at": [
+    540,
+    800
+   ],
+   "stamp_col": "green"
+  },
+  {
+   "who": "M",
+   "say": "तीसरी: India की demand। हमारा ज़्यादातर gold import होता है, ऊपर से import duty और GST।",
+   "anchor": {
+    "any": [
+     "तीसरी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "teesri: *India ki demand*",
+    "zyaadatar gold *import* hota hai",
+    "upar se *duty + GST*"
+   ],
+   "step": 2,
+   "card": "India demand",
+   "check": [
+    2,
+    "ok",
+    3.0
+   ]
+  },
+  {
+   "who": "M",
+   "say": "तो MCX का भाव इन तीनों से बनता है। ये checklist save करो।",
+   "anchor": {
+    "any": [
+     "MCX",
+     "एमसीएक्स"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "*MCX bhav* in teeno se banta hai",
+    "checklist *save* karo"
+   ],
+   "summary": true
+  },
+  {
+   "who": "M",
+   "say": "पूरी research link bio में। Follow करो: रोज़ एक trading सवाल, तीस second में। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "पूरी",
+     "पूरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "poori research *link bio* mein",
+    "follow karo: roz *1 trading sawal*",
+    "yeh sirf *education* hai"
+   ],
+   "product": true
+  }
+ ],
+ "dup": {
+  "pair": "Gold",
+  "chart_date": "2026-12-29",
+  "window": [
+   "2026-12-29T09:00",
+   "2026-12-29T20:30"
+  ],
+  "lesson": "gold-rate-3-drivers-dollar-rupee-duty",
+  "hook": "Gold ₹1.25 lakh ke paas"
+ },
+ "sources": [
+  "MCX gold Feb fut ₹1,25,443/10g at 09:15 IST 29 Dec; 24K Delhi ₹1,25,040 (Angel One, 29 Dec 2026)",
+  "COMEX GC 15m bars, Tauric (high 3,637.7 at 14:00 IST, 20:30 bar low 3,584.4)",
+  "USD/INR 93.5725, Tauric quote 29 Dec 15:32 IST"
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "episode": "EP68",
+ "format": "look v4 Trading Class, search-led 7-day test",
+ "title": "Trade se pehle",
+ "title_accent": "3 check",
+ "kicker": "BTC · 30 MIN",
+ "tempo": 1.2,
+ "tail": 1.4,
+ "summary_title": "2027 checklist",
+ "first_card": "Kya hua tha?",
+ "hook": {
+  "lines": [
+   "₹91,685 crore",
+   "ek saal, retail traders ka loss"
+  ],
+  "dur": 2.4
+ },
+ "chart": {
+  "window": [
+   "2026-12-24T00:00",
+   "2026-12-24T20:30"
+  ],
+  "label": "24 Dec 2026 · BTC/USDT · 30m · Hypothetical study, not a signal"
+ },
+ "checks": [
+  {
+   "name": "Setup",
+   "sub": "setup nahi, toh trade nahi",
+   "icon": "txt:?"
+  },
+  {
+   "name": "Size",
+   "sub": "har trade chhota risk",
+   "icon": "rr"
+  },
+  {
+   "name": "Break",
+   "sub": "loss ke baad ruko",
+   "icon": "txt:||"
+  }
+ ],
+ "verdict": {
+  "text": "Kam trade, chhota size, loss ke baad break",
+  "tone": "green"
+ },
+ "scenes": [
+  {
+   "who": "M",
+   "say": "इक्यानवे हज़ार छह सौ पचासी करोड़। एक साल। Retail traders का loss।",
+   "caption": [
+    "*₹91,685 crore*",
+    "ek saal, retail traders ka *loss*"
+   ],
+   "step": 0,
+   "reveal_to": "2026-12-24T02:00",
+   "sfx": "pop"
+  },
+  {
+   "who": "S",
+   "say": "इतना? पर लोग हारते क्यों हैं?",
+   "anchor": {
+    "any": [
+     "इतना"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "itna?",
+    "par log *haarte kyun* hain?"
+   ],
+   "ask": "kyun?",
+   "ask_at": [
+    760,
+    620
+   ]
+  },
+  {
+   "who": "M",
+   "say": "Average loss, एक लाख सोलह हज़ार per trader। SEBI की study: दस में से लगभग नौ traders loss में। तो 2027 से पहले ये तीन ग़लतियाँ छोड़ो।",
+   "anchor": {
+    "any": [
+     "Average",
+     "एवरेज"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "avg loss *₹1,16,654* per trader",
+    "10 mein se *~9* traders loss mein",
+    "2027 se pehle *3 galtiyan* chhodo"
+   ]
+  },
+  {
+   "who": "M",
+   "say": "पहली: बिना setup trade। चौबीस December, Bitcoin दस घंटे एक छोटी range में घूमा।",
+   "anchor": {
+    "any": [
+     "पहली"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "pehli: *bina setup* trade",
+    "24 Dec: Bitcoin *10 ghante* range mein"
+   ],
+   "step": 0,
+   "card": "Setup",
+   "reveal_to": "2026-12-24T10:00",
+   "reveal_frac": 0.8
+  },
+  {
+   "who": "S",
+   "say": "मैंने तो वहाँ दस trade ले लिए!",
+   "anchor": {
+    "any": [
+     "मैंने",
+     "मैने"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "maine toh wahan *10 trade* le liye!"
+   ],
+   "check": [
+    0,
+    "fail",
+    1.0
+   ],
+   "stamp": "OVERTRADING",
+   "stamp_at": [
+    540,
+    760
+   ]
+  },
+  {
+   "who": "M",
+   "say": "दूसरी: बड़ा size, हर छोटा loss भारी। तीसरी: loss के बाद revenge trade।",
+   "anchor": {
+    "any": [
+     "दूसरी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "doosri: *bada size*",
+    "har chhota loss *bhaari*",
+    "teesri: loss ke baad *revenge trade*"
+   ],
+   "step": 1,
+   "card": "Size + Break",
+   "check": [
+    [
+     1,
+     "fail",
+     1.0
+    ],
+    [
+     2,
+     "fail",
+     3.0
+    ]
+   ]
+  },
+  {
+   "who": "M",
+   "say": "और बड़ा move? दस बजे के बाद, उनचास हज़ार आठ सौ तक। तब तक न पैसा बचा, न focus।",
+   "anchor": {
+    "any": [
+     "और",
+     "aur"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "bada move: 10 baje ke baad *49,825* tak",
+    "tab tak na *paisa* bacha, na *focus*"
+   ],
+   "step": 2,
+   "reveal_to": "2026-12-24T20:30",
+   "reveal_frac": 0.8
+  },
+  {
+   "who": "M",
+   "say": "ये checklist save करो। पूरी research link bio में। Follow करो: रोज़ एक trading सवाल, तीस second में। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "checklist",
+     "चेकलिस्ट"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "checklist *save* karo",
+    "poori research *link bio* mein",
+    "follow karo: roz *1 trading sawal*",
+    "yeh sirf *education* hai"
+   ],
+   "summary": true,
+   "check": [
+    [
+     0,
+     "ok",
+     0.1
+    ],
+    [
+     1,
+     "ok",
+     0.1
+    ],
+    [
+     2,
+     "ok",
+     0.1
+    ]
+   ]
+  }
+ ],
+ "dup": {
+  "pair": "BTC/USDT",
+  "chart_date": "2026-12-24",
+  "window": [
+   "2026-12-24T00:00",
+   "2026-12-24T20:30"
+  ],
+  "lesson": "overtrading-size-revenge-fo-loss",
+  "hook": "₹91,685 crore. Ek saal."
+ },
+ "sources": [
+  "Moneylife 11 Aug 2026: ₹91,685 cr loss FY25-26, avg ₹1,16,654 per trader, MoS Finance Pankaj Chaudhary, written reply, Rajya Sabha",
+  "Business Today 21 Aug 2026: SEBI study, 87.7% of individual F&O traders lost money in FY26",
+  "BTC/USDT 15m bars, Tauric, joined to 30m"
+ ]
+}
