@@ -239,7 +239,7 @@
    ],
    "lesson": "stop-under-obvious-low-is-liquidity",
    "hook": "Mera stop sirf 5 dollar door tha",
-   "status": "pending approval (29 Dec 09:00)"
+   "status": "posted 29 Dec (IG+FB)"
   },
   {
    "ep": "EP62",
@@ -251,7 +251,7 @@
    ],
    "lesson": "dont-exit-early-on-fear-plan-decides",
    "hook": "Price mere stop se sirf 34 dollar",
-   "status": "pending approval (29 Dec 19:30)"
+   "status": "posted 29 Dec (IG+FB)"
   },
   {
    "ep": "EP63",
@@ -263,7 +263,7 @@
    ],
    "lesson": "second-fvg-entry-after-first-miss",
    "hook": "FVG mein entry nahi mili",
-   "status": "pending approval (30 Dec 09:00)"
+   "status": "posted 30 Dec 09:00 (IG+FB)"
   },
   {
    "ep": "EP64",
@@ -275,7 +275,7 @@
    ],
    "lesson": "both-sides-swept-last-mss-decides",
    "hook": "6 baje upar ka sweep hua",
-   "status": "pending approval (30 Dec 19:30)"
+   "status": "scheduled 30 Dec 19:30 (IG+FB)"
   },
   {
    "ep": "EP65",
@@ -324,6 +324,30 @@
    "lesson": "overtrading-size-revenge-fo-loss",
    "hook": "₹91,685 crore. Ek saal.",
    "status": "pending approval (31 Dec 19:30, search-led test)"
+  },
+  {
+   "ep": "EP69",
+   "pair": "Gold",
+   "chart_date": "2026-12-15",
+   "window": [
+    "2026-12-14T19:30",
+    "2026-12-16T12:30"
+   ],
+   "lesson": "beginner-7-day-plan-legal-paper-journal",
+   "hook": "Naye saal trading seekhni hai",
+   "status": "pending approval (1 Jan 09:00, search-led test)"
+  },
+  {
+   "ep": "EP70",
+   "pair": "Gold",
+   "chart_date": "2026-12-18",
+   "window": [
+    "2026-12-18T11:00",
+    "2026-12-18T21:00"
+   ],
+   "lesson": "read-gold-chart-trend-level-close",
+   "hook": "Gold ka chart khola",
+   "status": "pending approval (1 Jan 19:30, search-led test)"
   }
  ]
 }

@@ -1,0 +1,223 @@
+{
+ "episode": "EP69",
+ "format": "look v4 Trading Class, search-led 7-day test (explainer)",
+ "title": "Trading se pehle",
+ "title_accent": "3 kaam",
+ "kicker": "GOLD · 1 HOUR",
+ "tempo": 1.2,
+ "tail": 1.4,
+ "summary_title": "Pehle 7 din",
+ "first_card": "Kahan se shuru?",
+ "hook": {
+  "lines": [
+   "Naye saal trading seekhni hai?",
+   "pehle yeh 3 kaam, paisa baad mein"
+  ],
+  "dur": 2.4
+ },
+ "chart": {
+  "window": [
+   "2026-12-14T19:30",
+   "2026-12-16T12:30"
+  ],
+  "label": "14-16 Dec 2026 · Gold (COMEX, $/oz) · 1h · Hypothetical practice chart, not a signal"
+ },
+ "checks": [
+  {
+   "name": "Legal check",
+   "sub": "RBI-authorised + Alert List",
+   "icon": "txt:1"
+  },
+  {
+   "name": "Paper practice",
+   "sub": "roz 1 chart, paisa zero",
+   "icon": "txt:2"
+  },
+  {
+   "name": "Journal",
+   "sub": "roz 3 line likho",
+   "icon": "txt:3"
+  }
+ ],
+ "verdict": {
+  "text": "Seekho, practice, likho. Paisa baad mein",
+  "tone": "green"
+ },
+ "scenes": [
+  {
+   "who": "S",
+   "say": "नए साल trading सीखनी है! पहले क्या करूँ?",
+   "caption": [
+    "Naye saal *trading* seekhni hai!",
+    "pehle *kya* karun?"
+   ],
+   "step": 0,
+   "sfx": "pop"
+  },
+  {
+   "who": "M",
+   "say": "पहला काम: legal check। India में forex सिर्फ़ RBI-authorised entities के साथ, recognised exchanges पर।",
+   "anchor": {
+    "any": [
+     "पहला"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "pehla kaam: *legal check*",
+    "forex sirf *RBI-authorised* entities ke saath",
+    "recognised exchanges pe"
+   ],
+   "step": 0,
+   "card": "Legal check",
+   "check": [
+    0,
+    "ok",
+    3.0
+   ],
+   "note": "Day 1-2",
+   "note_at": [
+    800,
+    640
+   ]
+  },
+  {
+   "who": "M",
+   "say": "कोई app दिखे, तो पहले RBI Alert List देखो।",
+   "anchor": {
+    "any": [
+     "कोई"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "koi app dikhe?",
+    "pehle *RBI Alert List* dekho"
+   ],
+   "stamp": "ALERT LIST CHECK",
+   "stamp_at": [
+    540,
+    820
+   ],
+   "stamp_col": "green"
+  },
+  {
+   "who": "S",
+   "say": "फिर chart कब देखूँ?",
+   "anchor": {
+    "any": [
+     "फिर"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "phir *chart* kab dekhun?"
+   ],
+   "step": 1,
+   "card": "Paper practice",
+   "ask": "chart ?",
+   "ask_at": [
+    700,
+    620
+   ]
+  },
+  {
+   "who": "M",
+   "say": "दूसरा: paper practice। ये Gold का एक घंटे का chart है। पंद्रह December को छत्तीस सौ तिहत्तर से सैंतीस सौ अड़तालीस। बस लिखो, trend किधर था।",
+   "anchor": {
+    "any": [
+     "दूसरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "doosra: *paper practice*",
+    "15 Dec: Gold *3,673 se 3,748*",
+    "bas likho: *trend* kidhar tha"
+   ],
+   "check": [
+    1,
+    "ok",
+    4.0
+   ],
+   "note": "Day 3-5",
+   "note_at": [
+    800,
+    640
+   ]
+  },
+  {
+   "who": "M",
+   "say": "तीसरा: journal। रोज़ तीन line: क्या देखा, क्या सीखा, क्या ग़लत समझा।",
+   "anchor": {
+    "any": [
+     "तीसरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "teesra: *journal*",
+    "roz 3 line: kya dekha, *kya seekha*",
+    "kya *galat* samjha"
+   ],
+   "step": 2,
+   "card": "Journal",
+   "check": [
+    2,
+    "ok",
+    3.0
+   ],
+   "note": "Day 6-7",
+   "note_at": [
+    800,
+    640
+   ]
+  },
+  {
+   "who": "M",
+   "say": "पैसा तब, जब ये तीनों हो जाएँ। ये checklist save करो।",
+   "anchor": {
+    "any": [
+     "पैसा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "paisa tab, jab *teeno* ho jaayein",
+    "checklist *save* karo"
+   ],
+   "summary": true
+  },
+  {
+   "who": "M",
+   "say": "पूरी research link bio में। Follow करो: रोज़ एक trading सवाल, तीस second में। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "पूरी",
+     "पूरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "poori research *link bio* mein",
+    "follow karo: roz *1 trading sawal*",
+    "yeh sirf *education* hai"
+   ],
+   "summary": true
+  }
+ ],
+ "dup": {
+  "pair": "Gold",
+  "chart_date": "2026-12-15",
+  "window": [
+   "2026-12-14T19:30",
+   "2026-12-16T12:30"
+  ],
+  "lesson": "beginner-7-day-plan-legal-paper-journal",
+  "hook": "Naye saal trading seekhni hai"
+ },
+ "sources": [
+  "RBI: forex only with RBI-authorised persons, on authorised ETPs or recognised exchanges, for permitted purposes under FEMA; RBI Alert List of unauthorised forex trading platforms (rbi.org.in)",
+  "COMEX GC 1h bars, Tauric (15 Dec IST: low 3,673.3 at 04:30, high 3,748.2 at 23:30)"
+ ]
+}

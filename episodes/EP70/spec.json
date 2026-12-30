@@ -1,0 +1,235 @@
+{
+ "episode": "EP70",
+ "format": "look v4 Trading Class, search-led 7-day test (explainer)",
+ "title": "Gold chart ki",
+ "title_accent": "3 cheezein",
+ "kicker": "GOLD · 15 MIN",
+ "tempo": 1.2,
+ "tail": 1.4,
+ "summary_title": "Gold chart checklist",
+ "first_card": "Chart dekho",
+ "hook": {
+  "lines": [
+   "Gold ka chart khola, kuch samajh nahi aaya?",
+   "sirf 3 cheezein dekho"
+  ],
+  "dur": 2.4
+ },
+ "product": {
+  "kicker": "LINK IN BIO",
+  "name": "MOVE FINDER",
+  "line1": "1 saal ki Gold research",
+  "line2": "Research, not a signal",
+  "price": "₹199"
+ },
+ "chart": {
+  "window": [
+   "2026-12-18T11:00",
+   "2026-12-18T21:00"
+  ],
+  "label": "18 Dec 2026 · Gold (COMEX futures, $/oz) · 15m · Hypothetical study, not a signal",
+  "liq_label": "LEVEL"
+ },
+ "setup": {
+  "side": "bull",
+  "liq_t": "2026-12-18T12:30",
+  "liq_price": 3685
+ },
+ "checks": [
+  {
+   "name": "Trend",
+   "sub": "high upar ya neeche?",
+   "icon": "txt:T"
+  },
+  {
+   "name": "Level",
+   "sub": "price kahan baar baar ruka",
+   "icon": "liq"
+  },
+  {
+   "name": "Candle close",
+   "sub": "wick nahi, close dekho",
+   "icon": "txt:C"
+  }
+ ],
+ "verdict": {
+  "text": "Trend + level + close = chart ki kahani",
+  "tone": "green"
+ },
+ "scenes": [
+  {
+   "who": "S",
+   "say": "Gold का chart खोला, कुछ समझ नहीं आया!",
+   "caption": [
+    "Gold ka *chart* khola...",
+    "kuch *samajh* nahi aaya!"
+   ],
+   "step": 0,
+   "sfx": "pop"
+  },
+  {
+   "who": "M",
+   "say": "सिर्फ़ तीन चीज़ें देखो। पहली: trend। अठारह December, सुबह high छत्तीस सौ छियानवे, शाम को छत्तीस सौ सतहत्तर। High नीचे आ रहे थे।",
+   "anchor": {
+    "any": [
+     "सिर्फ़",
+     "सिर्फ",
+     "sirf"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "sirf *3 cheezein* dekho",
+    "pehli: *trend*",
+    "subah high *3,696*, shaam *3,677*",
+    "high *neeche* aa rahe the"
+   ],
+   "step": 0,
+   "card": "Trend",
+   "check": [
+    0,
+    "ok",
+    4.5
+   ],
+   "note": "high neeche",
+   "note_at": [
+    800,
+    640
+   ]
+  },
+  {
+   "who": "S",
+   "say": "तो अब कहाँ देखूँ?",
+   "anchor": {
+    "any": [
+     "तो"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "toh ab *kahan* dekhun?"
+   ],
+   "step": 1,
+   "card": "Level",
+   "ask": "?",
+   "ask_at": [
+    760,
+    620
+   ]
+  },
+  {
+   "who": "M",
+   "say": "दूसरी: level। छत्तीस सौ पचासी के पास price बार बार रुका।",
+   "anchor": {
+    "any": [
+     "दूसरी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "doosri: *level*",
+    "*3,685* ke paas price *baar baar* ruka"
+   ],
+   "marks": [
+    "liq"
+   ],
+   "check": [
+    1,
+    "ok",
+    3.0
+   ]
+  },
+  {
+   "who": "M",
+   "say": "तीसरी: candle close। दो बजे तक हर बार close ऊपर। ढाई बजे candle साफ़ नीचे close हुई, छत्तीस सौ चौहत्तर पे।",
+   "anchor": {
+    "any": [
+     "तीसरी"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "teesri: *candle close*",
+    "2 baje tak har baar *close upar*",
+    "2:30 baje close *neeche*: 3,674"
+   ],
+   "step": 2,
+   "card": "Candle close",
+   "check": [
+    2,
+    "ok",
+    5.0
+   ],
+   "stamp": "CLOSE NEECHE",
+   "stamp_at": [
+    620,
+    1060
+   ]
+  },
+  {
+   "who": "M",
+   "say": "उसके बाद साढ़े आठ बजे Gold छत्तीस सौ चवालीस तक गया। Wick नहीं, close देखो।",
+   "anchor": {
+    "any": [
+     "उसके"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "uske baad 8:30 baje *3,644* tak",
+    "wick nahi, *close* dekho"
+   ],
+   "note": "$41 neeche",
+   "note_at": [
+    800,
+    640
+   ]
+  },
+  {
+   "who": "M",
+   "say": "Trend, level, close: ये checklist save करो।",
+   "anchor": {
+    "any": [
+     "trend",
+     "ट्रेंड"
+    ],
+    "nth": 2
+   },
+   "caption": [
+    "*trend, level, close*",
+    "checklist *save* karo"
+   ],
+   "summary": true
+  },
+  {
+   "who": "M",
+   "say": "पूरी research link bio में। Follow करो: रोज़ एक trading सवाल, तीस second में। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "पूरी",
+     "पूरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "poori research *link bio* mein",
+    "follow karo: roz *1 trading sawal*",
+    "yeh sirf *education* hai"
+   ],
+   "product": true
+  }
+ ],
+ "dup": {
+  "pair": "Gold",
+  "chart_date": "2026-12-18",
+  "window": [
+   "2026-12-18T11:00",
+   "2026-12-18T21:00"
+  ],
+  "lesson": "read-gold-chart-trend-level-close",
+  "hook": "Gold ka chart khola"
+ },
+ "sources": [
+  "COMEX GC 15m bars, Tauric (18 Dec IST: highs 3,696.1 at 11:45 and 3,677.5 at 17:45; lows 3,685.0-3,686.9 from 12:30-14:00; 14:00 close 3,687.2; 14:30 close 3,674.4; 20:30 low 3,644.2)"
+ ]
+}
