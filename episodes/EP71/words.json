@@ -1,0 +1,684 @@
+{
+ "provider": "gemini",
+ "voice": "Puck",
+ "words": [
+  {
+   "text": "रोज़",
+   "start": 0.07,
+   "end": 0.51,
+   "type": "word"
+  },
+  {
+   "text": "पांच",
+   "start": 0.51,
+   "end": 0.83,
+   "type": "word"
+  },
+  {
+   "text": "परसेंट",
+   "start": 0.83,
+   "end": 1.15,
+   "type": "word"
+  },
+  {
+   "text": "गारंटीड",
+   "start": 1.15,
+   "end": 1.59,
+   "type": "word"
+  },
+  {
+   "text": "प्रॉफिट",
+   "start": 1.59,
+   "end": 2.19,
+   "type": "word"
+  },
+  {
+   "text": "ये",
+   "start": 2.23,
+   "end": 2.47,
+   "type": "word"
+  },
+  {
+   "text": "मैसेज",
+   "start": 2.47,
+   "end": 2.83,
+   "type": "word"
+  },
+  {
+   "text": "आए",
+   "start": 2.83,
+   "end": 2.99,
+   "type": "word"
+  },
+  {
+   "text": "तो",
+   "start": 2.99,
+   "end": 3.11,
+   "type": "word"
+  },
+  {
+   "text": "रुक",
+   "start": 3.11,
+   "end": 3.31,
+   "type": "word"
+  },
+  {
+   "text": "जाओ",
+   "start": 3.31,
+   "end": 3.67,
+   "type": "word"
+  },
+  {
+   "text": "पर",
+   "start": 3.67,
+   "end": 3.95,
+   "type": "word"
+  },
+  {
+   "text": "ग्रुप",
+   "start": 3.95,
+   "end": 4.27,
+   "type": "word"
+  },
+  {
+   "text": "में",
+   "start": 4.27,
+   "end": 4.39,
+   "type": "word"
+  },
+  {
+   "text": "सब",
+   "start": 4.39,
+   "end": 4.59,
+   "type": "word"
+  },
+  {
+   "text": "प्रॉफिट",
+   "start": 4.59,
+   "end": 5.07,
+   "type": "word"
+  },
+  {
+   "text": "की",
+   "start": 5.07,
+   "end": 5.23,
+   "type": "word"
+  },
+  {
+   "text": "स्क्रीनशॉट",
+   "start": 5.23,
+   "end": 5.79,
+   "type": "word"
+  },
+  {
+   "text": "डाल",
+   "start": 5.79,
+   "end": 6.03,
+   "type": "word"
+  },
+  {
+   "text": "रहे",
+   "start": 6.03,
+   "end": 6.27,
+   "type": "word"
+  },
+  {
+   "text": "हैं",
+   "start": 6.27,
+   "end": 6.47,
+   "type": "word"
+  },
+  {
+   "text": "पहला",
+   "start": 6.55,
+   "end": 6.95,
+   "type": "word"
+  },
+  {
+   "text": "रेड",
+   "start": 6.95,
+   "end": 7.15,
+   "type": "word"
+  },
+  {
+   "text": "फ्लैग",
+   "start": 7.15,
+   "end": 7.43,
+   "type": "word"
+  },
+  {
+   "text": "गारंटीड",
+   "start": 7.43,
+   "end": 7.95,
+   "type": "word"
+  },
+  {
+   "text": "रिटर्न",
+   "start": 7.95,
+   "end": 8.47,
+   "type": "word"
+  },
+  {
+   "text": "बिटकॉइन",
+   "start": 8.51,
+   "end": 9.03,
+   "type": "word"
+  },
+  {
+   "text": "देखो",
+   "start": 9.03,
+   "end": 9.43,
+   "type": "word"
+  },
+  {
+   "text": "उनतीस",
+   "start": 9.47,
+   "end": 9.83,
+   "type": "word"
+  },
+  {
+   "text": "दिसंबर",
+   "start": 9.83,
+   "end": 10.27,
+   "type": "word"
+  },
+  {
+   "text": "दो",
+   "start": 10.27,
+   "end": 10.47,
+   "type": "word"
+  },
+  {
+   "text": "परसेंट",
+   "start": 10.47,
+   "end": 10.79,
+   "type": "word"
+  },
+  {
+   "text": "नीचे",
+   "start": 10.79,
+   "end": 11.23,
+   "type": "word"
+  },
+  {
+   "text": "तीस",
+   "start": 11.27,
+   "end": 11.59,
+   "type": "word"
+  },
+  {
+   "text": "दिसंबर",
+   "start": 11.59,
+   "end": 11.99,
+   "type": "word"
+  },
+  {
+   "text": "चार",
+   "start": 11.99,
+   "end": 12.23,
+   "type": "word"
+  },
+  {
+   "text": "परसेंट",
+   "start": 12.23,
+   "end": 12.59,
+   "type": "word"
+  },
+  {
+   "text": "ऊपर",
+   "start": 12.59,
+   "end": 12.83,
+   "type": "word"
+  },
+  {
+   "text": "रोज़",
+   "start": 12.83,
+   "end": 13.51,
+   "type": "word"
+  },
+  {
+   "text": "पांच",
+   "start": 13.51,
+   "end": 13.79,
+   "type": "word"
+  },
+  {
+   "text": "परसेंट",
+   "start": 13.79,
+   "end": 14.15,
+   "type": "word"
+  },
+  {
+   "text": "कोई",
+   "start": 14.15,
+   "end": 14.35,
+   "type": "word"
+  },
+  {
+   "text": "मार्केट",
+   "start": 14.35,
+   "end": 14.71,
+   "type": "word"
+  },
+  {
+   "text": "नहीं",
+   "start": 14.71,
+   "end": 14.91,
+   "type": "word"
+  },
+  {
+   "text": "देता",
+   "start": 14.91,
+   "end": 15.39,
+   "type": "word"
+  },
+  {
+   "text": "दूसरा",
+   "start": 15.43,
+   "end": 16.07,
+   "type": "word"
+  },
+  {
+   "text": "अनजान",
+   "start": 16.11,
+   "end": 16.55,
+   "type": "word"
+  },
+  {
+   "text": "व्हाट्सएप",
+   "start": 16.55,
+   "end": 16.99,
+   "type": "word"
+  },
+  {
+   "text": "या",
+   "start": 16.99,
+   "end": 17.07,
+   "type": "word"
+  },
+  {
+   "text": "टेलीग्राम",
+   "start": 17.07,
+   "end": 17.51,
+   "type": "word"
+  },
+  {
+   "text": "ग्रुप",
+   "start": 17.51,
+   "end": 17.87,
+   "type": "word"
+  },
+  {
+   "text": "जो",
+   "start": 17.87,
+   "end": 18.11,
+   "type": "word"
+  },
+  {
+   "text": "खुद",
+   "start": 18.11,
+   "end": 18.27,
+   "type": "word"
+  },
+  {
+   "text": "को",
+   "start": 18.27,
+   "end": 18.43,
+   "type": "word"
+  },
+  {
+   "text": "एक्स्पर्ट",
+   "start": 18.43,
+   "end": 18.87,
+   "type": "word"
+  },
+  {
+   "text": "बोले",
+   "start": 18.87,
+   "end": 19.23,
+   "type": "word"
+  },
+  {
+   "text": "तीसरा",
+   "start": 19.31,
+   "end": 19.91,
+   "type": "word"
+  },
+  {
+   "text": "ये",
+   "start": 19.95,
+   "end": 20.35,
+   "type": "word"
+  },
+  {
+   "text": "ऐप",
+   "start": 20.35,
+   "end": 20.51,
+   "type": "word"
+  },
+  {
+   "text": "डाउनलोड",
+   "start": 20.51,
+   "end": 20.83,
+   "type": "word"
+  },
+  {
+   "text": "करो",
+   "start": 20.83,
+   "end": 21.15,
+   "type": "word"
+  },
+  {
+   "text": "या",
+   "start": 21.19,
+   "end": 21.35,
+   "type": "word"
+  },
+  {
+   "text": "पर्सनल",
+   "start": 21.35,
+   "end": 21.75,
+   "type": "word"
+  },
+  {
+   "text": "अकाउंट",
+   "start": 21.75,
+   "end": 22.07,
+   "type": "word"
+  },
+  {
+   "text": "में",
+   "start": 22.07,
+   "end": 22.19,
+   "type": "word"
+  },
+  {
+   "text": "पैसा",
+   "start": 22.19,
+   "end": 22.47,
+   "type": "word"
+  },
+  {
+   "text": "भेजो",
+   "start": 22.47,
+   "end": 22.95,
+   "type": "word"
+  },
+  {
+   "text": "चौथा",
+   "start": 22.95,
+   "end": 23.79,
+   "type": "word"
+  },
+  {
+   "text": "ऐप",
+   "start": 23.79,
+   "end": 23.91,
+   "type": "word"
+  },
+  {
+   "text": "में",
+   "start": 23.91,
+   "end": 24.03,
+   "type": "word"
+  },
+  {
+   "text": "प्रॉफिट",
+   "start": 24.03,
+   "end": 24.35,
+   "type": "word"
+  },
+  {
+   "text": "दिखता",
+   "start": 24.35,
+   "end": 24.63,
+   "type": "word"
+  },
+  {
+   "text": "है",
+   "start": 24.63,
+   "end": 24.91,
+   "type": "word"
+  },
+  {
+   "text": "पर",
+   "start": 24.91,
+   "end": 25.11,
+   "type": "word"
+  },
+  {
+   "text": "पैसा",
+   "start": 25.11,
+   "end": 25.43,
+   "type": "word"
+  },
+  {
+   "text": "निकलता",
+   "start": 25.43,
+   "end": 25.83,
+   "type": "word"
+  },
+  {
+   "text": "नहीं",
+   "start": 25.83,
+   "end": 26.23,
+   "type": "word"
+  },
+  {
+   "text": "तो",
+   "start": 26.27,
+   "end": 26.39,
+   "type": "word"
+  },
+  {
+   "text": "मैं",
+   "start": 26.39,
+   "end": 26.59,
+   "type": "word"
+  },
+  {
+   "text": "चेक",
+   "start": 26.59,
+   "end": 26.87,
+   "type": "word"
+  },
+  {
+   "text": "कैसे",
+   "start": 26.87,
+   "end": 27.19,
+   "type": "word"
+  },
+  {
+   "text": "करूँ",
+   "start": 27.19,
+   "end": 27.71,
+   "type": "word"
+  },
+  {
+   "text": "फॉरेक्स",
+   "start": 27.71,
+   "end": 28.23,
+   "type": "word"
+  },
+  {
+   "text": "के",
+   "start": 28.23,
+   "end": 28.35,
+   "type": "word"
+  },
+  {
+   "text": "लिए",
+   "start": 28.35,
+   "end": 28.59,
+   "type": "word"
+  },
+  {
+   "text": "आरबीआई",
+   "start": 28.59,
+   "end": 29.07,
+   "type": "word"
+  },
+  {
+   "text": "अलर्ट",
+   "start": 29.07,
+   "end": 29.35,
+   "type": "word"
+  },
+  {
+   "text": "लिस्ट",
+   "start": 29.35,
+   "end": 29.55,
+   "type": "word"
+  },
+  {
+   "text": "देखो",
+   "start": 29.55,
+   "end": 29.71,
+   "type": "word"
+  },
+  {
+   "text": "ब्रॉड",
+   "start": 30.19,
+   "end": 30.39,
+   "type": "word"
+  },
+  {
+   "text": "हो",
+   "start": 30.39,
+   "end": 30.55,
+   "type": "word"
+  },
+  {
+   "text": "तो",
+   "start": 30.55,
+   "end": 30.75,
+   "type": "word"
+  },
+  {
+   "text": "उन्नीस",
+   "start": 30.75,
+   "end": 31.03,
+   "type": "word"
+  },
+  {
+   "text": "सौ",
+   "start": 31.03,
+   "end": 31.19,
+   "type": "word"
+  },
+  {
+   "text": "तीस",
+   "start": 31.19,
+   "end": 31.39,
+   "type": "word"
+  },
+  {
+   "text": "पे",
+   "start": 31.39,
+   "end": 31.51,
+   "type": "word"
+  },
+  {
+   "text": "कॉल",
+   "start": 31.51,
+   "end": 31.75,
+   "type": "word"
+  },
+  {
+   "text": "करो",
+   "start": 31.75,
+   "end": 31.95,
+   "type": "word"
+  },
+  {
+   "text": "करो",
+   "start": 33.11,
+   "end": 33.43,
+   "type": "word"
+  },
+  {
+   "text": "पूरी",
+   "start": 33.43,
+   "end": 33.79,
+   "type": "word"
+  },
+  {
+   "text": "रिसर्च",
+   "start": 33.79,
+   "end": 34.19,
+   "type": "word"
+  },
+  {
+   "text": "लिंक",
+   "start": 34.19,
+   "end": 34.39,
+   "type": "word"
+  },
+  {
+   "text": "बायो",
+   "start": 34.39,
+   "end": 34.67,
+   "type": "word"
+  },
+  {
+   "text": "में",
+   "start": 34.67,
+   "end": 34.95,
+   "type": "word"
+  },
+  {
+   "text": "फॉलो",
+   "start": 34.99,
+   "end": 35.35,
+   "type": "word"
+  },
+  {
+   "text": "करो",
+   "start": 35.35,
+   "end": 35.59,
+   "type": "word"
+  },
+  {
+   "text": "रोज़",
+   "start": 35.59,
+   "end": 35.87,
+   "type": "word"
+  },
+  {
+   "text": "एक",
+   "start": 35.91,
+   "end": 36.15,
+   "type": "word"
+  },
+  {
+   "text": "ट्रेनिंग",
+   "start": 36.15,
+   "end": 36.47,
+   "type": "word"
+  },
+  {
+   "text": "सवाल",
+   "start": 36.47,
+   "end": 36.79,
+   "type": "word"
+  },
+  {
+   "text": "तीस",
+   "start": 36.79,
+   "end": 36.95,
+   "type": "word"
+  },
+  {
+   "text": "सेकंड",
+   "start": 36.95,
+   "end": 37.27,
+   "type": "word"
+  },
+  {
+   "text": "में",
+   "start": 37.27,
+   "end": 37.47,
+   "type": "word"
+  }
+ ]
+}
