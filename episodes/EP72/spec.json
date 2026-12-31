@@ -1,0 +1,227 @@
+{
+ "episode": "EP72",
+ "format": "look v4 Trading Class, search-led 7-day test (fake breakout)",
+ "title": "Breakout se pehle",
+ "title_accent": "3 check",
+ "kicker": "ETH · 15 MIN",
+ "tempo": 1.2,
+ "tail": 1.4,
+ "summary_title": "Breakout checklist",
+ "first_card": "Level dekho",
+ "hook": {
+  "lines": [
+   "Breakout pe buy kiya,",
+   "price wapas gir gaya?"
+  ],
+  "dur": 2.4
+ },
+ "chart": {
+  "window": [
+   "2026-12-30T11:00",
+   "2026-12-30T19:30"
+  ],
+  "label": "30 Dec 2026 · ETH/USDT · 15m · Hypothetical study, not a signal",
+  "liq_label": "LEVEL"
+ },
+ "setup": {
+  "side": "bear",
+  "liq_t": "2026-12-30T14:30",
+  "liq_price": 1584.35,
+  "sweep_t": "2026-12-30T16:45"
+ },
+ "checks": [
+  {
+   "name": "Close",
+   "sub": "close kitna upar?",
+   "icon": "txt:C"
+  },
+  {
+   "name": "Hold",
+   "sub": "agli candles upar tiki?",
+   "icon": "txt:H"
+  },
+  {
+   "name": "Retest",
+   "sub": "level support bana?",
+   "icon": "liq"
+  }
+ ],
+ "verdict": {
+  "text": "Teeno fail = fake breakout",
+  "tone": "red"
+ },
+ "scenes": [
+  {
+   "who": "S",
+   "say": "Breakout पे buy किया, और price वापस गिर गया!",
+   "caption": [
+    "*breakout* pe buy kiya...",
+    "aur price *wapas gir* gaya!"
+   ],
+   "step": 0,
+   "sfx": "pop"
+  },
+  {
+   "who": "M",
+   "say": "ये fake breakout था। तीस December, Ethereum। ढाई बजे का high, पंद्रह सौ चौरासी। यही level।",
+   "anchor": {
+    "any": [
+     "ये",
+     "यह"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "yeh *fake breakout* tha",
+    "30 Dec, Ethereum: 2:30 ka high",
+    "*1,584*: yahi level"
+   ],
+   "marks": [
+    "liq"
+   ]
+  },
+  {
+   "who": "S",
+   "say": "पौने पाँच बजे candle ने level तोड़ा, मैंने buy कर लिया!",
+   "anchor": {
+    "any": [
+     "पौने"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "4:45 baje level *toota*",
+    "maine *buy* kar liya!"
+   ],
+   "reveal_to": "2026-12-30T16:45",
+   "reveal_frac": 0.4,
+   "ask": "buy?",
+   "ask_at": [
+    760,
+    620
+   ]
+  },
+  {
+   "who": "M",
+   "say": "Breakout मानने से पहले तीन check। एक: close कितना ऊपर? Wick पंद्रह सौ नब्बे तक, पर close सिर्फ़ डेढ़ dollar ऊपर।",
+   "anchor": {
+    "any": [
+     "breakout",
+     "ब्रेकआउट"
+    ],
+    "nth": 3
+   },
+   "caption": [
+    "breakout se pehle *3 check*",
+    "ek: *close* kitna upar?",
+    "wick *1,590*, close sirf *$1.5 upar*"
+   ],
+   "step": 0,
+   "card": "Close",
+   "marks": [
+    "sweep"
+   ],
+   "check": [
+    0,
+    "fail",
+    4.0
+   ]
+  },
+  {
+   "who": "M",
+   "say": "दो: hold? सवा पाँच बजे close वापस level के नीचे, पंद्रह सौ उनासी।",
+   "anchor": {
+    "any": [
+     "दो"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "do: *hold*?",
+    "5:15 baje close *wapas neeche*: 1,579"
+   ],
+   "step": 1,
+   "card": "Hold",
+   "reveal_to": "2026-12-30T17:15",
+   "check": [
+    1,
+    "fail",
+    2.2
+   ]
+  },
+  {
+   "who": "M",
+   "say": "तीन: retest पे level support बना? नहीं। साढ़े पाँच बजे price पंद्रह सौ चौहत्तर तक।",
+   "anchor": {
+    "any": [
+     "तीन"
+    ],
+    "nth": 2
+   },
+   "caption": [
+    "teen: *retest* pe support?",
+    "nahi: 5:30 baje *1,574* tak"
+   ],
+   "step": 2,
+   "card": "Retest",
+   "reveal_to": "2026-12-30T17:30",
+   "check": [
+    2,
+    "fail",
+    2.4
+   ],
+   "stamp": "FAKE BREAKOUT",
+   "stamp_at": [
+    560,
+    760
+   ]
+  },
+  {
+   "who": "M",
+   "say": "Close, hold, retest: तीनों के बिना breakout मत मानो। ये checklist save करो।",
+   "anchor": {
+    "any": [
+     "तीनों",
+     "तीनो",
+     "teeno"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "*close, hold, retest*",
+    "teeno ke bina *breakout mat maano*",
+    "checklist *save* karo"
+   ],
+   "summary": true
+  },
+  {
+   "who": "M",
+   "say": "पूरी research link bio में। Follow करो: रोज़ एक trading सवाल, तीस second में। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "पूरी",
+     "पूरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "poori research *link bio* mein",
+    "follow karo: roz *1 trading sawal*",
+    "yeh sirf *education* hai"
+   ]
+  }
+ ],
+ "dup": {
+  "pair": "ETH/USDT",
+  "chart_date": "2026-12-30",
+  "window": [
+   "2026-12-30T11:00",
+   "2026-12-30T19:30"
+  ],
+  "lesson": "fake-breakout-close-hold-retest",
+  "hook": "Breakout pe buy kiya"
+ },
+ "sources": [
+  "ETH/USDT 15m bars, Tauric, IST (30 Dec): 14:30 high 1,584.35; 16:45 candle high 1,590.00, close 1,585.89; 17:00 close 1,585.15; 17:15 close 1,579.61; 17:30 low 1,574.16; 18:45 low 1,572.47."
+ ]
+}

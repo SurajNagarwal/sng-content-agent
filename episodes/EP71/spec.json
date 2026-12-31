@@ -1,0 +1,251 @@
+{
+ "episode": "EP71",
+ "format": "look v4 Trading Class, search-led 7-day test (scam red flags)",
+ "title": "Scam ke",
+ "title_accent": "4 red flags",
+ "kicker": "BTC · 1 HOUR",
+ "tempo": 1.2,
+ "tail": 1.4,
+ "summary_title": "Scam red flags",
+ "first_card": "Message aaya",
+ "hook": {
+  "lines": [
+   "\"Roz 5% guaranteed profit\"?",
+   "yeh message aaya toh ruk jao"
+  ],
+  "dur": 2.4
+ },
+ "chart": {
+  "window": [
+   "2026-12-29T05:30",
+   "2026-12-31T04:30"
+  ],
+  "label": "29-30 Dec 2026 · BTC/USDT · 1h · Hypothetical study, not a signal"
+ },
+ "checks": [
+  {
+   "name": "Guarantee",
+   "sub": "market mein guarantee nahi",
+   "icon": "txt:%"
+  },
+  {
+   "name": "Group",
+   "sub": "khud ko expert bole",
+   "icon": "txt:G"
+  },
+  {
+   "name": "App",
+   "sub": "anjaan app, personal account",
+   "icon": "txt:A"
+  },
+  {
+   "name": "Withdrawal",
+   "sub": "profit dikhe, paisa na nikle",
+   "icon": "txt:W"
+  }
+ ],
+ "verdict": {
+  "text": "Ek bhi flag dikhe: paisa mat bhejo",
+  "tone": "red"
+ },
+ "scenes": [
+  {
+   "who": "M",
+   "say": "रोज़ पाँच percent guaranteed profit? ये message आया तो रुक जाओ।",
+   "caption": [
+    "roz *5% guaranteed* profit?",
+    "yeh message aaya toh *ruk jao*"
+   ],
+   "step": 0,
+   "reveal_to": "2026-12-29T12:30",
+   "sfx": "pop"
+  },
+  {
+   "who": "S",
+   "say": "पर group में सब profit के screenshot डाल रहे हैं!",
+   "anchor": {
+    "any": [
+     "पर",
+     "par"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "par group mein sab",
+    "*profit ke screenshot* daal rahe hain!"
+   ],
+   "ask": "sach?",
+   "ask_at": [
+    760,
+    620
+   ]
+  },
+  {
+   "who": "M",
+   "say": "पहला red flag: guaranteed return। Bitcoin देखो: उनतीस December दो percent नीचे, तीस December चार percent ऊपर। रोज़ पाँच percent कोई market नहीं देता।",
+   "anchor": {
+    "any": [
+     "पहला"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "pehla red flag: *guaranteed return*",
+    "29 Dec *2% neeche*, 30 Dec *4% upar*",
+    "roz 5% *koi market nahi* deta"
+   ],
+   "step": 0,
+   "card": "Guarantee",
+   "reveal_to": "2026-12-31T04:30",
+   "reveal_frac": 0.7,
+   "check": [
+    0,
+    "fail",
+    2.0
+   ]
+  },
+  {
+   "who": "M",
+   "say": "दूसरा: अनजान WhatsApp या Telegram group, जो ख़ुद को expert बोले।",
+   "anchor": {
+    "any": [
+     "दूसरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "doosra: *anjaan group*",
+    "jo khud ko *expert* bole"
+   ],
+   "step": 1,
+   "card": "Group",
+   "check": [
+    1,
+    "fail",
+    1.5
+   ]
+  },
+  {
+   "who": "M",
+   "say": "तीसरा: ये app download करो, या personal account में पैसा भेजो।",
+   "anchor": {
+    "any": [
+     "तीसरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "teesra: *ye app download karo*",
+    "ya *personal account* mein paisa"
+   ],
+   "step": 2,
+   "card": "App / account",
+   "check": [
+    2,
+    "fail",
+    1.5
+   ]
+  },
+  {
+   "who": "M",
+   "say": "चौथा: app में profit दिखता है, पर पैसा निकलता नहीं।",
+   "anchor": {
+    "any": [
+     "चौथा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "chautha: app mein *profit dikhta* hai",
+    "par *paisa nikalta nahi*"
+   ],
+   "step": 3,
+   "card": "Withdrawal",
+   "check": [
+    3,
+    "fail",
+    1.2
+   ],
+   "stamp": "SCAM ALERT",
+   "stamp_at": [
+    540,
+    760
+   ]
+  },
+  {
+   "who": "S",
+   "say": "तो मैं check कैसे करूँ?",
+   "anchor": {
+    "any": [
+     "तो"
+    ],
+    "nth": 2
+   },
+   "caption": [
+    "toh main *check kaise* karun?"
+   ],
+   "ask": "?",
+   "ask_at": [
+    760,
+    620
+   ]
+  },
+  {
+   "who": "M",
+   "say": "Forex के लिए RBI Alert List देखो। Fraud हो तो उन्नीस सौ तीस पे call करो।",
+   "anchor": {
+    "any": [
+     "forex",
+     "फॉरेक्स"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "forex: *RBI Alert List* dekho",
+    "fraud ho toh *1930* pe call"
+   ],
+   "note": "RBI Alert List",
+   "note_at": [
+    800,
+    640
+   ]
+  },
+  {
+   "who": "M",
+   "say": "ये checklist save करो। पूरी research link bio में। Follow करो: रोज़ एक trading सवाल, तीस second में। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "सेव",
+     "save",
+     "चेकलिस्ट",
+     "checklist"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "checklist *save* karo",
+    "poori research *link bio* mein",
+    "follow karo: roz *1 trading sawal*",
+    "yeh sirf *education* hai"
+   ],
+   "summary": true
+  }
+ ],
+ "dup": {
+  "pair": "BTC/USDT",
+  "chart_date": "2026-12-29",
+  "window": [
+   "2026-12-29T05:30",
+   "2026-12-31T04:30"
+  ],
+  "lesson": "scam-guaranteed-return-4-red-flags",
+  "hook": "Roz 5% guaranteed profit"
+ },
+ "sources": [
+  "SEBI PR No.76/2026, 23 Nov 2026: caution on impersonation in closed social-media groups; 'Avoid investments that claim sure shot returns ... assured returns'; fraudulent apps that display supposedly invested funds; third-party bank accounts. https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795578311073.pdf",
+  "SEBI PR No.65/2026, 22 Oct 2026: caution against stock tips in invitation-only WhatsApp groups; don't open accounts on or transfer money to platforms suggested in such groups. https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792675550417.pdf",
+  "SEBI investor flyer 'BEWARE OF Fake Trading App Scams!': 'guaranteed returns in the securities market are a scam'; WhatsApp/Telegram ads; blocked withdrawals; report to 1930 / cybercrime.gov.in. https://investor.sebi.gov.in/pdf/Fake%20trading%20app%20scam%20Landscape.pdf",
+  "RBI PR 2025-2026/1530, 19 Nov 2025: Alert List of unauthorised forex trading platforms updated. https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61646",
+  "BTC/USDT daily (UTC) from Tauric: 29 Dec 49,023.2 -> 48,056.9 (-2.0%); 30 Dec 48,056.9 -> 49,994 (+4.0%). December 1-30: only 3 daily closes 5%+ above the open (6, 9, 22 Dec); 4 Dec -13.9%. Chart: BTC/USDT 1h bars, Tauric, IST."
+ ]
+}
