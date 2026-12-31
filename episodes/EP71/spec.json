@@ -65,8 +65,8 @@
    "say": "पर group में सब profit के screenshot डाल रहे हैं!",
    "anchor": {
     "any": [
-     "पर",
-     "par"
+     "ग्रुप",
+     "group"
     ],
     "nth": 1
    },

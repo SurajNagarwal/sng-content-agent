@@ -591,6 +591,20 @@
    "type": "word"
   },
   {
+   "text": "चेकलिस्ट",
+   "start": 32.25,
+   "end": 32.75,
+   "type": "word",
+   "note": "inserted 31 Dec: TTS transcript skipped 'ye checklist save'; start from silence detection (speech resumes 32.224 s)"
+  },
+  {
+   "text": "सेव",
+   "start": 32.75,
+   "end": 33.1,
+   "type": "word",
+   "note": "inserted, see above"
+  },
+  {
    "text": "करो",
    "start": 33.11,
    "end": 33.43,
