@@ -1,0 +1,15 @@
+Intraday karun ya swing? Pehle yeh dekho ki ek hi din mein Bitcoin ne kya kiya.
+
+1. Time: intraday = ghanton screen pe. Swing = din mein ek baar chart.
+2. Stop: 31 Dec ko BTC ki 1 ghante ki candle aam taur pe lagbhag $300 hili. Par raat 8:30 ke baad 2 ghante mein lagbhag $1,800 neeche (50,727 se 48,922). Chhota intraday stop aisi ek candle mein hit. Swing ka stop din ki range (high 51,660, low 48,922) ke bahar jaata hai.
+3. Size: stop bada toh size chhota, taaki risk wahi rahe.
+
+Koi style "behtar" nahi: jo aapke time aur risk mein fit ho. Pehle paper pe dono try karo. Yeh checklist save karo.
+
+Poori research link bio mein. Follow karo: roz 1 trading sawal, 30 second mein.
+
+(Chart: BTC/USDT 1h, 31 Dec 2026 - 1 Jan 2027. Past chart ki hypothetical study hai, signal nahi. Koi prediction nahi.)
+
+Educational content only, not investment advice. SNG Chart Labs does not recommend any broker, app, exchange or platform. Crypto is high risk and unregulated in many ways; India taxes it; learn before you risk money. In India, forex trading is allowed only with RBI-authorised entities, on authorised ETPs or recognised exchanges (NSE, BSE, MSE), for permitted purposes under FEMA. Check the RBI Alert List before using any platform. Voiceover is AI-generated (Google Gemini TTS).
+
+#IntradayTrading #SwingTrading #IntradayVsSwing #Bitcoin #TradingForBeginners #TradingHindi #TradingEducation #SNGChartLabs
