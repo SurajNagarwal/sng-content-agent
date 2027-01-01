@@ -372,6 +372,30 @@
    "lesson": "fake-breakout-close-hold-retest",
    "hook": "Breakout pe buy kiya",
    "status": "pending approval (2 Jan 19:30, search-led test)"
+  },
+  {
+   "ep": "EP73",
+   "pair": "Gold",
+   "chart_date": "2026-12-30",
+   "window": [
+    "2026-12-30T09:00",
+    "2026-12-30T20:00"
+   ],
+   "lesson": "gold-price-gap-ounce-rupee-import-duty",
+   "hook": "Same gold, do alag price",
+   "status": "pending approval (3 Jan 09:00, search-led test)"
+  },
+  {
+   "ep": "EP74",
+   "pair": "BTC/USDT",
+   "chart_date": "2026-12-31",
+   "window": [
+    "2026-12-31T05:30",
+    "2027-01-01T08:30"
+   ],
+   "lesson": "intraday-vs-swing-time-stop-size",
+   "hook": "Intraday ya swing? Ek hi",
+   "status": "pending approval (3 Jan 19:30, search-led test)"
   }
  ]
 }

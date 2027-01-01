@@ -1,0 +1,25 @@
+{
+ "type": "reel",
+ "renderer": "v4",
+ "spec": "spec.json",
+ "bars": "bars_btcusdt_1h.csv",
+ "scenes": "spec.json",
+ "tempo": 1.2,
+ "tts": {
+  "provider": "gemini",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "lang": "hi-IN",
+  "speakers": {
+   "M": {
+    "name": "Mentor",
+    "voice": "Puck"
+   },
+   "S": {
+    "name": "Student",
+    "voice": "Leda"
+   }
+  }
+ },
+ "note": "Search-led 7-day test (owner 29 Dec). EP74 for 3 Jan 19:30 IST. Facts in spec.sources."
+}

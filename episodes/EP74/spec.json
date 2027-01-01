@@ -1,0 +1,215 @@
+{
+ "episode": "EP74",
+ "format": "look v4 Trading Class, search-led 7-day test (intraday vs swing)",
+ "title": "Style chunne se pehle",
+ "title_accent": "3 check",
+ "kicker": "BTC · 1 HOUR",
+ "tempo": 1.2,
+ "tail": 1.4,
+ "summary_title": "Style checklist",
+ "first_card": "Ek chart",
+ "hook": {
+  "lines": [
+   "Intraday ya swing?",
+   "Ek hi chart pe dono ka sach."
+  ],
+  "dur": 2.4
+ },
+ "chart": {
+  "window": [
+   "2026-12-31T05:30",
+   "2027-01-01T08:30"
+  ],
+  "label": "31 Dec 2026 - 1 Jan 2027 · BTC/USDT · 1h · Hypothetical study, not a signal"
+ },
+ "checks": [
+  {
+   "name": "Time",
+   "sub": "screen pe kitna time?",
+   "icon": "txt:T"
+  },
+  {
+   "name": "Stop",
+   "sub": "price kitna hilta hai?",
+   "icon": "txt:S"
+  },
+  {
+   "name": "Size",
+   "sub": "risk wahi rahe",
+   "icon": "txt:%"
+  }
+ ],
+ "verdict": {
+  "text": "Time + stop + size = aapka style",
+  "tone": "green"
+ },
+ "scenes": [
+  {
+   "who": "M",
+   "say": "Intraday या swing? एक ही chart पे दोनों का सच।",
+   "caption": [
+    "*intraday ya swing*?",
+    "ek hi chart pe *dono ka sach*"
+   ],
+   "step": 0,
+   "reveal_to": "2026-12-31T12:30",
+   "sfx": "pop"
+  },
+  {
+   "who": "S",
+   "say": "मुझे तो जल्दी profit चाहिए। Intraday ही करूँ?",
+   "anchor": {
+    "any": [
+     "मुझे"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "mujhe toh *jaldi profit* chahiye",
+    "*intraday* hi karun?"
+   ],
+   "ask": "intraday?",
+   "ask_at": [
+    760,
+    620
+   ]
+  },
+  {
+   "who": "M",
+   "say": "Style से पहले तीन check। पहला: time। Intraday मतलब घंटों screen पे, swing मतलब दिन में एक बार chart।",
+   "anchor": {
+    "any": [
+     "style",
+     "स्टाइल"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "style se pehle *3 check*",
+    "pehla: *time*",
+    "intraday = *ghanton screen* pe",
+    "swing = din mein *1 baar* chart"
+   ],
+   "step": 0,
+   "card": "Time",
+   "check": [
+    0,
+    "ok",
+    4.5
+   ]
+  },
+  {
+   "who": "M",
+   "say": "दूसरा: stop। इकतीस December, Bitcoin की एक घंटे की candle करीब तीन सौ dollar हिली। पर रात साढ़े आठ बजे, दो घंटे में अठारह सौ नीचे।",
+   "anchor": {
+    "any": [
+     "दूसरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "doosra: *stop*",
+    "31 Dec: 1 ghante ki candle ~*$300* hili",
+    "raat 8:30: 2 ghante mein *$1,800 neeche*"
+   ],
+   "step": 1,
+   "card": "Stop",
+   "reveal_to": "2026-12-31T22:30",
+   "check": [
+    1,
+    "ok",
+    5.0
+   ]
+  },
+  {
+   "who": "M",
+   "say": "छोटा intraday stop ऐसी candle में hit। Swing का stop पूरे दिन की range के बाहर जाता है।",
+   "anchor": {
+    "any": [
+     "छोटा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "chhota intraday stop: *ek candle* mein hit",
+    "swing stop: din ki *range ke bahar*"
+   ],
+   "step": 1,
+   "card": "Stop",
+   "reveal_to": "2027-01-01T08:30"
+  },
+  {
+   "who": "M",
+   "say": "तीसरा: size। Stop बड़ा, तो size छोटा, risk वही।",
+   "anchor": {
+    "any": [
+     "तीसरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "teesra: *size*",
+    "stop bada = *size chhota*",
+    "*risk wahi*"
+   ],
+   "step": 2,
+   "card": "Size",
+   "check": [
+    2,
+    "ok",
+    2.5
+   ],
+   "stamp": "SAME RISK",
+   "stamp_at": [
+    560,
+    760
+   ]
+  },
+  {
+   "who": "M",
+   "say": "Paper पे दोनों try करो, जो आपके time में fit हो। ये checklist save करो।",
+   "anchor": {
+    "any": [
+     "paper",
+     "पेपर"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "*paper pe* dono try karo",
+    "jo aapke *time mein fit* ho",
+    "checklist *save* karo"
+   ],
+   "summary": true
+  },
+  {
+   "who": "M",
+   "say": "पूरी research link bio में। Follow करो: रोज़ एक trading सवाल, तीस second में। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "पूरी",
+     "पूरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "poori research *link bio* mein",
+    "follow karo: roz *1 trading sawal*",
+    "yeh sirf *education* hai"
+   ]
+  }
+ ],
+ "dup": {
+  "pair": "BTC/USDT",
+  "chart_date": "2026-12-31",
+  "window": [
+   "2026-12-31T05:30",
+   "2027-01-01T08:30"
+  ],
+  "lesson": "intraday-vs-swing-time-stop-size",
+  "hook": "Intraday ya swing? Ek hi"
+ },
+ "sources": [
+  "BTC/USDT 1h bars, Tauric, IST, 31 Dec 05:30 to 1 Jan 08:30 (28 bars): median 1h range $324; high 51,659.8 (06:30 bar); 20:30 bar open 50,726.7, 21:30 bar low 48,922.0 (about $1,805 lower within 2 hours); 1 Jan 08:30 close 49,291.2."
+ ]
+}

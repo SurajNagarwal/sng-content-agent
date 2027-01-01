@@ -1,0 +1,214 @@
+{
+ "episode": "EP73",
+ "format": "look v4 Trading Class, search-led 7-day test (explainer: MCX gold vs international gold)",
+ "title": "Do gold price,",
+ "title_accent": "3 farak",
+ "kicker": "GOLD · 15 MIN",
+ "tempo": 1.2,
+ "tail": 1.4,
+ "summary_title": "Gold price checklist",
+ "first_card": "Do price",
+ "hook": {
+  "lines": [
+   "Same gold, do alag price.",
+   "Kaunsa sahi hai?"
+  ],
+  "dur": 2.4
+ },
+ "chart": {
+  "window": [
+   "2026-12-30T09:00",
+   "2026-12-30T20:00"
+  ],
+  "label": "30 Dec 2026 · Gold (COMEX futures, $/oz) · 15m · Hypothetical study, not a signal"
+ },
+ "checks": [
+  {
+   "name": "Unit",
+   "sub": "1 ounce = 31.1 gram",
+   "icon": "txt:oz"
+  },
+  {
+   "name": "Rupee",
+   "sub": "USD-INR rate",
+   "icon": "txt:₹"
+  },
+  {
+   "name": "Duty",
+   "sub": "import duty 15%",
+   "icon": "txt:%"
+  }
+ ],
+ "verdict": {
+  "text": "$ bhav × rupee + 15% duty = India bhav",
+  "tone": "green"
+ },
+ "scenes": [
+  {
+   "who": "S",
+   "say": "Same gold, दो अलग price। कौन सा सही है?",
+   "caption": [
+    "*same gold*, do alag price",
+    "kaunsa *sahi* hai?"
+   ],
+   "step": 0,
+   "reveal_to": "2026-12-30T13:00",
+   "sfx": "pop"
+  },
+  {
+   "who": "M",
+   "say": "दोनों सही हैं। फ़र्क तीन चीज़ों का है।",
+   "anchor": {
+    "any": [
+     "दोनों",
+     "दोनो"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "*dono sahi* hain",
+    "farak *3 cheezon* ka"
+   ]
+  },
+  {
+   "who": "M",
+   "say": "पहला: unit। तीस December, शाम आठ बजे, gold तीन हज़ार पाँच सौ सत्तावन dollar। पर ये एक ounce, यानी इकतीस gram का भाव है।",
+   "anchor": {
+    "any": [
+     "पहला"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "pehla: *unit*",
+    "30 Dec, shaam 8 baje: *$3,557*",
+    "yeh *1 ounce* ka bhav: 31 gram"
+   ],
+   "step": 0,
+   "card": "Unit",
+   "reveal_to": "2026-12-30T20:00",
+   "check": [
+    0,
+    "ok",
+    3.0
+   ]
+  },
+  {
+   "who": "S",
+   "say": "और हम तो दस gram में खरीदते हैं!",
+   "anchor": {
+    "any": [
+     "और"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "aur hum toh *10 gram* mein",
+    "khareedte hain!"
+   ],
+   "ask": "10 gram?",
+   "ask_at": [
+    760,
+    620
+   ]
+  },
+  {
+   "who": "M",
+   "say": "दूसरा: rupee। उस दिन एक dollar, तिरानवे रुपये अड़सठ पैसे। दस gram का हिसाब: करीब एक लाख सात हज़ार।",
+   "anchor": {
+    "any": [
+     "दूसरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "doosra: *rupee*",
+    "$1 = *₹93.68*",
+    "10 gram: lagbhag *₹1.07 lakh*"
+   ],
+   "step": 1,
+   "card": "Rupee",
+   "check": [
+    1,
+    "ok",
+    3.0
+   ]
+  },
+  {
+   "who": "M",
+   "say": "तीसरा: import duty। May दो हज़ार छब्बीस से gold पे पंद्रह percent। जोड़ो, तो करीब एक लाख तेईस हज़ार।",
+   "anchor": {
+    "any": [
+     "तीसरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "teesra: *import duty*",
+    "May 2026 se gold pe *15%*",
+    "jodo: lagbhag *₹1.23 lakh*"
+   ],
+   "step": 2,
+   "card": "Duty",
+   "check": [
+    2,
+    "ok",
+    3.0
+   ],
+   "stamp": "SAME GOLD",
+   "stamp_at": [
+    560,
+    760
+   ]
+  },
+  {
+   "who": "M",
+   "say": "इसलिए MCX और दुकान का भाव ज़्यादा दिखता है, ऊपर से GST भी। ये checklist save करो।",
+   "anchor": {
+    "any": [
+     "इसलिए",
+     "इसलिये"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "isliye *MCX aur dukaan* ka bhav zyada",
+    "upar se *GST* bhi",
+    "checklist *save* karo"
+   ],
+   "summary": true
+  },
+  {
+   "who": "M",
+   "say": "पूरी research link bio में। Follow करो: रोज़ एक trading सवाल, तीस second में। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "पूरी",
+     "पूरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "poori research *link bio* mein",
+    "follow karo: roz *1 trading sawal*",
+    "yeh sirf *education* hai"
+   ]
+  }
+ ],
+ "dup": {
+  "pair": "Gold",
+  "chart_date": "2026-12-30",
+  "window": [
+   "2026-12-30T09:00",
+   "2026-12-30T20:00"
+  ],
+  "lesson": "gold-price-gap-ounce-rupee-import-duty",
+  "hook": "Same gold, do alag price"
+ },
+ "sources": [
+  "Gold (COMEX GC continuous, GCG27) 15m bars, Tauric, IST: 30 Dec 20:00 bar close $3,557.5/oz; day high 3,583.0 (11:45), low 3,531.7 (18:45).",
+  "USD/INR 30 Dec 2026 = 93.6798: ECB euro reference rates (INR 99.2725, USD 1.0597 per EUR), via Tauric list_fx_reference_rates.",
+  "Conversion: 3,557.5 x 93.6798 / 31.1035 g x 10 = Rs 1,07,147 per 10 g; + 15% = Rs 1,23,219. Excludes GST, local premium and futures carry.",
+  "Import duty 15% on gold and silver from 13 May 2026 (10% BCD + 5% AIDC; Customs notifications 15/2026 and 16/2026, 12 May 2026): World Gold Council, 'India gold market update: import tightening', 22 May 2026 ('raised sharply by 9% - from 6% to 15%'), https://www.gold.org/goldhub/gold-focus/2026/05/india-gold-market-update-import-tightening ; a2ztaxcorp.net summary of the notifications. Official CBIC text not fetched (owner to confirm)."
+ ]
+}
