@@ -1,0 +1,209 @@
+{
+ "episode": "EP76",
+ "format": "look v4 Trading Class, search-led 7-day test (AI se chart: 3 sawal)",
+ "title": "AI se poocho,",
+ "title_accent": "3 sawal",
+ "kicker": "BTC · 15 MIN",
+ "tempo": 1.2,
+ "tail": 1.4,
+ "summary_title": "AI ke 3 sawal",
+ "first_card": "Chart",
+ "hook": {
+  "lines": [
+   "Chart samajh nahi aata?",
+   "AI ko yeh 3 sawal poocho."
+  ],
+  "dur": 2.4
+ },
+ "chart": {
+  "window": [
+   "2027-01-01T10:00",
+   "2027-01-01T21:00"
+  ],
+  "label": "1 Jan 2027 · BTC/USDT · 15m · Hypothetical study, not a signal"
+ },
+ "checks": [
+  {
+   "name": "Trend",
+   "sub": "upar ya neeche?",
+   "icon": "txt:1"
+  },
+  {
+   "name": "Level",
+   "sub": "sabse zaroori level",
+   "icon": "txt:2"
+  },
+  {
+   "name": "Galat kab",
+   "sub": "idea kahan khatam",
+   "icon": "txt:3"
+  }
+ ],
+ "verdict": {
+  "text": "Prediction nahi, yeh 3 sawal poocho",
+  "tone": "green"
+ },
+ "scenes": [
+  {
+   "who": "S",
+   "say": "Chart समझ नहीं आता। AI से पूछूँ, buy या sell?",
+   "caption": [
+    "chart *samajh nahi* aata",
+    "AI se poochun, *buy ya sell*?"
+   ],
+   "step": 0,
+   "reveal_to": "2027-01-01T12:00",
+   "sfx": "pop"
+  },
+  {
+   "who": "M",
+   "say": "नहीं। AI को ये तीन सवाल पूछो।",
+   "anchor": {
+    "any": [
+     "नहीं",
+     "नही"
+    ],
+    "nth": 2
+   },
+   "caption": [
+    "nahi. AI ko yeh *3 sawal* poocho"
+   ]
+  },
+  {
+   "who": "M",
+   "say": "पहला: trend क्या है? एक January, सवा दस बजे low, उनचास हज़ार एक सौ पैंसठ। पौने पाँच बजे high, उनचास हज़ार छह सौ तिहत्तर। Trend ऊपर।",
+   "anchor": {
+    "any": [
+     "पहला"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "sawal 1: *trend kya hai?*",
+    "10:15 low *49,165*, 4:45 high *49,673*",
+    "trend *upar*"
+   ],
+   "step": 0,
+   "card": "Trend",
+   "reveal_to": "2027-01-01T16:45",
+   "check": [
+    0,
+    "ok",
+    3.5
+   ]
+  },
+  {
+   "who": "S",
+   "say": "तो अभी buy कर लूँ?",
+   "anchor": {
+    "any": [
+     "तो"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "toh abhi *buy* kar loon?"
+   ],
+   "ask": "abhi buy?",
+   "ask_at": [
+    760,
+    620
+   ]
+  },
+  {
+   "who": "M",
+   "say": "रुको। दूसरा: सबसे ज़रूरी level कौन सा? सुबह का low, उनचास हज़ार एक सौ पैंसठ।",
+   "anchor": {
+    "any": [
+     "रुको"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "ruko. sawal 2: *sabse zaroori level?*",
+    "subah ka low: *49,165*"
+   ],
+   "step": 1,
+   "card": "Level",
+   "check": [
+    1,
+    "ok",
+    3.0
+   ]
+  },
+  {
+   "who": "M",
+   "say": "तीसरा: मेरा idea कहाँ गलत होगा? जब candle इस low के नीचे close हो। रात आठ बजे, close अड़तालीस हज़ार नौ सौ सड़सठ। Idea ख़त्म।",
+   "anchor": {
+    "any": [
+     "तीसरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "sawal 3: *idea galat kab?*",
+    "jab candle low ke *neeche close* ho",
+    "8 baje close *48,967*: idea khatam"
+   ],
+   "step": 2,
+   "card": "Galat kab",
+   "reveal_to": "2027-01-01T21:00",
+   "check": [
+    2,
+    "ok",
+    3.5
+   ],
+   "stamp": "IDEA KHATAM",
+   "stamp_at": [
+    560,
+    760
+   ]
+  },
+  {
+   "who": "M",
+   "say": "याद रखो: AI से prediction मत माँगो। ये तीन सवाल पूछो, और जवाब chart पे खुद check करो।",
+   "anchor": {
+    "any": [
+     "याद"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "yaad rakho: AI se *prediction mat maango*",
+    "yeh *3 sawal* poocho",
+    "jawab chart pe *khud check* karo"
+   ],
+   "summary": true
+  },
+  {
+   "who": "M",
+   "say": "पूरी research link bio में। Follow करो: रोज़ एक trading सवाल, तीस second में। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "पूरी",
+     "पूरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "poori research *link bio* mein",
+    "follow karo: roz *1 trading sawal*",
+    "yeh sirf *education* hai"
+   ]
+  }
+ ],
+ "dup": {
+  "pair": "BTC/USDT",
+  "chart_date": "2027-01-01",
+  "window": [
+   "2027-01-01T10:00",
+   "2027-01-01T21:00"
+  ],
+  "lesson": "ai-chart-3-questions-trend-level-invalidation",
+  "hook": "Chart samajh nahi aata? AI"
+ },
+ "sources": [
+  "BTC/USDT 15m bars, Tauric list_crypto_history, 1 Jan 2027 (IST = UTC+5:30). Morning low 49,165.3 (10:15 bar); high 49,673.2 (16:45 bar); 20:00 bar low 48,597.6, close 48,967.4 (first close below 49,165).",
+  "No external facts. AI assistants are not named; no broker/app/exchange names."
+ ]
+}

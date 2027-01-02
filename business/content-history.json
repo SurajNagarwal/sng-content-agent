@@ -347,7 +347,7 @@
    ],
    "lesson": "read-gold-chart-trend-level-close",
    "hook": "Gold ka chart khola",
-   "status": "scheduled (1 Jan 19:30, search-led test)"
+   "status": "posted (1 Jan 19:30, search-led test)"
   },
   {
    "ep": "EP71",
@@ -359,7 +359,7 @@
    ],
    "lesson": "scam-guaranteed-return-4-red-flags",
    "hook": "Roz 5% guaranteed profit",
-   "status": "pending approval (2 Jan 09:00, search-led test)"
+   "status": "posted (2 Jan 09:00, search-led test)"
   },
   {
    "ep": "EP72",
@@ -396,6 +396,30 @@
    "lesson": "intraday-vs-swing-time-stop-size",
    "hook": "Intraday ya swing? Ek hi",
    "status": "pending approval (3 Jan 19:30, search-led test)"
+  },
+  {
+   "ep": "EP75",
+   "pair": "Silver",
+   "chart_date": "2026-12-29",
+   "window": [
+    "2026-11-16",
+    "2026-12-29"
+   ],
+   "lesson": "gold-silver-same-direction-silver-2x-size",
+   "hook": "Gold 1% hila, silver 2%",
+   "status": "pending approval (4 Jan 09:00, search-led test)"
+  },
+  {
+   "ep": "EP76",
+   "pair": "BTC/USDT",
+   "chart_date": "2027-01-01",
+   "window": [
+    "2027-01-01T10:00",
+    "2027-01-01T21:00"
+   ],
+   "lesson": "ai-chart-3-questions-trend-level-invalidation",
+   "hook": "Chart samajh nahi aata? AI",
+   "status": "pending approval (4 Jan 19:30, search-led test)"
   }
  ]
 }

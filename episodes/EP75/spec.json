@@ -1,0 +1,215 @@
+{
+ "episode": "EP75",
+ "format": "look v4 Trading Class, search-led 7-day test (explainer: gold vs silver, same direction, silver moves ~2x)",
+ "title": "Silver samjho,",
+ "title_accent": "3 check",
+ "kicker": "SILVER · 1 DAY",
+ "tempo": 1.2,
+ "tail": 1.4,
+ "summary_title": "Gold vs silver checklist",
+ "first_card": "Gold vs silver",
+ "hook": {
+  "lines": [
+   "Gold 1% hila, silver 2%!",
+   "Dono saath kyun chalte hain?"
+  ],
+  "dur": 2.4
+ },
+ "chart": {
+  "window": [
+   "2026-11-16",
+   "2026-12-29"
+  ],
+  "label": "16 Nov - 29 Dec 2026 · Silver (COMEX futures, $/oz) · 1D · Hypothetical study, not a signal"
+ },
+ "checks": [
+  {
+   "name": "Saath",
+   "sub": "20 mein se 18 din",
+   "icon": "txt:="
+  },
+  {
+   "name": "Speed",
+   "sub": "silver lagbhag 2x",
+   "icon": "txt:2x"
+  },
+  {
+   "name": "Size",
+   "sub": "silver mein chhota",
+   "icon": "txt:%"
+  }
+ ],
+ "verdict": {
+  "text": "Saath chalte hain, par silver 2x tez",
+  "tone": "green"
+ },
+ "scenes": [
+  {
+   "who": "S",
+   "say": "Gold एक percent हिला, तो silver दो percent! ऐसा क्यों?",
+   "caption": [
+    "gold *1%* hila, silver *2%*!",
+    "aisa *kyun*?"
+   ],
+   "step": 0,
+   "reveal_to": "2026-11-30",
+   "sfx": "pop"
+  },
+  {
+   "who": "M",
+   "say": "चलो, December का chart देखते हैं। तीन check।",
+   "anchor": {
+    "any": [
+     "चलो"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "chalo, *December* ka chart",
+    "*3 check*"
+   ]
+  },
+  {
+   "who": "M",
+   "say": "पहला: साथ। December के बीस trading दिन में से अठारह दिन, gold और silver एक ही तरफ़ चले।",
+   "anchor": {
+    "any": [
+     "पहला"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "pehla: *saath*",
+    "20 trading din mein se *18 din*",
+    "gold aur silver *ek hi taraf*"
+   ],
+   "step": 0,
+   "card": "Saath",
+   "reveal_to": "2026-12-16",
+   "check": [
+    0,
+    "ok",
+    3.0
+   ]
+  },
+  {
+   "who": "S",
+   "say": "लेकिन silver इतना ज़्यादा क्यों हिलता है?",
+   "anchor": {
+    "any": [
+     "लेकिन",
+     "लेकीन"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "lekin silver *itna zyada*",
+    "kyun hilta hai?"
+   ],
+   "ask": "itna zyada?",
+   "ask_at": [
+    760,
+    620
+   ]
+  },
+  {
+   "who": "M",
+   "say": "दूसरा: speed। Silver रोज़ औसत दो percent हिला, gold सिर्फ़ एक। सत्रह December को gold ढाई percent ऊपर, silver साढ़े चार से ज़्यादा।",
+   "anchor": {
+    "any": [
+     "दूसरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "doosra: *speed*",
+    "roz avg: silver *2.2%*, gold *1.1%*",
+    "17 Dec: gold *+2.6%*, silver *+4.7%*"
+   ],
+   "step": 1,
+   "card": "Speed",
+   "reveal_to": "2026-12-29",
+   "check": [
+    1,
+    "ok",
+    3.0
+   ]
+  },
+  {
+   "who": "M",
+   "say": "तीसरा: size। Silver में उतना ही पैसा, तो झटका दोगुना। इसलिए silver में size छोटा रखो।",
+   "anchor": {
+    "any": [
+     "तीसरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "teesra: *size*",
+    "same paisa, *double jhatka*",
+    "isliye silver mein *size chhota*"
+   ],
+   "step": 2,
+   "card": "Size",
+   "check": [
+    2,
+    "ok",
+    3.0
+   ],
+   "stamp": "DOUBLE JHATKA",
+   "stamp_at": [
+    560,
+    760
+   ]
+  },
+  {
+   "who": "M",
+   "say": "दोनों साथ चलते हैं, पर silver तेज़। ये checklist save करो।",
+   "anchor": {
+    "any": [
+     "दोनों",
+     "दोनो"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "saath chalte hain, par *silver tez*",
+    "checklist *save* karo"
+   ],
+   "summary": true
+  },
+  {
+   "who": "M",
+   "say": "पूरी research link bio में। Follow करो: रोज़ एक trading सवाल, तीस second में। ये सिर्फ़ education है।",
+   "anchor": {
+    "any": [
+     "पूरी",
+     "पूरा"
+    ],
+    "nth": 1
+   },
+   "caption": [
+    "poori research *link bio* mein",
+    "follow karo: roz *1 trading sawal*",
+    "yeh sirf *education* hai"
+   ]
+  }
+ ],
+ "dup": {
+  "pair": "Silver",
+  "chart_date": "2026-12-29",
+  "window": [
+   "2026-11-16",
+   "2026-12-29"
+  ],
+  "lesson": "gold-silver-same-direction-silver-2x-size",
+  "hook": "Gold 1% hila, silver 2%"
+ },
+ "sources": [
+  "Silver (COMEX SI continuous, SIH27 from 27 Nov) and Gold (COMEX GC continuous, GCG27) daily bars, Tauric list_futures_history, 16 Nov - 29 Dec 2026 (29 Dec = latest served session, unsettled).",
+  "December 2026 (20 sessions, 1-29 Dec, vs previous close): same direction on 18 of 20 days (exceptions 4 Dec, 7 Dec). Average absolute daily move: silver 2.18%, gold 1.11%.",
+  "17 Dec 2026: gold close 3,734.6 vs 3,638.8 (+2.63%); silver 43.722 vs 41.768 (+4.68%).",
+  "Month: 30 Nov close -> 29 Dec close: silver 43.421 -> 41.472 (-4.5%), gold 3,665.8 -> 3,564.2 (-2.8%).",
+  "Calendar row hook said 'Silver bhi record pe': NOT true (silver weekly high 103.53 in the week of 20 Jan 2026, now ~41.5), so the hook was changed to the verified 'silver moves ~2x gold' angle (topic key unchanged)."
+ ]
+}
